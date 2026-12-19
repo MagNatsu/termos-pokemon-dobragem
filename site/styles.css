@@ -91,10 +91,6 @@ h1 em { font-weight: 400; color: var(--green); }
 #itens .move-table th:nth-child(2) { width: 21%; }
 #itens .move-table th:nth-child(3) { width: 34%; }
 #itens .move-table th:nth-child(4) { width: 25%; }
-#habilidades .move-table th:nth-child(1) { width: 27%; }
-#habilidades .move-table th:nth-child(2) { width: 28%; }
-#habilidades .move-table th:nth-child(3) { width: 17%; }
-#habilidades .move-table th:nth-child(4) { width: 28%; }
 .move-table th small { display: block; margin-top: 5px; color: #a4a89e; text-transform: none; letter-spacing: 0; font-size: 9px; font-weight: 450; }
 .move-table td { padding: 14px; vertical-align: top; border-bottom: 1px solid #e7e5dc; color: #737c74; font-size: 11px; line-height: 1.65; overflow-wrap: anywhere; }
 .move-table tbody tr:last-child td { border-bottom: 0; }

@@ -26,8 +26,8 @@ const CATALOGS = {
   },
   abilities: {
     body: "#abilities-body",
-    fields: ["ability", "heard", "episode", "clips"],
-    labels: ["Habilidade", "Termo ouvido", "Episódio", "Excerto"],
+    fields: ["ability", "heard", "clips", "bulbapedia"],
+    labels: ["Habilidade", "Dobragem", "Excerto", "Bulbapedia"],
     clipField: "clips",
     count: "#abilities-result-count",
     shell: "#abilities-table-shell",

@@ -1845,55 +1845,64 @@
       "ability": "[Super Luck](<https://bulbapedia.bulbagarden.net/wiki/Super_Luck_(Ability)>)",
       "heard": "Super Sorte",
       "episode": "DP118, BW010",
-      "clips": "[ouvir DP118](<snippets/DP118_00-09-50.22_Super_Luck.m4a>) · [ouvir BW010](<snippets/BW010_00-08-01.96_Super_Luck.m4a>)"
+      "clips": "[ouvir DP118](<snippets/DP118_00-09-50.22_Super_Luck.m4a>) · [ouvir BW010](<snippets/BW010_00-08-01.96_Super_Luck.m4a>)",
+      "bulbapedia": "Supersorte"
     },
     {
       "ability": "[Cursed Body](<https://bulbapedia.bulbagarden.net/wiki/Cursed_Body_(Ability)>)",
       "heard": "Corpo Maldito",
       "episode": "BW010, JN129",
-      "clips": "[ouvir BW010](<snippets/BW010_00-18-43.48_Cursed_Body.m4a>) · [ouvir JN129](<snippets/JN129_00-17-48.55_Cursed_Body.m4a>)"
+      "clips": "[ouvir BW010](<snippets/BW010_00-18-43.48_Cursed_Body.m4a>) · [ouvir JN129](<snippets/JN129_00-17-48.55_Cursed_Body.m4a>)",
+      "bulbapedia": "Corpo Maldito"
     },
     {
       "ability": "[Swarm](<https://bulbapedia.bulbagarden.net/wiki/Swarm_(Ability)>)",
       "heard": "Enxame",
       "episode": "BW019, BW106",
-      "clips": "[ouvir BW019](<snippets/BW019_00-06-07.17_Swarm_Chlorophyll.m4a>) · [ouvir BW106](<snippets/BW106_00-12-29.03_Swarm.m4a>)"
+      "clips": "[ouvir BW019](<snippets/BW019_00-06-07.17_Swarm_Chlorophyll.m4a>) · [ouvir BW106](<snippets/BW106_00-12-29.03_Swarm.m4a>)",
+      "bulbapedia": "Enxame"
     },
     {
       "ability": "[Chlorophyll](<https://bulbapedia.bulbagarden.net/wiki/Chlorophyll_(Ability)>)",
       "heard": "Clorofila",
       "episode": "BW019, XY058",
-      "clips": "[ouvir BW019](<snippets/BW019_00-06-09.95_Chlorophyll.m4a>) · [ouvir XY058](<snippets/XY058_00-06-55.42_Chlorophyll.m4a>)"
+      "clips": "[ouvir BW019](<snippets/BW019_00-06-09.95_Chlorophyll.m4a>) · [ouvir XY058](<snippets/XY058_00-06-55.42_Chlorophyll.m4a>)",
+      "bulbapedia": "Clorofila"
     },
     {
       "ability": "[Sturdy](<https://bulbapedia.bulbagarden.net/wiki/Sturdy_(Ability)>)",
       "heard": "Robustez",
       "episode": "BW019, BW034",
-      "clips": "[ouvir BW019](<snippets/BW019_00-16-17.65_Sturdy.m4a>) · [ouvir BW034](<snippets/BW034_00-02-54.35_Sturdy.m4a>)"
+      "clips": "[ouvir BW019](<snippets/BW019_00-16-17.65_Sturdy.m4a>) · [ouvir BW034](<snippets/BW034_00-02-54.35_Sturdy.m4a>)",
+      "bulbapedia": "Robustez"
     },
     {
       "ability": "[Poison Point](<https://bulbapedia.bulbagarden.net/wiki/Poison_Point_(Ability)>)",
       "heard": "Toque Venenoso",
       "episode": "BW022",
-      "clips": "[ouvir](<snippets/BW022_00-04-58.99_Poison_Point.m4a>)"
+      "clips": "[ouvir BW022](<snippets/BW022_00-04-58.99_Poison_Point.m4a>)",
+      "bulbapedia": "Toque Venenoso"
     },
     {
       "ability": "[Static](<https://bulbapedia.bulbagarden.net/wiki/Static_(Ability)>)",
       "heard": "Estática",
       "episode": "DP179, BW041",
-      "clips": "[ouvir DP179](<snippets/DP179_00-06-58.10_Static.m4a>) · [ouvir BW041](<snippets/BW041_00-17-05.94_Static.m4a>)"
+      "clips": "[ouvir DP179](<snippets/DP179_00-06-58.10_Static.m4a>) · [ouvir BW041](<snippets/BW041_00-17-05.94_Static.m4a>)",
+      "bulbapedia": "Estática"
     },
     {
       "ability": "[Swift Swim](<https://bulbapedia.bulbagarden.net/wiki/Swift_Swim_(Ability)>)",
       "heard": "Nadar Rápido",
       "episode": "BW070, XY126",
-      "clips": "[ouvir BW070](<snippets/BW070_00-09-05.73_Swift_Swim.m4a>) · [ouvir XY126](<snippets/XY126_00-06-51.51_Swift_Swim.m4a>)"
+      "clips": "[ouvir BW070](<snippets/BW070_00-09-05.73_Swift_Swim.m4a>) · [ouvir XY126](<snippets/XY126_00-06-51.51_Swift_Swim.m4a>)",
+      "bulbapedia": "Nadar Rápido"
     },
     {
       "ability": "[Gluttony](<https://bulbapedia.bulbagarden.net/wiki/Gluttony_(Ability)>)",
       "heard": "Gulodice",
       "episode": "BW058, BW140",
-      "clips": "[ouvir BW058](<snippets/BW058_00-12-11.46_Gluttony.m4a>) · [ouvir BW140](<snippets/BW140_00-11-14.31_Gluttony.m4a>)"
+      "clips": "[ouvir BW058](<snippets/BW058_00-12-11.46_Gluttony.m4a>) · [ouvir BW140](<snippets/BW140_00-11-14.31_Gluttony.m4a>)",
+      "bulbapedia": "Gulodice"
     }
   ]
 }
