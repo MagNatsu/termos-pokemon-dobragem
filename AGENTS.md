@@ -11,3 +11,6 @@
 ## Apresentar snippets
 
 - Apresenta os snippets pela ordem dos episódios, do mais antigo para o mais recente.
+- Em ataques, itens e habilidades, segue na coluna Dobragem a mesma ordem dos botões de áudio da coluna Excerto.
+- Quando houver traduções diferentes, apresenta uma linha por episódio com o respetivo código. Se uma tradução se repetir, mantém cada ocorrência na posição do seu snippet. Quando todos os snippets tiverem a mesma tradução, basta apresentá-la uma vez.
+- Confirma que cada código indicado na dobragem tem um áudio correspondente e que nenhum episódio ficou de fora.

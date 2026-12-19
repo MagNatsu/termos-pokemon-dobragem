@@ -21,7 +21,7 @@
     {
       "attack": "[Air Cutter](<https://bulbapedia.bulbagarden.net/wiki/Air_Cutter_(move)>)",
       "bulbapedia": "Ar Cortante (DP045, BW007–present)",
-      "portuguese": "DP045, BW036, JN020: Ar Cortante<br>BW002: Corta Ar",
+      "portuguese": "DP045: Ar Cortante<br>BW002: Corta Ar<br>BW036: Ar Cortante<br>JN020: Ar Cortante",
       "clips": "[ouvir DP045](</snippets/DP045_00-06-35.09_Air_Cutter_PT.m4a>) · [ouvir BW002](</snippets/BW002_00-15-08.77_Air_Cutter.m4a>) · [ouvir BW036](</snippets/BW036_00-16-47.08_Air_Cutter.m4a>) · [ouvir JN020](</snippets/JN020_00-17-46.79_Air_Cutter.m4a>)"
     },
     {
@@ -57,7 +57,7 @@
     {
       "attack": "[Arm Thrust](<https://bulbapedia.bulbagarden.net/wiki/Arm_Thrust_(move)>)",
       "bulbapedia": "Impulso de Braços (DP128–present) / Empurrão (AG131–AG149) / Impulso de Braço (AG020–AG031)",
-      "portuguese": "BW071, JN007: Empurrão<br>BW103: Impulso de braços",
+      "portuguese": "BW071: Empurrão<br>BW103: Impulso de braços<br>JN007: Empurrão",
       "clips": "[ouvir BW071](</snippets/BW071_00-18-27.53_Arm_Thrust.m4a>) · [ouvir BW103](</snippets/BW103_00-16-12.59_Arm_Thrust.m4a>) · [ouvir JN007](</snippets/JN007_00-14-06.58_Arm_Thrust_second.m4a>)"
     },
     {
@@ -111,7 +111,7 @@
     {
       "attack": "[Blizzard](<https://bulbapedia.bulbagarden.net/wiki/Blizzard_(move)>)",
       "bulbapedia": "Tempestade (until Master Quest) / Tempestade de Neve (Master Quest and Advanced) / Tempestade (until final Advanced Series) / Geada (Diamond and Pearl Series)",
-      "portuguese": "BW031, JN102: Geada<br>BW079: Chuva de Gelo",
+      "portuguese": "BW031: Geada<br>BW079: Chuva de Gelo<br>JN102: Geada",
       "clips": "[ouvir BW031](</snippets/BW031_00-18-48.77_Blizzard.m4a>) · [ouvir BW079](</snippets/BW079_00-13-34.21_Blizzard_second.m4a>) · [ouvir JN102](</snippets/JN102_00-16-04.89_Blizzard.m4a>)"
     },
     {
@@ -321,7 +321,7 @@
     {
       "attack": "[Dragon Rush](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Rush_(move)>)",
       "bulbapedia": "Ataque Dragão (DP118–present)<br>Ataque do Dragão (DP040)",
-      "portuguese": "DP040: Ataque do Dragão<br>BW085, BW107: Ataque Dragão",
+      "portuguese": "DP040: Ataque do Dragão<br>BW085: Ataque Dragão<br>BW107: Ataque Dragão",
       "clips": "[ouvir DP040](</snippets/DP040_00-06-30.76_Dragon_Rush.m4a>) · [ouvir BW085](</snippets/BW085_00-17-00.27_Dragon_Rush.m4a>) · [ouvir BW107](</snippets/BW107_00-02-38.78_Dragon_Rush.m4a>)"
     },
     {
@@ -417,7 +417,7 @@
     {
       "attack": "[Fire Fang](<https://bulbapedia.bulbagarden.net/wiki/Fire_Fang_(move)>)",
       "bulbapedia": "Presa de Fogo",
-      "portuguese": "BW039: Presas de Fogo<br>BW125, XY073, SM056: Presa de Fogo",
+      "portuguese": "BW039: Presas de Fogo<br>BW125: Presa de Fogo<br>XY073: Presa de Fogo<br>SM056: Presa de Fogo",
       "clips": "[ouvir BW039](</snippets/BW039_00-18-28.83_Fire_Fang.m4a>) · [ouvir BW125](</snippets/BW125_00-18-46.41_Fire_Fang_extra.m4a>) · [ouvir XY073](</snippets/XY073_00-07-42.46_Fire_Fang_extra.m4a>) · [ouvir SM056](</snippets/SM056_00-03-29.14_Fire_Fang_extra.m4a>)"
     },
     {
@@ -543,7 +543,7 @@
     {
       "attack": "[Giga Impact](<https://bulbapedia.bulbagarden.net/wiki/Giga_Impact_(move)>)",
       "bulbapedia": "Megaimpacto (DP056–present) / Gigaimpacto (DP017–DP040)",
-      "portuguese": "DP040: Giga Impact<br>BW016, BW070: Mega Impacto",
+      "portuguese": "DP040: Giga Impact<br>BW016: Mega Impacto<br>BW070: Mega Impacto",
       "clips": "[ouvir DP040](</snippets/DP040_00-09-17.04_Giga_Impact_second.m4a>) · [ouvir BW016](</snippets/BW016_00-17-48.92_Giga_Impact_PT.m4a>) · [ouvir BW070](</snippets/BW070_00-17-51.49_Giga_Impact.m4a>)"
     },
     {
@@ -765,7 +765,7 @@
     {
       "attack": "[Leaf Blade](<https://bulbapedia.bulbagarden.net/wiki/Leaf_Blade_(move)>)",
       "bulbapedia": "Espada Folha (DP189–present) / Folha Lâmina (AG041–AG140, AG163) / Lâmina de Folha (AG166, AG191–DP176) / Folha de Lâmina (AG164–AG165, AG178–AG184) / Lâmina (AG148–AG161)",
-      "portuguese": "BW004, BW010: Espada Folha<br>XY058: Folha Lâmina",
+      "portuguese": "BW004: Espada Folha<br>BW010: Espada Folha<br>XY058: Folha Lâmina",
       "clips": "[ouvir BW004](</snippets/BW004_00-03-13.66_Leaf_Blade.m4a>) · [ouvir BW010](</snippets/BW010_00-19-47.11_Leaf_Blade.m4a>) · [ouvir XY058](</snippets/XY058_00-15-47.60_Leaf_Blade_second.m4a>)"
     },
     {
@@ -885,7 +885,7 @@
     {
       "attack": "[Mirror Shot](<https://bulbapedia.bulbagarden.net/wiki/Mirror_Shot_(move)>)",
       "bulbapedia": "Tiro Gelado (BW079–present) / Tiro Espelhado (M11)",
-      "portuguese": "M11: Tiro Espelhado<br>BW079, BW107: Tiro Gelado",
+      "portuguese": "M11: Tiro Espelhado<br>BW079: Tiro Gelado<br>BW107: Tiro Gelado",
       "clips": "[ouvir M11](</snippets/M11_00-32-37.34_Mirror_Shot.m4a>) · [ouvir BW079](</snippets/BW079_00-06-00.47_Mirror_Shot.m4a>) · [ouvir BW107](</snippets/BW107_00-09-41.31_Mirror_Shot.m4a>)"
     },
     {
@@ -975,7 +975,7 @@
     {
       "attack": "[Poison Sting](<https://bulbapedia.bulbagarden.net/wiki/Poison_Sting_(move)>)",
       "bulbapedia": "Picada Venenosa",
-      "portuguese": "BW023, BW039, JN038: Ferroada Venenosa",
+      "portuguese": "Ferroada Venenosa",
       "clips": "[ouvir BW023](</snippets/BW023_00-08-05.43_Poison_Sting.m4a>) · [ouvir BW039](</snippets/BW039_00-13-46.02_Poison_Sting.m4a>) · [ouvir JN038](</snippets/JN038_00-16-22.24_Poison_Sting.m4a>)"
     },
     {
@@ -1185,7 +1185,7 @@
     {
       "attack": "[Sand Tomb](<https://bulbapedia.bulbagarden.net/wiki/Sand_Tomb_(move)>)",
       "bulbapedia": "Sepultura de Areia (DP044–present) / Queda de Areia (AG128–AG162)",
-      "portuguese": "AG162: Queda de Areia<br>DP044, JN113: Sepultura de Areia",
+      "portuguese": "AG162: Queda de Areia<br>DP044: Sepultura de Areia<br>JN113: Sepultura de Areia",
       "clips": "[ouvir AG162](</snippets/AG162_00-15-54.40_Queda_de_Areia.m4a>) · [ouvir DP044](</snippets/DP044_00-11-28.97_Sepultura_de_Areia.m4a>) · [ouvir JN113](</snippets/JN113_00-11-52.85_Sepultura_de_Areia.m4a>)"
     },
     {
@@ -1287,7 +1287,7 @@
     {
       "attack": "[Slam](<https://bulbapedia.bulbagarden.net/wiki/Slam_(move)>)",
       "bulbapedia": "Batida (Portugal)",
-      "portuguese": "BW077: Pancada<br>XY058: Pancada",
+      "portuguese": "Pancada",
       "clips": "[ouvir BW077](</snippets/BW077_00-00-53.12_Slam.m4a>) · [ouvir XY058](</snippets/XY058_00-09-36.39_Slam.m4a>)"
     },
     {
@@ -1479,7 +1479,7 @@
     {
       "attack": "[ThunderShock](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Shock_(move)>)",
       "bulbapedia": "Raio-Trovão / Choque Trovão",
-      "portuguese": "BW041: Trovoada de Choque<br>BW067, XY004, JN098: Raio-Trovão",
+      "portuguese": "BW041: Trovoada de Choque<br>BW067: Raio-Trovão<br>XY004: Raio-Trovão<br>JN098: Raio-Trovão",
       "clips": "[ouvir BW041](</snippets/BW041_00-08-38.58_ThunderShock.m4a>) · [ouvir BW067](</snippets/BW067_00-17-07.04_ThunderShock.m4a>) · [ouvir XY004](</snippets/XY004_00-15-49.42_ThunderShock.m4a>) · [ouvir JN098](</snippets/JN098_00-09-29.23_ThunderShock.m4a>)"
     },
     {
@@ -1637,7 +1637,7 @@
   "items": [
     {
       "item": "[Antidote](<https://bulbapedia.bulbagarden.net/wiki/Antidote>)",
-      "bulbapedia": "Antídoto*",
+      "bulbapedia": "Antídoto",
       "portuguese": "Antídoto",
       "clips": "[ouvir BW022](</snippets/BW022_00-06-14.21_Antidote.m4a>) · [ouvir SM120](</snippets/SM120_00-06-16.09_Antidote.m4a>)"
     },
@@ -1686,7 +1686,7 @@
     {
       "item": "[Fresh Water](<https://bulbapedia.bulbagarden.net/wiki/Fresh_Water>)",
       "bulbapedia": "—",
-      "portuguese": "BW005: Água da montanha<br>AG095: descrição da água<br>OS137: Água limpa da montanha",
+      "portuguese": "OS137: Água limpa da montanha<br>AG095: descrição da água<br>BW005: Água da montanha",
       "clips": "[ouvir OS137](</snippets/OS137_00-03-40.71_Fresh_Water_context.m4a>) · [ouvir AG095](</snippets/AG095_00-10-19.47_Fresh_Water_context.m4a>) · [ouvir BW005](</snippets/BW005_00-04-42.23_Fresh_Water.m4a>)"
     },
     {
@@ -1770,7 +1770,7 @@
     {
       "item": "[Poké Ball](<https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ball>)",
       "bulbapedia": "Pokébola / Bola Poké*",
-      "portuguese": "Pokébola / Pokébolas",
+      "portuguese": "OS001: Pokébola<br>BW045: Pokébolas",
       "clips": "[ouvir OS001](</snippets/OS001_00-03-46.42_Poke_Ball.m4a>) · [ouvir BW045](</snippets/BW045_00-08-18.52_Poke_Ball.m4a>)"
     },
     {
@@ -1788,7 +1788,7 @@
     {
       "item": "[Sitrus Berry](<https://bulbapedia.bulbagarden.net/wiki/Sitrus_Berry>)",
       "bulbapedia": "—",
-      "portuguese": "BW127, XY101: Baga de Sitrus<br>DP168: Baga Sitrus",
+      "portuguese": "DP168: Baga Sitrus<br>BW127: Baga de Sitrus<br>XY101: Baga de Sitrus",
       "clips": "[ouvir DP168](</snippets/DP168_00-07-11.91_Sitrus_Berry.m4a>) · [ouvir BW127](</snippets/BW127_00-13-12.87_Chesto_Oran_Sitrus_Berries.m4a>) · [ouvir XY101](</snippets/XY101_00-13-09.86_Oran_Sitrus_Berries.m4a>)"
     },
     {
@@ -1806,8 +1806,8 @@
     {
       "item": "[Thunder Stone](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Stone>)",
       "bulbapedia": "Pedra Trovoada",
-      "portuguese": "BW069, JN035: Pedra Trovão<br>BW135: Pedra Trovoada",
-      "clips": "[ouvir BW135](</snippets/BW135_00-17-57.53_Thunder_Stone.m4a>) · [ouvir JN035](</snippets/JN035_00-06-34.73_Thunder_Stone.m4a>)"
+      "portuguese": "BW069: Pedra Trovão<br>BW135: Pedra Trovoada<br>JN035: Pedra Trovão",
+      "clips": "[ouvir BW069](</snippets/BW069_00-09-18.55_Thunder_Stone.m4a>) · [ouvir BW135](</snippets/BW135_00-17-57.53_Thunder_Stone.m4a>) · [ouvir JN035](</snippets/JN035_00-06-34.73_Thunder_Stone.m4a>)"
     },
     {
       "item": "[Vitamins](<https://bulbapedia.bulbagarden.net/wiki/Vitamins>) ([Calcium](<https://bulbapedia.bulbagarden.net/wiki/Calcium>), [Zinc](<https://bulbapedia.bulbagarden.net/wiki/Zinc>), [Carbos](<https://bulbapedia.bulbagarden.net/wiki/Carbos>), [Protein](<https://bulbapedia.bulbagarden.net/wiki/Protein>), [Iron](<https://bulbapedia.bulbagarden.net/wiki/Iron>))",
