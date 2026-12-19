@@ -59,21 +59,14 @@ h1 em { font-weight: 400; color: var(--green); }
 .stat { display: flex; gap: 10px; align-items: baseline; padding-right: 15px; }
 .stat strong { font: 24px var(--serif); color: var(--green-dark); }
 .stat span { font-size: 11px; color: #717970; }
-.stats-source { grid-column: 1 / -1; justify-self: end; color: #8a9088; font-size: 9px; letter-spacing: .03em; }
 
 
-.questions-section, .research-section, .notes-section { padding-top: 65px; scroll-margin-top: 22px; }
+.research-section, .notes-section { padding-top: 65px; scroll-margin-top: 22px; }
 .catalog-section { padding-top: 58px; }
 .section-kicker { margin-bottom: 14px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 25px; }
 .section-heading h2 { font: 500 clamp(31px, 4vw, 43px)/1.04 var(--serif); letter-spacing: -.035em; margin: 0 0 8px; }
 .section-heading p { color: var(--muted); font-size: 12px; margin: 0; line-height: 1.6; }
-.section-count { border-radius: 50%; width: 37px; height: 37px; border: 1px solid var(--line); display: grid; place-items: center; color: var(--red); font: 17px var(--serif); }
-.doubts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; }
-.doubt-card { min-height: 85px; padding: 15px 17px; background: #eeeae0; border-top: 2px solid #c9654e; color: #4a554c; font-size: 12px; line-height: 1.65; }
-.doubt-card::before { content: "?"; float: right; color: #c9654e; opacity: .8; font: italic 21px var(--serif); margin-left: 9px; }
-.doubt-card p { margin: 0; }
-.doubt-card strong { color: var(--ink); }
 .table-heading { margin-bottom: 19px; }
 .table-total { color: var(--green); font: 14px var(--serif); white-space: nowrap; padding-bottom: 3px; }
 .toolbar { display: flex; align-items: center; gap: 10px; padding: 12px 0; border-top: 1px solid var(--line); }
@@ -197,8 +190,7 @@ body.audio-dock-open .back-to-top { bottom: 110px; }
   .stat { display: block; }
   .stat strong { display: block; font-size: 20px; }
   .stat span { font-size: 9px; }
-  .stats-source { display: none; }
-  .questions-section, .research-section, .notes-section { padding-top: 50px; }
+  .research-section, .notes-section { padding-top: 50px; }
   .toolbar { flex-wrap: wrap; }
   .search-wrap { max-width: none; flex-basis: 100%; }
   .clear-button { margin-left: auto; }
