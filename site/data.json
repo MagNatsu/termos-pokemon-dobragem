@@ -1619,16 +1619,6 @@
       ]
     },
     {
-      "title": "Em falta",
-      "lines": [
-        "A tabela inclui apenas chamadas em que o nome do ataque é audível.",
-        "### Verificados sem chamada audível",
-        "- **Fire Pledge** — «Penhor de Fogo» em BW077, BW079 e BW084. BW092, SM022 e SM143 continuam sem chamada clara.",
-        "- **[Oblivion Wing](https://bulbapedia.bulbagarden.net/wiki/Oblivion_Wing_%28move%29)** — M17 e XYS05/S021 foram verificados; não encontrei o nome do ataque dito em PT-PT. A transcrição da dobragem inglesa de XYS05 só o identifica na descrição da ação. [Ouvir «Talonflame!» em XYS05](<snippets/XYS05_00-06-18.74_Oblivion_Wing_cena_PT.m4a>).",
-        "- **Mirror Move em BW064:** a legenda japonesa identifica o Mirror Move do Sigilyph aos 13:24. Procurei na dobragem até cinco minutos à volta da cena; no momento correspondente, a fala chama-lhe «hipnose», não «Ataque Espelhado»."
-      ]
-    },
-    {
       "title": "Fontes de episódios",
       "lines": [
         "As fontes de episódios PT‑PT e as regras para converter referências de temporada/código estão em `$sacar-episodio-dobrado`."

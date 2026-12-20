@@ -242,8 +242,7 @@ function renderMarkdownBlocks(lines, host) {
 function renderArchive(sections) {
   const host = $("#archive-sections");
   const visibleNotes = new Set([
-    "Inconsistências da dobragem",
-    "Em falta"
+    "Inconsistências da dobragem"
   ]);
   sections.forEach(function (section) {
     if (section.title === "Dúvidas (?)" || section.title === "Chamadas identificadas" || !visibleNotes.has(section.title)) return;
