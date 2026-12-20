@@ -12,5 +12,5 @@
 
 - Apresenta os snippets pela ordem dos episódios, do mais antigo para o mais recente.
 - Em ataques, itens e habilidades, segue na coluna Dobragem a mesma ordem dos botões de áudio da coluna Excerto.
-- Quando houver traduções diferentes, apresenta uma linha por episódio com o respetivo código. Se uma tradução se repetir, mantém cada ocorrência na posição do seu snippet. Quando todos os snippets tiverem a mesma tradução, basta apresentá-la uma vez.
+- Na coluna Dobragem, agrupa os códigos dos excertos consecutivos que tenham a mesma tradução, como em «XY001, SM071: Capa Reflexo». Se houver outra tradução pelo meio, mantém os grupos separados para respeitar a ordem dos áudios. Se todos os excertos tiverem a mesma tradução, apresenta-a uma só vez, sem códigos.
 - Confirma que cada código indicado na dobragem tem um áudio correspondente e que nenhum episódio ficou de fora.
