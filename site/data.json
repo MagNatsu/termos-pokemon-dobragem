@@ -230,7 +230,7 @@
     },
     {
       "attack": "[Cut](<https://bulbapedia.bulbagarden.net/wiki/Cut_(move)>)",
-      "bulbapedia": "Ataque Cortante (PC) / Corte / Cortar*",
+      "bulbapedia": "Ataque Cortante (PC) / Corte / Cortar",
       "portuguese": "Corte",
       "clips": "[ouvir BW010](</snippets/BW010_00-13-49.61_Cut.m4a>) · [ouvir XY037](</snippets/XY037_00-00-41.72_Cut_extra.m4a>)"
     },
@@ -494,7 +494,7 @@
     },
     {
       "attack": "[Fly](<https://bulbapedia.bulbagarden.net/wiki/Fly_(move)>)",
-      "bulbapedia": "Voo<br>Voar*",
+      "bulbapedia": "Voo<br>Voar",
       "portuguese": "Voo",
       "clips": "[ouvir EP131](</snippets/EP131_00-17-09.02_Fly.m4a>)"
     },
@@ -1370,7 +1370,7 @@
     },
     {
       "attack": "[Strength](<https://bulbapedia.bulbagarden.net/wiki/Strength_(move)>)",
-      "bulbapedia": "Pujança / Força *",
+      "bulbapedia": "Pujança / Força",
       "portuguese": "Pujança",
       "clips": "[ouvir DP145](</snippets/DP145_00-03-37.57_Strength_second.m4a>) · [ouvir BW071](</snippets/BW071_00-19-22.62_Strength.m4a>)"
     },
@@ -1412,7 +1412,7 @@
     },
     {
       "attack": "[Sweet Scent](<https://bulbapedia.bulbagarden.net/wiki/Sweet_Scent_(move)>)",
-      "bulbapedia": "Fragrância<br>Cheiro Doce*",
+      "bulbapedia": "Fragrância<br>Cheiro Doce",
       "portuguese": "Fragrância",
       "clips": "[ouvir XY109](</snippets/XY109_00-06-50.43_Sweet_Scent.m4a>) · [ouvir SM054](</snippets/SM054_00-04-28.84_Sweet_Scent.m4a>)"
     },
@@ -1614,7 +1614,8 @@
         "- **Hydro Pump / Hydro Cannon:** BW094 é Hydro Cannon; a identificação anterior como Hydro Pump estava errada.",
         "- **Psychic / Psyshock:** «Psíquico» é o nome de Psychic. BW035 chama Psyshock «Psíquico» por engano; BW045 e JN014 usam «Choque Psíquico».",
         "- **Quick Guard:** em BW063, a legenda japonesa enumera «Quick Guard» e «Iron Defense»; a dobragem chama ao primeiro «Ataque Rápido».",
-        "- **Leer / Mean Look:** «Mau Olhado» é usado tanto para Leer em DP116 como para Mean Look em BW."
+        "- **Leer / Mean Look:** «Mau Olhado» é usado tanto para Leer em DP116 como para Mean Look em BW.",
+        "- **Max Repel / Max Potion** — A dobragem portuguesa confunde os dois itens ao chamar «Poção Max» (BW069) e «Poção Máxima» (SM029) ao Max Repel. Em SM029, a Lillie explica que usou o spray para afastar Pokémon selvagens."
       ]
     },
     {
@@ -1769,7 +1770,7 @@
     },
     {
       "item": "[Poké Ball](<https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ball>)",
-      "bulbapedia": "Pokébola / Bola Poké*",
+      "bulbapedia": "Pokébola / Bola Poké",
       "portuguese": "OS001: Pokébola<br>BW045: Pokébolas",
       "clips": "[ouvir OS001](</snippets/OS001_00-03-46.42_Poke_Ball.m4a>) · [ouvir BW045](</snippets/BW045_00-08-18.52_Poke_Ball.m4a>)"
     },
@@ -1829,7 +1830,7 @@
     },
     {
       "item": "[X Attack](<https://bulbapedia.bulbagarden.net/wiki/X_Attack>)",
-      "bulbapedia": "X-Ataque / Ataque X*",
+      "bulbapedia": "X-Ataque / Ataque X",
       "portuguese": "Ataque X",
       "clips": "[ouvir BW038](</snippets/BW038_00-00-09.84_X_Attack.m4a>)"
     },
