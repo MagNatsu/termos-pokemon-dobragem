@@ -4,7 +4,7 @@
       "attack": "[Acid](<https://bulbapedia.bulbagarden.net/wiki/Acid_(move)>)",
       "bulbapedia": "—",
       "portuguese": "Ácido",
-      "clips": "[ouvir EP016](</snippets/EP016_00-03-37.99_Acid.m4a>) · [ouvir DP181](</snippets/DP181_00-08-20.43_Acid.m4a>) · [ouvir BW049](<snippets/BW049_00-07-10.55_Acid.m4a>) · [ouvir XY024](</snippets/XY024_00-17-27.81_Acid.m4a>)"
+      "clips": "[ouvir EP016](</snippets/EP016_00-03-37.99_Acid.m4a>) · [ouvir AG006](</snippets/AG006_00-05-34.95_Acid.m4a>) · [ouvir DP181](</snippets/DP181_00-08-20.43_Acid.m4a>) · [ouvir BW049](<snippets/BW049_00-07-10.55_Acid.m4a>) · [ouvir XY024](</snippets/XY024_00-17-27.81_Acid.m4a>)"
     },
     {
       "attack": "[Acrobatics](<https://bulbapedia.bulbagarden.net/wiki/Acrobatics_(move)>)",
@@ -208,7 +208,7 @@
       "attack": "[Counter](<https://bulbapedia.bulbagarden.net/wiki/Counter_(move)>)",
       "bulbapedia": "Contra-Ataque",
       "portuguese": "Contra-Ataque",
-      "clips": "[ouvir EP162](</snippets/EP162_00-18-13.99_Counter.m4a>) · [ouvir XY127](</snippets/XY127_00-12-00.04_Counter.m4a>) · [ouvir SM074](</snippets/SM074_00-16-40.00_Counter.m4a>)"
+      "clips": "[ouvir EP162](</snippets/EP162_00-18-13.99_Counter.m4a>) · [ouvir AG006](</snippets/AG006_00-15-06.66_Counter.m4a>) · [ouvir XY127](</snippets/XY127_00-12-00.04_Counter.m4a>) · [ouvir SM074](</snippets/SM074_00-16-40.00_Counter.m4a>)"
     },
     {
       "attack": "[Cross Chop](<https://bulbapedia.bulbagarden.net/wiki/Cross_Chop_(move)>)",
@@ -339,8 +339,8 @@
     {
       "attack": "[Drill Peck](<https://bulbapedia.bulbagarden.net/wiki/Drill_Peck_(move)>)",
       "bulbapedia": "Ataque Bicada (Pokémon Chronicles) / Bicada Escavadora (DP series)",
-      "portuguese": "EP131: Picada de Broca<br>DP061: Bicada Escavadora<br>BW086, SM142: Picada Escavadora",
-      "clips": "[ouvir EP131](</snippets/EP131_00-13-48.93_Drill_Peck.m4a>) · [ouvir DP061](</snippets/DP061_00-14-17.22_Drill_Peck.m4a>) · [ouvir BW086](</snippets/BW086_00-15-40.21_Drill_Peck.m4a>) · [ouvir SM142](</snippets/SM142_00-13-55.39_Drill_Peck_second.m4a>)"
+      "portuguese": "EP131: Picada de Broca<br>AG006: Bico Broca<br>DP061: Bicada Escavadora<br>BW086, SM142: Picada Escavadora",
+      "clips": "[ouvir EP131](</snippets/EP131_00-13-48.93_Drill_Peck.m4a>) · [ouvir AG006](</snippets/AG006_00-12-40.95_Drill_Peck.m4a>) · [ouvir DP061](</snippets/DP061_00-14-17.22_Drill_Peck.m4a>) · [ouvir BW086](</snippets/BW086_00-15-40.21_Drill_Peck.m4a>) · [ouvir SM142](</snippets/SM142_00-13-55.39_Drill_Peck_second.m4a>)"
     },
     {
       "attack": "[Drill Run](<https://bulbapedia.bulbagarden.net/wiki/Drill_Run_(move)>)",
@@ -525,8 +525,8 @@
     {
       "attack": "[Fury Attack](<https://bulbapedia.bulbagarden.net/wiki/Fury_Attack_(move)>)",
       "bulbapedia": "Ataque de Fúria",
-      "portuguese": "Ataque de Fúria",
-      "clips": "[ouvir EP058](</snippets/EP058_00-16-51.28_Fury_Attack.m4a>) · [ouvir DP118](</snippets/DP118_00-05-44.50_Fury_Attack.m4a>) · [ouvir BW055](</snippets/BW055_00-08-52.98_Fury_Attack.m4a>) · [ouvir XY036](</snippets/XY036_00-02-50.18_Fury_Attack.m4a>) · [ouvir SM084](</snippets/SM084_00-17-19.59_Fury_Attack.m4a>) · [ouvir JN033](</snippets/JN033_00-04-51.34_Fury_Attack_second.m4a>)"
+      "portuguese": "EP058: Ataque de Fúria<br>AG006: Fúria<br>AG014: Ataque Fúria<br>DP118, BW055, XY036, SM084, JN033: Ataque de Fúria",
+      "clips": "[ouvir EP058](</snippets/EP058_00-16-51.28_Fury_Attack.m4a>) · [ouvir AG006](</snippets/AG006_00-08-43.36_Fury_Attack.m4a>) · [ouvir AG014](</snippets/AG014_00-06-49.54_Fury_Attack.m4a>) · [ouvir DP118](</snippets/DP118_00-05-44.50_Fury_Attack.m4a>) · [ouvir BW055](</snippets/BW055_00-08-52.98_Fury_Attack.m4a>) · [ouvir XY036](</snippets/XY036_00-02-50.18_Fury_Attack.m4a>) · [ouvir SM084](</snippets/SM084_00-17-19.59_Fury_Attack.m4a>) · [ouvir JN033](</snippets/JN033_00-04-51.34_Fury_Attack_second.m4a>)"
     },
     {
       "attack": "[Fury Cutter](<https://bulbapedia.bulbagarden.net/wiki/Fury_Cutter_(move)>)",
@@ -783,8 +783,8 @@
     {
       "attack": "[Leer](<https://bulbapedia.bulbagarden.net/wiki/Leer_(move)>)",
       "bulbapedia": "Olhar Suspeito",
-      "portuguese": "DP116: Mau Olhado<br>BW017, BW093: Olhar Suspeito",
-      "clips": "[ouvir DP116](</snippets/DP116_00-11-03.77_Leer.m4a>) · [ouvir BW017](</snippets/BW017_00-05-20.80_Leer.m4a>) · [ouvir BW093](</snippets/BW093_00-02-30.53_Leer.m4a>)"
+      "portuguese": "EP023: Leer<br>DP116: Mau Olhado<br>BW017, BW093: Olhar Suspeito",
+      "clips": "[ouvir EP023](</snippets/EP023_00-12-39.90_Leer.m4a>) · [ouvir DP116](</snippets/DP116_00-11-03.77_Leer.m4a>) · [ouvir BW017](</snippets/BW017_00-05-20.80_Leer.m4a>) · [ouvir BW093](</snippets/BW093_00-02-30.53_Leer.m4a>)"
     },
     {
       "attack": "[Light Screen](<https://bulbapedia.bulbagarden.net/wiki/Light_Screen_(move)>)",
@@ -922,7 +922,7 @@
       "attack": "[Night Shade](<https://bulbapedia.bulbagarden.net/wiki/Night_Shade_(move)>)",
       "bulbapedia": "—",
       "portuguese": "Sombra Noturna",
-      "clips": "[ouvir DP102](</snippets/DP102_00-05-35.30_Night_Shade.m4a>) · [ouvir BW010](</snippets/BW010_00-19-07.20_Night_Shade.m4a>) · [ouvir JN018](</snippets/JN018_00-12-23.78_Night_Shade.m4a>)"
+      "clips": "[ouvir AG014](</snippets/AG014_00-10-53.01_Night_Shade.m4a>) · [ouvir DP102](</snippets/DP102_00-05-35.30_Night_Shade.m4a>) · [ouvir BW010](</snippets/BW010_00-19-07.20_Night_Shade.m4a>) · [ouvir JN018](</snippets/JN018_00-12-23.78_Night_Shade.m4a>)"
     },
     {
       "attack": "[Night Slash](<https://bulbapedia.bulbagarden.net/wiki/Night_Slash_(move)>)",
@@ -1317,8 +1317,8 @@
     {
       "attack": "[SmokeScreen](<https://bulbapedia.bulbagarden.net/wiki/Smokescreen_(move)>)",
       "bulbapedia": "Cortina de Fumo",
-      "portuguese": "Cortina de Fumo",
-      "clips": "[ouvir EP040](</snippets/EP040_00-10-24.79_SmokeScreen.m4a>) · [ouvir BW093](</snippets/BW093_00-14-59.06_SmokeScreen.m4a>) · [ouvir XY017](</snippets/XY017_00-03-47.61_SmokeScreen_second.m4a>)"
+      "portuguese": "EP040: Cortina de Fumo<br>AG006: Ecrã de Fumo<br>BW093, XY017: Cortina de Fumo",
+      "clips": "[ouvir EP040](</snippets/EP040_00-10-24.79_SmokeScreen.m4a>) · [ouvir AG006](</snippets/AG006_00-14-13.93_SmokeScreen.m4a>) · [ouvir BW093](</snippets/BW093_00-14-59.06_SmokeScreen.m4a>) · [ouvir XY017](</snippets/XY017_00-03-47.61_SmokeScreen_second.m4a>)"
     },
     {
       "attack": "[Snipe Shot](<https://bulbapedia.bulbagarden.net/wiki/Snipe_Shot_(move)>)",
