@@ -111,8 +111,8 @@
     {
       "attack": "[Blizzard](<https://bulbapedia.bulbagarden.net/wiki/Blizzard_(move)>)",
       "bulbapedia": "Tempestade (until Master Quest) / Tempestade de Neve (Master Quest and Advanced) / Tempestade (until final Advanced Series) / Geada (Diamond and Pearl Series)",
-      "portuguese": "AG110: Tempestade<br>AG190: Tempestade de Neve<br>DP176, BW031: Geada<br>BW079: Chuva de Gelo<br>XY081, JN102: Geada",
-      "clips": "[ouvir AG110](</snippets/AG110_00-13-51.43_Blizzard.m4a>) · [ouvir AG190](</snippets/AG190_00-13-42.60_Blizzard.m4a>) · [ouvir DP176](</snippets/DP176_00-09-46.94_Blizzard.m4a>) · [ouvir BW031](</snippets/BW031_00-18-48.77_Blizzard.m4a>) · [ouvir BW079](</snippets/BW079_00-13-34.21_Blizzard_second.m4a>) · [ouvir XY081](</snippets/XY081_00-16-09.78_Blizzard.m4a>) · [ouvir JN102](</snippets/JN102_00-16-04.89_Blizzard.m4a>)"
+      "portuguese": "EP238: Tempestade de Neve<br>AG110: Tempestade<br>AG190: Tempestade de Neve<br>DP176, BW031: Geada<br>BW079: Chuva de Gelo<br>XY081, JN102: Geada",
+      "clips": "[ouvir EP238](</snippets/EP238_00-11-44.28_Blizzard.m4a>) · [ouvir AG110](</snippets/AG110_00-13-51.43_Blizzard.m4a>) · [ouvir AG190](</snippets/AG190_00-13-42.60_Blizzard.m4a>) · [ouvir DP176](</snippets/DP176_00-09-46.94_Blizzard.m4a>) · [ouvir BW031](</snippets/BW031_00-18-48.77_Blizzard.m4a>) · [ouvir BW079](</snippets/BW079_00-13-34.21_Blizzard_second.m4a>) · [ouvir XY081](</snippets/XY081_00-16-09.78_Blizzard.m4a>) · [ouvir JN102](</snippets/JN102_00-16-04.89_Blizzard.m4a>)"
     },
     {
       "attack": "[Brave Bird](<https://bulbapedia.bulbagarden.net/wiki/Brave_Bird_(move)>)",
@@ -141,8 +141,8 @@
     {
       "attack": "[Bubblebeam](<https://bulbapedia.bulbagarden.net/wiki/Bubble_Beam_(move)>)",
       "bulbapedia": "Raio de Bolhas (Pokémon Chronicles) / Jacto de Bolhas (Diamond and Pearl series)",
-      "portuguese": "AG111: Raio de Bolhas<br>DP181, BW067, XY020, SM010, JN075: Jato de Bolhas",
-      "clips": "[ouvir AG111](</snippets/AG111_00-04-38.15_Bubblebeam.m4a>) · [ouvir DP181](</snippets/DP181_00-16-16.39_Bubblebeam.m4a>) · [ouvir BW067](</snippets/BW067_00-15-55.45_Bubble_Beam.m4a>) · [ouvir XY020](</snippets/XY020_00-16-50.92_Bubblebeam.m4a>) · [ouvir SM010](</snippets/SM010_00-07-37.97_Bubble_Beam.m4a>) · [ouvir JN075](</snippets/JN075_00-14-56.26_Bubblebeam.m4a>)"
+      "portuguese": "EP268: Feixe de Bolhas<br>AG111: Raio de Bolhas<br>DP181, BW067, XY020, SM010, JN075: Jato de Bolhas",
+      "clips": "[ouvir EP268](</snippets/EP268_00-08-39.28_Bubblebeam.m4a>) · [ouvir AG111](</snippets/AG111_00-04-38.15_Bubblebeam.m4a>) · [ouvir DP181](</snippets/DP181_00-16-16.39_Bubblebeam.m4a>) · [ouvir BW067](</snippets/BW067_00-15-55.45_Bubble_Beam.m4a>) · [ouvir XY020](</snippets/XY020_00-16-50.92_Bubblebeam.m4a>) · [ouvir SM010](</snippets/SM010_00-07-37.97_Bubble_Beam.m4a>) · [ouvir JN075](</snippets/JN075_00-14-56.26_Bubblebeam.m4a>)"
     },
     {
       "attack": "[Bug Bite](<https://bulbapedia.bulbagarden.net/wiki/Bug_Bite_(move)>)",
@@ -724,7 +724,7 @@
       "attack": "[Icy Wind](<https://bulbapedia.bulbagarden.net/wiki/Icy_Wind_(move)>)",
       "bulbapedia": "Vento Gelado",
       "portuguese": "Vento Gelado",
-      "clips": "[ouvir AG110](</snippets/AG110_00-14-17.70_Icy_Wind.m4a>) · [ouvir BW046](</snippets/BW046_00-03-58.36_Icy_Wind_PT.m4a>) · [ouvir SM134](</snippets/SM134_00-12-12.74_Icy_Wind.m4a>) · [ouvir JN087](</snippets/JN087_00-17-41.11_Icy_Wind.m4a>)"
+      "clips": "[ouvir EP268](</snippets/EP268_00-08-51.22_Icy_Wind.m4a>) · [ouvir AG110](</snippets/AG110_00-14-17.70_Icy_Wind.m4a>) · [ouvir BW046](</snippets/BW046_00-03-58.36_Icy_Wind_PT.m4a>) · [ouvir SM134](</snippets/SM134_00-12-12.74_Icy_Wind.m4a>) · [ouvir JN087](</snippets/JN087_00-17-41.11_Icy_Wind.m4a>)"
     },
     {
       "attack": "[Inferno](<https://bulbapedia.bulbagarden.net/wiki/Inferno_(move)>)",
@@ -1107,8 +1107,8 @@
     {
       "attack": "[Rest](<https://bulbapedia.bulbagarden.net/wiki/Rest_(move)>)",
       "bulbapedia": "Descansar<br>Repouso",
-      "portuguese": "AG160, AG162: Descanso<br>AG190: Repouso",
-      "clips": "[ouvir AG160](</snippets/AG160_00-17-25.80_Rest.m4a>) · [ouvir AG162](</snippets/AG162_00-08-28.14_Rest.m4a>) · [ouvir AG190](</snippets/AG190_00-15-19.55_Rest.m4a>)"
+      "portuguese": "EP238, AG160, AG162: Descanso<br>AG190: Repouso",
+      "clips": "[ouvir EP238](</snippets/EP238_00-15-26.52_Rest.m4a>) · [ouvir AG160](</snippets/AG160_00-17-25.80_Rest.m4a>) · [ouvir AG162](</snippets/AG162_00-08-28.14_Rest.m4a>) · [ouvir AG190](</snippets/AG190_00-15-19.55_Rest.m4a>)"
     },
     {
       "attack": "[Revenge](<https://bulbapedia.bulbagarden.net/wiki/Revenge_(move)>)",
