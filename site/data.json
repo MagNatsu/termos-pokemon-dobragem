@@ -21,8 +21,8 @@
     {
       "attack": "[Air Cutter](<https://bulbapedia.bulbagarden.net/wiki/Air_Cutter_(move)>)",
       "bulbapedia": "Ar Cortante (DP045, BW007–present)",
-      "portuguese": "AG132: Corte Aéreo<br>DP045: Ar Cortante<br>BW002: Corta Ar<br>BW036, SM084, JN020: Ar Cortante",
-      "clips": "[ouvir AG132](</snippets/AG132_00-17-47.66_Air_Cutter.m4a>) · [ouvir DP045](</snippets/DP045_00-06-35.09_Air_Cutter_PT.m4a>) · [ouvir BW002](</snippets/BW002_00-15-08.77_Air_Cutter.m4a>) · [ouvir BW036](</snippets/BW036_00-16-47.08_Air_Cutter.m4a>) · [ouvir SM084](</snippets/SM084_00-16-57.78_Air_Cutter.m4a>) · [ouvir JN020](</snippets/JN020_00-17-46.79_Air_Cutter.m4a>)"
+      "portuguese": "AG054: Cortador de Ar<br>AG132: Corte Aéreo<br>DP045: Ar Cortante<br>BW002: Corta Ar<br>BW036, SM084, JN020: Ar Cortante",
+      "clips": "[ouvir AG054](</snippets/AG054_00-09-52.67_Air_Cutter.m4a>) · [ouvir AG132](</snippets/AG132_00-17-47.66_Air_Cutter.m4a>) · [ouvir DP045](</snippets/DP045_00-06-35.09_Air_Cutter_PT.m4a>) · [ouvir BW002](</snippets/BW002_00-15-08.77_Air_Cutter.m4a>) · [ouvir BW036](</snippets/BW036_00-16-47.08_Air_Cutter.m4a>) · [ouvir SM084](</snippets/SM084_00-16-57.78_Air_Cutter.m4a>) · [ouvir JN020](</snippets/JN020_00-17-46.79_Air_Cutter.m4a>)"
     },
     {
       "attack": "[Air Slash](<https://bulbapedia.bulbagarden.net/wiki/Air_Slash_(move)>)",
@@ -225,8 +225,8 @@
     {
       "attack": "[Crush Claw](<https://bulbapedia.bulbagarden.net/wiki/Crush_Claw_(move)>)",
       "bulbapedia": "Garra Esmagadora (DP051–present) / Pata Demolidora (AG048)",
-      "portuguese": "Garra Esmagadora",
-      "clips": "[ouvir BW103](</snippets/BW103_00-17-05.31_Crush_Claw.m4a>) · [ouvir SM047](</snippets/SM047_00-13-53.17_Crush_Claw.m4a>)"
+      "portuguese": "AG048: Pata Demolidora<br>BW103, SM047: Garra Esmagadora",
+      "clips": "[ouvir AG048](</snippets/AG048_00-18-31.64_Crush_Claw.m4a>) · [ouvir BW103](</snippets/BW103_00-17-05.31_Crush_Claw.m4a>) · [ouvir SM047](</snippets/SM047_00-13-53.17_Crush_Claw.m4a>)"
     },
     {
       "attack": "[Cut](<https://bulbapedia.bulbagarden.net/wiki/Cut_(move)>)",
@@ -861,8 +861,8 @@
     {
       "attack": "[Meteor Mash](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Mash_(move)>)",
       "bulbapedia": "Força Meteórica (AG130–AG131, XY116–present) / Chuva de Meteoros (AG170) / Ataque Meteoro (AG169)",
-      "portuguese": "AG131: Força Meteórica<br>AG170: Chuva de Meteoros<br>XY116, JN114, JN114: Força Meteórica",
-      "clips": "[ouvir AG131](</snippets/AG131_00-12-58.13_Meteor_Mash.m4a>) · [ouvir AG170](</snippets/AG170_00-13-07.44_Meteor_Mash.m4a>) · [ouvir XY116](</snippets/XY116_00-08-39.83_Meteor_Mash.m4a>) · [ouvir JN114](</snippets/JN114_00-17-47.93_Meteor_Mash.m4a>) · [ouvir JN114](</snippets/JN114_00-18-49.57_Meteor_Mash.m4a>)"
+      "portuguese": "AG131: Força Meteórica<br>AG169: Ataque Meteoro<br>AG170: Chuva de Meteoros<br>XY116, JN114, JN114: Força Meteórica",
+      "clips": "[ouvir AG131](</snippets/AG131_00-12-58.13_Meteor_Mash.m4a>) · [ouvir AG169](</snippets/AG169_00-19-31.67_Meteor_Mash.m4a>) · [ouvir AG170](</snippets/AG170_00-13-07.44_Meteor_Mash.m4a>) · [ouvir XY116](</snippets/XY116_00-08-39.83_Meteor_Mash.m4a>) · [ouvir JN114](</snippets/JN114_00-17-47.93_Meteor_Mash.m4a>) · [ouvir JN114](</snippets/JN114_00-18-49.57_Meteor_Mash.m4a>)"
     },
     {
       "attack": "[Minimize](<https://bulbapedia.bulbagarden.net/wiki/Minimize_(move)>)",
@@ -1125,8 +1125,8 @@
     {
       "attack": "[Rock Blast](<https://bulbapedia.bulbagarden.net/wiki/Rock_Blast_(move)>)",
       "bulbapedia": "Carga de Pedra (DP114–present) / Pedrada (AG102)",
-      "portuguese": "Carga de Pedra",
-      "clips": "[ouvir DP114](</snippets/DP114_00-10-08.79_Rock_Blast.m4a>) · [ouvir BW107](</snippets/BW107_00-02-19.63_Rock_Blast.m4a>) · [ouvir JN118](</snippets/JN118_00-11-02.12_Rock_Blast.m4a>)"
+      "portuguese": "AG102: Pedrada<br>DP114, BW107, JN118: Carga de Pedra",
+      "clips": "[ouvir AG102](</snippets/AG102_00-19-20.49_Rock_Blast.m4a>) · [ouvir DP114](</snippets/DP114_00-10-08.79_Rock_Blast.m4a>) · [ouvir BW107](</snippets/BW107_00-02-19.63_Rock_Blast.m4a>) · [ouvir JN118](</snippets/JN118_00-11-02.12_Rock_Blast.m4a>)"
     },
     {
       "attack": "[Rock Climb](<https://bulbapedia.bulbagarden.net/wiki/Rock_Climb_(move)>)",
@@ -1287,8 +1287,8 @@
     {
       "attack": "[Slam](<https://bulbapedia.bulbagarden.net/wiki/Slam_(move)>)",
       "bulbapedia": "Batida (Portugal)",
-      "portuguese": "EP162: Ataque Esmagador<br>DP018, BW077, XY058: Pancada",
-      "clips": "[ouvir EP162](</snippets/EP162_00-16-39.33_Slam.m4a>) · [ouvir DP018](</snippets/DP018_00-02-48.54_Slam.m4a>) · [ouvir BW077](</snippets/BW077_00-00-53.12_Slam.m4a>) · [ouvir XY058](</snippets/XY058_00-09-36.39_Slam.m4a>)"
+      "portuguese": "EP162: Ataque Esmagador<br>AG053, DP018, BW077, XY058: Pancada",
+      "clips": "[ouvir EP162](</snippets/EP162_00-16-39.33_Slam.m4a>) · [ouvir AG053](</snippets/AG053_00-18-51.11_Slam.m4a>) · [ouvir DP018](</snippets/DP018_00-02-48.54_Slam.m4a>) · [ouvir BW077](</snippets/BW077_00-00-53.12_Slam.m4a>) · [ouvir XY058](</snippets/XY058_00-09-36.39_Slam.m4a>)"
     },
     {
       "attack": "[Slash](<https://bulbapedia.bulbagarden.net/wiki/Slash_(move)>)",
