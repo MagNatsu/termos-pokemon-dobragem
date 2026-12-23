@@ -93,8 +93,8 @@
     {
       "attack": "[Bind](<https://bulbapedia.bulbagarden.net/wiki/Bind_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "EP072: Ataque de Fusão<br>AG177: Aperto<br>DP108, BW073, SM043, JN036: Amarrar",
-      "clips": "[ouvir EP072](</snippets/EP072_00-11-39.15_Bind.m4a>) · [ouvir AG177](</snippets/AG177_00-11-52.36_Bind.m4a>) · [ouvir DP108](</snippets/DP108_00-08-49.24_Bind.m4a>) · [ouvir BW073](</snippets/BW073_00-14-42.73_Bind.m4a>) · [ouvir SM043](</snippets/SM043_00-09-05.73_Bind.m4a>) · [ouvir JN036](</snippets/JN036_00-03-52.81_Bind.m4a>)"
+      "portuguese": "EP072: Ataque de Fusão<br>EP176: Ataque de Envolver<br>EP271: Ataque Enrolado<br>AG177: Aperto<br>DP108, BW073, SM043, JN036: Amarrar",
+      "clips": "[ouvir EP072](</snippets/EP072_00-11-39.15_Bind.m4a>) · [ouvir EP176](</snippets/EP176_00-17-35.48_Bind.m4a>) · [ouvir EP271](</snippets/EP271_00-14-07.34_Bind.m4a>) · [ouvir AG177](</snippets/AG177_00-11-52.36_Bind.m4a>) · [ouvir DP108](</snippets/DP108_00-08-49.24_Bind.m4a>) · [ouvir BW073](</snippets/BW073_00-14-42.73_Bind.m4a>) · [ouvir SM043](</snippets/SM043_00-09-05.73_Bind.m4a>) · [ouvir JN036](</snippets/JN036_00-03-52.81_Bind.m4a>)"
     },
     {
       "attack": "[Bite](<https://bulbapedia.bulbagarden.net/wiki/Bite_(move)>)",
@@ -639,8 +639,8 @@
     {
       "attack": "[Horn Attack](<https://bulbapedia.bulbagarden.net/wiki/Horn_Attack_(move)>)",
       "bulbapedia": "Golpe de Chifre",
-      "portuguese": "EP269: Marrada<br>AG110: Ataque Chifre<br>DP189, JN021: Ataque de Chifre",
-      "clips": "[ouvir EP269](</snippets/EP269_00-16-42.77_Horn_Attack.m4a>) · [ouvir AG110](</snippets/AG110_00-16-05.17_Horn_Attack_second.m4a>) · [ouvir DP189](</snippets/DP189_00-02-49.43_Horn_Attack.m4a>) · [ouvir JN021](</snippets/JN021_00-04-38.46_Horn_Attack.m4a>)"
+      "portuguese": "EP091: Ataque Corno<br>EP269: Marrada<br>AG110: Ataque Chifre<br>DP189, JN021: Ataque de Chifre",
+      "clips": "[ouvir EP091](</snippets/EP091_00-06-36.68_Horn_Attack.m4a>) · [ouvir EP269](</snippets/EP269_00-16-42.77_Horn_Attack.m4a>) · [ouvir AG110](</snippets/AG110_00-16-05.17_Horn_Attack_second.m4a>) · [ouvir DP189](</snippets/DP189_00-02-49.43_Horn_Attack.m4a>) · [ouvir JN021](</snippets/JN021_00-04-38.46_Horn_Attack.m4a>)"
     },
     {
       "attack": "[Horn Drill](<https://bulbapedia.bulbagarden.net/wiki/Horn_Drill_(move)>)",
@@ -669,8 +669,8 @@
     {
       "attack": "[Hyper Beam](<https://bulbapedia.bulbagarden.net/wiki/Hyper_Beam_(move)>)",
       "bulbapedia": "Hiper-Raio / Hiperfarol",
-      "portuguese": "EP075: Hiper-Raio<br>EP253: Feixe de Fogo<br>AG111, DP052, BW023, XY054, JN116: Hiper-Raio",
-      "clips": "[ouvir EP075](</snippets/EP075_00-18-32.09_Hyper_Beam.m4a>) · [ouvir EP253](</snippets/EP253_00-17-27.43_Hyper_Beam.m4a>) · [ouvir AG111](</snippets/AG111_00-09-53.72_Hyper_Beam.m4a>) · [ouvir DP052](</snippets/DP052_00-07-56.74_Hyper_Beam.m4a>) · [ouvir BW023](</snippets/BW023_00-15-29.42_Hyper_Beam.m4a>) · [ouvir XY054](</snippets/XY054_00-12-28.25_Hyper_Beam_extra.m4a>) · [ouvir JN116](</snippets/JN116_00-04-51.52_Hyper_Beam.m4a>)"
+      "portuguese": "EP075: Hiper-Raio<br>EP253: Feixe de Fogo<br>EP271: Hiperfeixe<br>AG111, DP052, BW023, XY054, JN116: Hiper-Raio",
+      "clips": "[ouvir EP075](</snippets/EP075_00-18-32.09_Hyper_Beam.m4a>) · [ouvir EP253](</snippets/EP253_00-17-27.43_Hyper_Beam.m4a>) · [ouvir EP271](</snippets/EP271_00-14-04.09_Hyper_Beam.m4a>) · [ouvir AG111](</snippets/AG111_00-09-53.72_Hyper_Beam.m4a>) · [ouvir DP052](</snippets/DP052_00-07-56.74_Hyper_Beam.m4a>) · [ouvir BW023](</snippets/BW023_00-15-29.42_Hyper_Beam.m4a>) · [ouvir XY054](</snippets/XY054_00-12-28.25_Hyper_Beam_extra.m4a>) · [ouvir JN116](</snippets/JN116_00-04-51.52_Hyper_Beam.m4a>)"
     },
     {
       "attack": "[Hyper Voice](<https://bulbapedia.bulbagarden.net/wiki/Hyper_Voice_(move)>)",
@@ -975,8 +975,8 @@
     {
       "attack": "[Poison Sting](<https://bulbapedia.bulbagarden.net/wiki/Poison_Sting_(move)>)",
       "bulbapedia": "Picada Venenosa",
-      "portuguese": "EP131: Espigão Envenenado<br>AG033: Ferrão Venenoso<br>DP190: Ferroadas Venenosas<br>BW023, BW039, XY132, JN038: Ferroada Venenosa",
-      "clips": "[ouvir EP131](</snippets/EP131_00-04-41.93_Poison_Sting.m4a>) · [ouvir AG033](</snippets/AG033_00-05-33.67_Poison_Sting.m4a>) · [ouvir DP190](</snippets/DP190_00-06-29.19_Poison_Sting.m4a>) · [ouvir BW023](</snippets/BW023_00-08-05.43_Poison_Sting.m4a>) · [ouvir BW039](</snippets/BW039_00-13-46.02_Poison_Sting.m4a>) · [ouvir XY132](</snippets/XY132_00-11-16.19_Poison_Sting.m4a>) · [ouvir JN038](</snippets/JN038_00-16-22.24_Poison_Sting.m4a>)"
+      "portuguese": "EP077: Espigão de Veneno<br>EP131: Espigão Envenenado<br>AG033: Ferrão Venenoso<br>DP190: Ferroadas Venenosas<br>BW023, BW039, XY132, JN038: Ferroada Venenosa",
+      "clips": "[ouvir EP077](</snippets/EP077_00-06-06.70_Poison_Sting.m4a>) · [ouvir EP131](</snippets/EP131_00-04-41.93_Poison_Sting.m4a>) · [ouvir AG033](</snippets/AG033_00-05-33.67_Poison_Sting.m4a>) · [ouvir DP190](</snippets/DP190_00-06-29.19_Poison_Sting.m4a>) · [ouvir BW023](</snippets/BW023_00-08-05.43_Poison_Sting.m4a>) · [ouvir BW039](</snippets/BW039_00-13-46.02_Poison_Sting.m4a>) · [ouvir XY132](</snippets/XY132_00-11-16.19_Poison_Sting.m4a>) · [ouvir JN038](</snippets/JN038_00-16-22.24_Poison_Sting.m4a>)"
     },
     {
       "attack": "[Poison Tail](<https://bulbapedia.bulbagarden.net/wiki/Poison_Tail_(move)>)",
@@ -1203,8 +1203,8 @@
     {
       "attack": "[Scratch](<https://bulbapedia.bulbagarden.net/wiki/Scratch_(move)>)",
       "bulbapedia": "Arranhadela",
-      "portuguese": "EP032: Arranhão<br>AG070: Ataque Arranhão<br>DP068, BW140, XY038, SM035: Arranhão",
-      "clips": "[ouvir EP032](</snippets/EP032_00-13-11.59_Scratch.m4a>) · [ouvir AG070](</snippets/AG070_00-07-28.28_Scratch.m4a>) · [ouvir DP068](</snippets/DP068_00-06-14.04_Scratch.m4a>) · [ouvir BW140](</snippets/BW140_00-08-06.60_Scratch.m4a>) · [ouvir XY038](</snippets/XY038_00-09-33.29_Scratch.m4a>) · [ouvir SM035](</snippets/SM035_00-15-44.13_Scratch.m4a>)"
+      "portuguese": "EP032: Arranhão<br>EP050: Arranhadelas<br>AG070: Ataque Arranhão<br>DP068, BW140, XY038, SM035: Arranhão",
+      "clips": "[ouvir EP032](</snippets/EP032_00-13-11.59_Scratch.m4a>) · [ouvir EP050](</snippets/EP050_00-15-17.05_Bite.m4a>) · [ouvir AG070](</snippets/AG070_00-07-28.28_Scratch.m4a>) · [ouvir DP068](</snippets/DP068_00-06-14.04_Scratch.m4a>) · [ouvir BW140](</snippets/BW140_00-08-06.60_Scratch.m4a>) · [ouvir XY038](</snippets/XY038_00-09-33.29_Scratch.m4a>) · [ouvir SM035](</snippets/SM035_00-15-44.13_Scratch.m4a>)"
     },
     {
       "attack": "[Screech](<https://bulbapedia.bulbagarden.net/wiki/Screech_(move)>)",
@@ -1383,8 +1383,8 @@
     {
       "attack": "[Stun Spore](<https://bulbapedia.bulbagarden.net/wiki/Stun_Spore_(move)>)",
       "bulbapedia": "Esporos Paralisantes / Esporos Atordoantes",
-      "portuguese": "EP007: Chuva Dourada<br>EP032: Espigão Atordoante<br>AG013: Esporos Tonteantes<br>AG151: Esporo Atordoante<br>DP061, BW029, XY012, JN029: Esporos Atordoantes",
-      "clips": "[ouvir EP007](</snippets/EP007_00-13-08.35_Stun_Spore.m4a>) · [ouvir EP032](</snippets/EP032_00-06-42.46_Stun_Spore.m4a>) · [ouvir AG013](</snippets/AG013_00-14-55.76_Stun_Spore.m4a>) · [ouvir AG151](</snippets/AG151_00-07-38.59_Stun_Spore.m4a>) · [ouvir DP061](</snippets/DP061_00-05-32.98_Stun_Spore.m4a>) · [ouvir BW029](</snippets/BW029_00-05-27.75_Stun_Spore.m4a>) · [ouvir XY012](</snippets/XY012_00-18-29.54_Stun_Spore.m4a>) · [ouvir JN029](</snippets/JN029_00-04-30.33_Stun_Spore_PT.m4a>)"
+      "portuguese": "EP007: Chuva Dourada<br>EP021: Ataque Atordoante<br>EP032: Espigão Atordoante<br>AG013: Esporos Tonteantes<br>AG151: Esporo Atordoante<br>DP061, BW029, XY012, JN029: Esporos Atordoantes",
+      "clips": "[ouvir EP007](</snippets/EP007_00-13-08.35_Stun_Spore.m4a>) · [ouvir EP021](</snippets/EP021_00-09-38.48_Stun_Spore.m4a>) · [ouvir EP032](</snippets/EP032_00-06-42.46_Stun_Spore.m4a>) · [ouvir AG013](</snippets/AG013_00-14-55.76_Stun_Spore.m4a>) · [ouvir AG151](</snippets/AG151_00-07-38.59_Stun_Spore.m4a>) · [ouvir DP061](</snippets/DP061_00-05-32.98_Stun_Spore.m4a>) · [ouvir BW029](</snippets/BW029_00-05-27.75_Stun_Spore.m4a>) · [ouvir XY012](</snippets/XY012_00-18-29.54_Stun_Spore.m4a>) · [ouvir JN029](</snippets/JN029_00-04-30.33_Stun_Spore_PT.m4a>)"
     },
     {
       "attack": "[Substitute](<https://bulbapedia.bulbagarden.net/wiki/Substitute_(move)>)",
