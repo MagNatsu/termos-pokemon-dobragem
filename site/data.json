@@ -2096,11 +2096,81 @@
       "bulbapedia": "Repercussão"
     },
     {
+      "ability": "[Ice Body](<https://bulbapedia.bulbagarden.net/wiki/Ice_Body_(Ability)>)",
+      "heard": "Corpo Gelo",
+      "episode": "XY120",
+      "clips": "[ouvir XY120](</snippets/XY120_00-08-37.67_Ice_Body.m4a>)",
+      "bulbapedia": "Corpo de Gelo"
+    },
+    {
+      "ability": "[Solid Rock](<https://bulbapedia.bulbagarden.net/wiki/Solid_Rock_(Ability)>)",
+      "heard": "Rocha Sólida",
+      "episode": "DP141",
+      "clips": "[ouvir DP141](</snippets/DP141_00-10-18.68_Solid_Rock.m4a>)",
+      "bulbapedia": "Rocha Sólida"
+    },
+    {
+      "ability": "[Snow Warning](<https://bulbapedia.bulbagarden.net/wiki/Snow_Warning_(Ability)>)",
+      "heard": "Alerta de Neve",
+      "episode": "BW140",
+      "clips": "[ouvir BW140](</snippets/BW140_00-13-48.48_Snow_Warning.m4a>)",
+      "bulbapedia": "Alerta de Neve"
+    },
+    {
+      "ability": "[Justified](<https://bulbapedia.bulbagarden.net/wiki/Justified_(Ability)>)",
+      "heard": "Justiceiro",
+      "episode": "JN060",
+      "clips": "[ouvir JN060](</snippets/JN060_00-17-42.19_Justified.m4a>)",
+      "bulbapedia": "Justiceiro"
+    },
+    {
       "ability": "[Sap Sipper](<https://bulbapedia.bulbagarden.net/wiki/Sap_Sipper_(Ability)>)",
       "heard": "Suga-Seiva",
       "episode": "BW093",
       "clips": "[ouvir BW093](</snippets/BW093_00-01-32.01_Sap_Sipper.m4a>)",
       "bulbapedia": "Suga-Seiva"
+    },
+    {
+      "ability": "[Prankster](<https://bulbapedia.bulbagarden.net/wiki/Prankster_(Ability)>)",
+      "heard": "Malandro",
+      "episode": "XY093",
+      "clips": "[ouvir XY093](</snippets/XY093_00-05-18.42_Prankster.m4a>)",
+      "bulbapedia": "Malandro"
+    },
+    {
+      "ability": "[Strong Jaw](<https://bulbapedia.bulbagarden.net/wiki/Strong_Jaw_(Ability)>)",
+      "heard": "Mandíbula Forte",
+      "episode": "JN118",
+      "clips": "[ouvir JN118](</snippets/JN118_00-03-34.98_Strong_Jaw.m4a>)",
+      "bulbapedia": "Mandíbula Forte"
+    },
+    {
+      "ability": "[Mega Launcher](<https://bulbapedia.bulbagarden.net/wiki/Mega_Launcher_(Ability)>)",
+      "heard": "Megalançador",
+      "episode": "XY119",
+      "clips": "[ouvir XY119](</snippets/XY119_00-11-03.07_Mega_Launcher.m4a>)",
+      "bulbapedia": "Megalançador"
+    },
+    {
+      "ability": "[Comatose](<https://bulbapedia.bulbagarden.net/wiki/Comatose_(Ability)>)",
+      "heard": "Comatoso",
+      "episode": "SM013",
+      "clips": "[ouvir SM013](</snippets/SM013_00-11-28.46_Comatose.m4a>)",
+      "bulbapedia": "Comatoso"
+    },
+    {
+      "ability": "[Battery](<https://bulbapedia.bulbagarden.net/wiki/Battery_(Ability)>)",
+      "heard": "Bateria",
+      "episode": "SM026",
+      "clips": "[ouvir SM026](</snippets/SM026_00-03-54.85_Battery.m4a>)",
+      "bulbapedia": "Bateria"
+    },
+    {
+      "ability": "[Tangling Hair](<https://bulbapedia.bulbagarden.net/wiki/Tangling_Hair_(Ability)>)",
+      "heard": "Cabelos Rebeldes",
+      "episode": "SM023",
+      "clips": "[ouvir SM023](</snippets/SM023_00-16-45.74_Tangling_Hair.m4a>)",
+      "bulbapedia": "Cabelos Rebeldes"
     },
     {
       "ability": "[Libero](<https://bulbapedia.bulbagarden.net/wiki/Libero_(Ability)>)",
