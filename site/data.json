@@ -21,7 +21,7 @@
     {
       "attack": "[Air Cutter](<https://bulbapedia.bulbagarden.net/wiki/Air_Cutter_(move)>)",
       "bulbapedia": "Ar Cortante (DP045, BW007–present)",
-      "portuguese": "AG054: Cortador de Ar<br>AG132: Corte Aéreo<br>DP045: Ar Cortante<br>DP118: Corta o Ar<br>BW002: Corta Ar<br>BW036, SM084, JN020: Ar Cortante",
+      "portuguese": "AG054: Cortador de Ar<br>AG132: Corte Aéreo<br>DP045, BW036, SM084, JN020: Ar Cortante<br>DP118: Corta o Ar<br>BW002: Corta Ar",
       "clips": "[ouvir AG054](</snippets/AG054_00-09-52.67_Air_Cutter.m4a>) · [ouvir AG132](</snippets/AG132_00-17-47.66_Air_Cutter.m4a>) · [ouvir DP045](</snippets/DP045_00-06-35.09_Air_Cutter_PT.m4a>) · [ouvir DP118](</snippets/DP118_00-06-37.69_Air_Cutter.m4a>) · [ouvir BW002](</snippets/BW002_00-15-08.77_Air_Cutter.m4a>) · [ouvir BW036](</snippets/BW036_00-16-47.08_Air_Cutter.m4a>) · [ouvir SM084](</snippets/SM084_00-16-57.78_Air_Cutter.m4a>) · [ouvir JN020](</snippets/JN020_00-17-46.79_Air_Cutter.m4a>)"
     },
     {
@@ -45,7 +45,7 @@
     {
       "attack": "[Aqua Ring](<https://bulbapedia.bulbagarden.net/wiki/Aqua_Ring_(move)>)",
       "bulbapedia": "Água Armilar (DP075, BW067–present)",
-      "portuguese": "DP075: Água Armilar<br>DP174: Anel de Água<br>BW067: Água Armilar",
+      "portuguese": "DP075, BW067: Água Armilar<br>DP174: Anel de Água",
       "clips": "[ouvir DP075](</snippets/DP075_00-18-10.08_Aqua_Ring.m4a>) · [ouvir DP174](</snippets/DP174_00-14-15.97_Aqua_Ring.m4a>) · [ouvir BW067](</snippets/BW067_00-18-11.17_Aqua_Ring.m4a>)"
     },
     {
@@ -57,7 +57,7 @@
     {
       "attack": "[Arm Thrust](<https://bulbapedia.bulbagarden.net/wiki/Arm_Thrust_(move)>)",
       "bulbapedia": "Impulso de Braços (DP128–present) / Empurrão (AG131–AG149) / Impulso de Braço (AG020–AG031)",
-      "portuguese": "AG020: Impulso de Braço<br>DP128: Impulso de Braços<br>BW071: Empurrão<br>BW103: Impulso de braços<br>XY095, SM010, JN007: Empurrão",
+      "portuguese": "AG020: Impulso de Braço<br>DP128, BW103: Impulso de Braços<br>BW071, XY095, SM010, JN007: Empurrão",
       "clips": "[ouvir AG020](</snippets/AG020_00-15-30.03_Arm_Thrust.m4a>) · [ouvir DP128](</snippets/DP128_00-11-26.26_Arm_Thrust.m4a>) · [ouvir BW071](</snippets/BW071_00-18-27.53_Arm_Thrust.m4a>) · [ouvir BW103](</snippets/BW103_00-16-12.59_Arm_Thrust.m4a>) · [ouvir XY095](</snippets/XY095_00-09-57.41_Arm_Thrust.m4a>) · [ouvir SM010](</snippets/SM010_00-11-49.32_Arm_Thrust.m4a>) · [ouvir JN007](</snippets/JN007_00-14-06.58_Arm_Thrust_second.m4a>)"
     },
     {
@@ -111,7 +111,7 @@
     {
       "attack": "[Blizzard](<https://bulbapedia.bulbagarden.net/wiki/Blizzard_(move)>)",
       "bulbapedia": "Tempestade (until Master Quest) / Tempestade de Neve (Master Quest and Advanced) / Tempestade (until final Advanced Series) / Geada (Diamond and Pearl Series)",
-      "portuguese": "EP238: Tempestade de Neve<br>AG110: Tempestade<br>AG190: Tempestade de Neve<br>DP176, BW031: Geada<br>BW079: Chuva de Gelo<br>XY081, JN102: Geada",
+      "portuguese": "EP238, AG190: Tempestade de Neve<br>AG110: Tempestade<br>DP176, BW031, XY081, JN102: Geada<br>BW079: Chuva de Gelo",
       "clips": "[ouvir EP238](</snippets/EP238_00-11-44.28_Blizzard.m4a>) · [ouvir AG110](</snippets/AG110_00-13-51.43_Blizzard.m4a>) · [ouvir AG190](</snippets/AG190_00-13-42.60_Blizzard.m4a>) · [ouvir DP176](</snippets/DP176_00-09-46.94_Blizzard.m4a>) · [ouvir BW031](</snippets/BW031_00-18-48.77_Blizzard.m4a>) · [ouvir BW079](</snippets/BW079_00-13-34.21_Blizzard_second.m4a>) · [ouvir XY081](</snippets/XY081_00-16-09.78_Blizzard.m4a>) · [ouvir JN102](</snippets/JN102_00-16-04.89_Blizzard.m4a>)"
     },
     {
@@ -159,7 +159,7 @@
     {
       "attack": "[Bullet Seed](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Seed_(move)>)",
       "bulbapedia": "Semente de Bala (AG037, AG149–AG172, AG178–AG191, DP060–present) / Bala de Semente (DP004–DP052) / Bala Semente (AG174) / Sementes Bala (AG041–AG140)",
-      "portuguese": "AG037: Semente-Bala<br>AG110: Sementes Bala<br>AG174: Bala Semente<br>DP052: Bala de Semente<br>DP181, BW005: Semente-Bala<br>XY073: Semente Bala<br>SM097, JN105: Semente-Bala",
+      "portuguese": "AG037, DP181, BW005, SM097, JN105: Semente-Bala<br>AG110: Sementes Bala<br>AG174: Bala Semente<br>DP052: Bala de Semente<br>XY073: Semente Bala",
       "clips": "[ouvir AG037](</snippets/AG037_00-13-49.40_Bullet_Seed.m4a>) · [ouvir AG110](</snippets/AG110_00-20-06.37_Bullet_Seed.m4a>) · [ouvir AG174](</snippets/AG174_00-13-19.27_Bullet_Seed.m4a>) · [ouvir DP052](</snippets/DP052_00-02-29.06_Bullet_Seed.m4a>) · [ouvir DP181](</snippets/DP181_00-15-41.27_Bullet_Seed.m4a>) · [ouvir BW005](</snippets/BW005_00-19-50.00_Bullet_Seed.m4a>) · [ouvir XY073](</snippets/XY073_00-08-48.43_Bullet_Seed.m4a>) · [ouvir SM097](</snippets/SM097_00-11-09.84_Bullet_Seed.m4a>) · [ouvir JN105](</snippets/JN105_00-11-28.89_Bullet_Seed.m4a>)"
     },
     {
@@ -255,7 +255,7 @@
     {
       "attack": "[Dig](<https://bulbapedia.bulbagarden.net/wiki/Dig_(move)>)",
       "bulbapedia": "Escavar (Pokémon Chronicles) / Cavar (Diamond and Pearl series)",
-      "portuguese": "EP162: Cavar<br>AG128: Escavar<br>DP052, BW005, XY088, SM043, JN068: Cavar",
+      "portuguese": "EP162, DP052, BW005, XY088, SM043, JN068: Cavar<br>AG128: Escavar",
       "clips": "[ouvir EP162](</snippets/EP162_00-09-28.49_Dig.m4a>) · [ouvir AG128](</snippets/AG128_00-17-25.73_Dig.m4a>) · [ouvir DP052](</snippets/DP052_00-13-43.71_Dig.m4a>) · [ouvir BW005](</snippets/BW005_00-10-08.01_Dig.m4a>) · [ouvir XY088](</snippets/XY088_00-18-53.36_Dig_second.m4a>) · [ouvir SM043](</snippets/SM043_00-09-31.46_Dig.m4a>) · [ouvir JN068](</snippets/JN068_00-13-20.89_Dig.m4a>)"
     },
     {
@@ -279,13 +279,13 @@
     {
       "attack": "[Double-Edge](<https://bulbapedia.bulbagarden.net/wiki/Double-Edge_(move)>)",
       "bulbapedia": "Palmada Dupla (Pokémon Chronicles) / Lâmina Dupla (Diamond and Pearl Series)",
-      "portuguese": "EP063: Ataque Duas Lâminas<br>AG128: Arma Dupla<br>DP016, BW106: Lâmina Dupla<br>SM120: Rajada de Fogo<br>JN020: Lâmina Dupla",
+      "portuguese": "EP063: Ataque Duas Lâminas<br>AG128: Arma Dupla<br>DP016, BW106, JN020: Lâmina Dupla<br>SM120: Rajada de Fogo",
       "clips": "[ouvir EP063](</snippets/EP063_00-16-34.61_Double_Edge.m4a>) · [ouvir AG128](</snippets/AG128_00-17-59.18_Double_Edge.m4a>) · [ouvir DP016](</snippets/DP016_00-17-47.91_Double_Edge_second.m4a>) · [ouvir BW106](</snippets/BW106_00-06-01.04_Double-Edge.m4a>) · [ouvir SM120](</snippets/SM120_00-09-12.68_Double_Edge.m4a>) · [ouvir JN020](</snippets/JN020_00-04-13.81_Double_Edge.m4a>)"
     },
     {
       "attack": "[DoubleSlap](<https://bulbapedia.bulbagarden.net/wiki/Double_Slap_(move)>)",
       "bulbapedia": "Palmada Dupla (PC)",
-      "portuguese": "EP062: Chapada Dupla<br>AG062: Palmada Dupla<br>DP030: Bofetada Dupla<br>BW013, XY012, SM066, JN025: Palmada Dupla",
+      "portuguese": "EP062: Chapada Dupla<br>AG062, BW013, XY012, SM066, JN025: Palmada Dupla<br>DP030: Bofetada Dupla",
       "clips": "[ouvir EP062](</snippets/EP062_00-13-15.74_DoubleSlap.m4a>) · [ouvir AG062](</snippets/AG062_00-06-40.07_DoubleSlap.m4a>) · [ouvir DP030](</snippets/DP030_00-02-30.99_DoubleSlap.m4a>) · [ouvir BW013](</snippets/BW013_00-08-03.44_DoubleSlap.m4a>) · [ouvir XY012](</snippets/XY012_00-16-09.79_DoubleSlap.m4a>) · [ouvir SM066](</snippets/SM066_00-05-37.18_DoubleSlap.m4a>) · [ouvir JN025](</snippets/JN025_00-12-50.95_DoubleSlap_second.m4a>)"
     },
     {
@@ -303,7 +303,7 @@
     {
       "attack": "[Dragon Claw](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Claw_(move)>)",
       "bulbapedia": "Garra Dragão (AG013–AG098, DP097–present) / Garra do Dragão (AG101)",
-      "portuguese": "AG013: Garra Dragão<br>AG101: Garra de Dragão<br>DP114, BW027, XY116, SM129, JN125: Garra Dragão",
+      "portuguese": "AG013, DP114, BW027, XY116, SM129, JN125: Garra Dragão<br>AG101: Garra de Dragão",
       "clips": "[ouvir AG013](</snippets/AG013_00-12-32.63_Dragon_Claw.m4a>) · [ouvir AG101](</snippets/AG101_00-18-40.89_Dragon_Claw.m4a>) · [ouvir DP114](</snippets/DP114_00-15-01.97_Dragon_Claw.m4a>) · [ouvir BW027](</snippets/BW027_00-09-20.92_Dragon_Claw.m4a>) · [ouvir XY116](</snippets/XY116_00-10-56.79_Dragon_Claw.m4a>) · [ouvir SM129](</snippets/SM129_00-13-17.87_Dragon_Claw.m4a>) · [ouvir JN125](</snippets/JN125_00-15-31.37_Dragon_Claw_extra.m4a>)"
     },
     {
@@ -321,7 +321,7 @@
     {
       "attack": "[Dragon Rush](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Rush_(move)>)",
       "bulbapedia": "Ataque Dragão (DP118–present)<br>Ataque do Dragão (DP040)",
-      "portuguese": "DP040: Ataque do Dragão<br>BW085: Ataque Dragão<br>XY127: Meteoro Draco<br>SM118, JN131: Ataque Dragão",
+      "portuguese": "DP040: Ataque do Dragão<br>BW085, SM118, JN131: Ataque Dragão<br>XY127: Meteoro Draco",
       "clips": "[ouvir DP040](</snippets/DP040_00-06-30.76_Dragon_Rush.m4a>) · [ouvir BW085](</snippets/BW085_00-17-00.27_Dragon_Rush.m4a>) · [ouvir XY127](</snippets/XY127_00-01-55.00_Dragon_Rush.m4a>) · [ouvir SM118](</snippets/SM118_00-14-52.58_Dragon_Rush.m4a>) · [ouvir JN131](</snippets/JN131_00-10-35.12_Dragon_Rush.m4a>)"
     },
     {
@@ -417,7 +417,7 @@
     {
       "attack": "[Fire Fang](<https://bulbapedia.bulbagarden.net/wiki/Fire_Fang_(move)>)",
       "bulbapedia": "Presa de Fogo",
-      "portuguese": "DP187: Presa de Fogo<br>BW039: Presas de Fogo<br>BW125, XY073, SM056, JN007: Presa de Fogo",
+      "portuguese": "DP187, BW125, XY073, SM056, JN007: Presa de Fogo<br>BW039: Presas de Fogo",
       "clips": "[ouvir DP187](</snippets/DP187_00-09-28.73_Fire_Fang.m4a>) · [ouvir BW039](</snippets/BW039_00-18-28.83_Fire_Fang.m4a>) · [ouvir BW125](</snippets/BW125_00-18-46.41_Fire_Fang_extra.m4a>) · [ouvir XY073](</snippets/XY073_00-07-42.46_Fire_Fang_extra.m4a>) · [ouvir SM056](</snippets/SM056_00-03-29.14_Fire_Fang_extra.m4a>) · [ouvir JN007](</snippets/JN007_00-09-51.58_Fire_Fang.m4a>)"
     },
     {
@@ -435,7 +435,7 @@
     {
       "attack": "[Fire Spin](<https://bulbapedia.bulbagarden.net/wiki/Fire_Spin_(move)>)",
       "bulbapedia": "Espiral de Fogo / Peão de Fogo",
-      "portuguese": "EP028: Peão de Fogo<br>EP131: Rodopio de Fogo<br>EP253: Círculo de Fogo<br>AG078: Rodopio de Fogo<br>DP076, BW077, XY125, JN012: Espiral de Fogo",
+      "portuguese": "EP028: Peão de Fogo<br>EP131, AG078: Rodopio de Fogo<br>EP253: Círculo de Fogo<br>DP076, BW077, XY125, JN012: Espiral de Fogo",
       "clips": "[ouvir EP028](</snippets/EP028_00-16-15.59_Fire_Spin.m4a>) · [ouvir EP131](</snippets/EP131_00-19-05.27_Fire_Spin.m4a>) · [ouvir EP253](</snippets/EP253_00-17-17.18_Fire_Spin.m4a>) · [ouvir AG078](</snippets/AG078_00-03-56.29_Fire_Spin.m4a>) · [ouvir DP076](</snippets/DP076_00-18-18.40_Fire_Spin.m4a>) · [ouvir BW077](</snippets/BW077_00-14-48.79_Fire_Spin.m4a>) · [ouvir XY125](</snippets/XY125_00-09-46.13_Fire_Spin.m4a>) · [ouvir JN012](</snippets/JN012_00-10-58.93_Fire_Spin_second.m4a>)"
     },
     {
@@ -525,7 +525,7 @@
     {
       "attack": "[Fury Attack](<https://bulbapedia.bulbagarden.net/wiki/Fury_Attack_(move)>)",
       "bulbapedia": "Ataque de Fúria",
-      "portuguese": "EP058: Ataque de Fúria<br>AG006: Fúria<br>AG014: Ataque Fúria<br>DP118, BW055, XY036, SM084, JN094: Ataque de Fúria",
+      "portuguese": "EP058, DP118, BW055, XY036, SM084, JN094: Ataque de Fúria<br>AG006: Fúria<br>AG014: Ataque Fúria",
       "clips": "[ouvir EP058](</snippets/EP058_00-16-51.28_Fury_Attack.m4a>) · [ouvir AG006](</snippets/AG006_00-08-43.36_Fury_Attack.m4a>) · [ouvir AG014](</snippets/AG014_00-06-49.54_Fury_Attack.m4a>) · [ouvir DP118](</snippets/DP118_00-05-44.50_Fury_Attack.m4a>) · [ouvir BW055](</snippets/BW055_00-08-52.98_Fury_Attack.m4a>) · [ouvir XY036](</snippets/XY036_00-02-50.18_Fury_Attack.m4a>) · [ouvir SM084](</snippets/SM084_00-17-19.59_Fury_Attack.m4a>) · [ouvir JN094](</snippets/JN094_00-17-09.65_Fury_Attack.m4a>)"
     },
     {
@@ -645,7 +645,7 @@
     {
       "attack": "[Horn Drill](<https://bulbapedia.bulbagarden.net/wiki/Horn_Drill_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "EP061: Perfuração<br>AG110: Broca<br>DP057: Chifre Broca<br>BW061: Chifre-Broca<br>XY063: Chifre Broca<br>JN117: Chifre-Broca",
+      "portuguese": "EP061: Perfuração<br>AG110: Broca<br>DP057, XY063: Chifre Broca<br>BW061, JN117: Chifre-Broca",
       "clips": "[ouvir EP061](</snippets/EP061_00-13-51.99_Horn_Drill.m4a>) · [ouvir AG110](</snippets/AG110_00-12-40.45_Horn_Drill.m4a>) · [ouvir DP057](</snippets/DP057_00-14-31.98_Horn_Drill.m4a>) · [ouvir BW061](</snippets/BW061_00-15-58.71_Horn_Drill.m4a>) · [ouvir XY063](</snippets/XY063_00-18-29.74_Horn_Drill.m4a>) · [ouvir JN117](</snippets/JN117_00-06-52.69_Horn_Drill_second.m4a>)"
     },
     {
@@ -669,13 +669,13 @@
     {
       "attack": "[Hyper Beam](<https://bulbapedia.bulbagarden.net/wiki/Hyper_Beam_(move)>)",
       "bulbapedia": "Hiper-Raio / Hiperfarol",
-      "portuguese": "EP075: Hiper-Raio<br>EP091: Super-Raio<br>EP253: Feixe de Fogo<br>EP271: Hiperfeixe<br>AG111, DP052, BW023, XY054, JN116: Hiper-Raio",
+      "portuguese": "EP075, AG111, DP052, BW023, XY054, JN116: Hiper-Raio<br>EP091: Super-Raio<br>EP253: Feixe de Fogo<br>EP271: Hiperfeixe",
       "clips": "[ouvir EP075](</snippets/EP075_00-18-32.09_Hyper_Beam.m4a>) · [ouvir EP091](</snippets/EP091_00-17-23.55_Hyper_Beam.m4a>) · [ouvir EP253](</snippets/EP253_00-17-27.43_Hyper_Beam.m4a>) · [ouvir EP271](</snippets/EP271_00-14-04.09_Hyper_Beam.m4a>) · [ouvir AG111](</snippets/AG111_00-09-53.72_Hyper_Beam.m4a>) · [ouvir DP052](</snippets/DP052_00-07-56.74_Hyper_Beam.m4a>) · [ouvir BW023](</snippets/BW023_00-15-29.42_Hyper_Beam.m4a>) · [ouvir XY054](</snippets/XY054_00-12-28.25_Hyper_Beam_extra.m4a>) · [ouvir JN116](</snippets/JN116_00-04-51.52_Hyper_Beam.m4a>)"
     },
     {
       "attack": "[Hyper Voice](<https://bulbapedia.bulbagarden.net/wiki/Hyper_Voice_(move)>)",
       "bulbapedia": "Vozeirão (AG138–present) / Hipervoz (AG039–AG066)",
-      "portuguese": "AG066: Hipervoz<br>AG138: Vozeirão<br>DP161, BW096, XY109: Hipervoz",
+      "portuguese": "AG066, DP161, BW096, XY109: Hipervoz<br>AG138: Vozeirão",
       "clips": "[ouvir AG066](</snippets/AG066_00-08-55.15_Hyper_Voice.m4a>) · [ouvir AG138](</snippets/AG138_00-03-37.38_Hyper_Voice.m4a>) · [ouvir DP161](</snippets/DP161_00-17-07.48_Hyper_Voice.m4a>) · [ouvir BW096](</snippets/BW096_00-03-54.86_Hyper_Voice_second.m4a>) · [ouvir XY109](</snippets/XY109_00-11-36.27_Hyper_Voice.m4a>)"
     },
     {
@@ -747,7 +747,7 @@
     {
       "attack": "[Iron Tail](<https://bulbapedia.bulbagarden.net/wiki/Iron_Tail_(move)>)",
       "bulbapedia": "Cauda de Ferro (EP204–EP254, AG190–present) / Cauda de Aço (EP267–AG182)",
-      "portuguese": "EP254: Cauda de Ferro<br>AG111: Cauda de Aço<br>DP177, BW001, XY130, SM043, JN018: Cauda de Ferro",
+      "portuguese": "EP254, DP177, BW001, XY130, SM043, JN018: Cauda de Ferro<br>AG111: Cauda de Aço",
       "clips": "[ouvir EP254](</snippets/EP254_00-17-20.86_Iron_Tail.m4a>) · [ouvir AG111](</snippets/AG111_00-12-04.56_Iron_Tail.m4a>) · [ouvir DP177](</snippets/DP177_00-11-52.77_Iron_Tail.m4a>) · [ouvir BW001](</snippets/BW001_00-18-28.66_Iron_Tail.m4a>) · [ouvir XY130](</snippets/XY130_00-03-41.71_Iron_Tail.m4a>) · [ouvir SM043](</snippets/SM043_00-16-43.22_Iron_Tail.m4a>) · [ouvir JN018](</snippets/JN018_00-09-49.57_Iron_Tail_extra.m4a>)"
     },
     {
@@ -849,7 +849,7 @@
     {
       "attack": "[Metal Claw](<https://bulbapedia.bulbagarden.net/wiki/Metal_Claw_(move)>)",
       "bulbapedia": "Garra Metálica",
-      "portuguese": "EP270: Garra Metálica<br>AG078: Pata de Metal<br>DP068, BW033, XY116, SM142, JN117: Garra Metálica",
+      "portuguese": "EP270, DP068, BW033, XY116, SM142, JN117: Garra Metálica<br>AG078: Pata de Metal",
       "clips": "[ouvir EP270](</snippets/EP270_00-08-46.88_Metal_Claw.m4a>) · [ouvir AG078](</snippets/AG078_00-17-20.40_Metal_Claw.m4a>) · [ouvir DP068](</snippets/DP068_00-09-22.00_Metal_Claw.m4a>) · [ouvir BW033](</snippets/BW033_00-11-08.33_Metal_Claw.m4a>) · [ouvir XY116](</snippets/XY116_00-08-02.07_Metal_Claw.m4a>) · [ouvir SM142](</snippets/SM142_00-13-14.16_Metal_Claw_extra.m4a>) · [ouvir JN117](</snippets/JN117_00-04-28.55_Metal_Claw.m4a>)"
     },
     {
@@ -861,7 +861,7 @@
     {
       "attack": "[Meteor Mash](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Mash_(move)>)",
       "bulbapedia": "Força Meteórica (AG130–AG131, XY116–present) / Chuva de Meteoros (AG170) / Ataque Meteoro (AG169)",
-      "portuguese": "AG131: Força Meteórica<br>AG169: Ataque Meteoro<br>AG170: Chuva de Meteoros<br>XY116, JN114: Força Meteórica",
+      "portuguese": "AG131, XY116, JN114: Força Meteórica<br>AG169: Ataque Meteoro<br>AG170: Chuva de Meteoros",
       "clips": "[ouvir AG131](</snippets/AG131_00-12-58.13_Meteor_Mash.m4a>) · [ouvir AG169](</snippets/AG169_00-19-31.67_Meteor_Mash.m4a>) · [ouvir AG170](</snippets/AG170_00-13-07.44_Meteor_Mash.m4a>) · [ouvir XY116](</snippets/XY116_00-08-39.83_Meteor_Mash.m4a>) · [ouvir JN114](</snippets/JN114_00-18-49.57_Meteor_Mash.m4a>)"
     },
     {
@@ -873,7 +873,7 @@
     {
       "attack": "[Mirror Coat](<https://bulbapedia.bulbagarden.net/wiki/Mirror_Coat_(move)>)",
       "bulbapedia": "Capa Reflexo<br>Capa-Espelho",
-      "portuguese": "EP189: Camada Refletora<br>EP216: Manto Espelho<br>AG110: Capa Reflexo<br>DP079: Capa-Espelho<br>XY001, SM071: Capa Reflexo",
+      "portuguese": "EP189: Camada Refletora<br>EP216: Manto Espelho<br>AG110, XY001, SM071: Capa Reflexo<br>DP079: Capa-Espelho",
       "clips": "[ouvir EP189](</snippets/EP189_00-14-18.49_Mirror_Coat.m4a>) · [ouvir EP216](</snippets/EP216_00-14-22.78_Mirror_Coat.m4a>) · [ouvir AG110](</snippets/AG110_00-06-34.34_Mirror_Coat.m4a>) · [ouvir DP079](</snippets/DP079_00-13-36.86_Mirror_Coat.m4a>) · [ouvir XY001](</snippets/XY001_00-16-46.72_Mirror_Coat.m4a>) · [ouvir SM071](</snippets/SM071_00-17-39.28_Mirror_Coat.m4a>)"
     },
     {
@@ -903,7 +903,7 @@
     {
       "attack": "[Mud Shot](<https://bulbapedia.bulbagarden.net/wiki/Mud_Shot_(move)>)",
       "bulbapedia": "Arremesso de Lama (BW032, BW070–present) / Ataque de Lama (AG152, AG155–AG167) / Disparo de Lama (AG032) / Tiro de Lama (AG048, AG153) / Jato de Lama (AG098) / Tiro Lamacento (AG148) / Lamaçal (BW039–BW050)",
-      "portuguese": "AG032: Disparo de Lama<br>AG098: Jato de Lama<br>AG148: Tiro Lamacento<br>AG153: Tiro de Lama<br>AG167: Ataque de Lama<br>BW032: Arremesso de Lama<br>BW039: Lamaçal<br>XY012, SM120, JN113: Arremesso de Lama",
+      "portuguese": "AG032: Disparo de Lama<br>AG098: Jato de Lama<br>AG148: Tiro Lamacento<br>AG153: Tiro de Lama<br>AG167: Ataque de Lama<br>BW032, XY012, SM120, JN113: Arremesso de Lama<br>BW039: Lamaçal",
       "clips": "[ouvir AG032](</snippets/AG032_00-15-06.46_Mud_Shot.m4a>) · [ouvir AG098](</snippets/AG098_00-16-21.57_Mud_Shot.m4a>) · [ouvir AG148](</snippets/AG148_00-01-47.29_Mud_Shot.m4a>) · [ouvir AG153](</snippets/AG153_00-09-29.56_Mud_Shot.m4a>) · [ouvir AG167](</snippets/AG167_00-14-09.74_Mud_Shot.m4a>) · [ouvir BW032](</snippets/BW032_00-16-49.00_Mud_Shot.m4a>) · [ouvir BW039](</snippets/BW039_00-16-51.61_Mud_Shot_PT.m4a>) · [ouvir XY012](</snippets/XY012_00-15-44.76_Mud_Shot.m4a>) · [ouvir SM120](</snippets/SM120_00-08-39.24_Mud_Shot.m4a>) · [ouvir JN113](</snippets/JN113_00-14-20.70_Mud_Shot.m4a>)"
     },
     {
@@ -963,13 +963,13 @@
     {
       "attack": "[Pin Missile](<https://bulbapedia.bulbagarden.net/wiki/Pin_Missile_(move)>)",
       "bulbapedia": "Ataque Míssil / Míssil (Black and White series)",
-      "portuguese": "EP040: Míssil<br>EP216: Pin Missile<br>AG039: Míssil Espinho<br>DP052, BW053, XY083, SM134, JN115: Míssil",
+      "portuguese": "EP040, DP052, BW053, XY083, SM134, JN115: Míssil<br>EP216: Pin Missile<br>AG039: Míssil Espinho",
       "clips": "[ouvir EP040](</snippets/EP040_00-14-58.75_Pin_Missile.m4a>) · [ouvir EP216](</snippets/EP216_00-15-05.41_Pin_Missile.m4a>) · [ouvir AG039](</snippets/AG039_00-17-10.82_Pin_Missile.m4a>) · [ouvir DP052](</snippets/DP052_00-02-29.06_Pin_Missile.m4a>) · [ouvir BW053](</snippets/BW053_00-10-49.09_Pin_Missile.m4a>) · [ouvir XY083](</snippets/XY083_00-18-32.44_Pin_Missile_extra.m4a>) · [ouvir SM134](</snippets/SM134_00-14-35.19_Pin_Missile.m4a>) · [ouvir JN115](</snippets/JN115_00-12-59.75_Pin_Missile.m4a>)"
     },
     {
       "attack": "[Poison Powder](<https://bulbapedia.bulbagarden.net/wiki/Poison_Powder_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "AG151, DP168: Pó Venenoso<br>BW032: Esporos Venenosos<br>XY058, JN006: Pó Venenoso",
+      "portuguese": "AG151, DP168, XY058, JN006: Pó Venenoso<br>BW032: Esporos Venenosos",
       "clips": "[ouvir AG151](</snippets/AG151_00-07-38.59_Poison_Powder.m4a>) · [ouvir DP168](</snippets/DP168_00-12-49.65_Poison_Powder.m4a>) · [ouvir BW032](</snippets/BW032_00-05-33.04_Poison_Powder.m4a>) · [ouvir XY058](</snippets/XY058_00-14-03.79_Poison_Powder.m4a>) · [ouvir JN006](</snippets/JN006_00-14-26.41_Poison_Powder.m4a>)"
     },
     {
@@ -1017,7 +1017,7 @@
     {
       "attack": "[Psybeam](<https://bulbapedia.bulbagarden.net/wiki/Psybeam_(move)>)",
       "bulbapedia": "Raio Psíquico",
-      "portuguese": "EP032: Raio Psíquico<br>AG013: Feixe Psíquico<br>DP061, BW021, XY055, JN036: Raio Psíquico",
+      "portuguese": "EP032, DP061, BW021, XY055, JN036: Raio Psíquico<br>AG013: Feixe Psíquico",
       "clips": "[ouvir EP032](</snippets/EP032_00-06-57.11_Psybeam.m4a>) · [ouvir AG013](</snippets/AG013_00-16-03.35_Psybeam.m4a>) · [ouvir DP061](</snippets/DP061_00-14-23.15_Psybeam.m4a>) · [ouvir BW021](</snippets/BW021_00-05-12.01_Psybeam_PT.m4a>) · [ouvir XY055](</snippets/XY055_00-17-50.91_Psybeam_second.m4a>) · [ouvir JN036](</snippets/JN036_00-01-49.22_Psybeam.m4a>)"
     },
     {
@@ -1089,7 +1089,7 @@
     {
       "attack": "[Razor Wind](<https://bulbapedia.bulbagarden.net/wiki/Razor_Wind_(move)>)",
       "bulbapedia": "Vento Cortante",
-      "portuguese": "EP075: Vento Cortante<br>AG167: Lâmina de Vento<br>DP083, XY036: Vento Cortante",
+      "portuguese": "EP075, DP083, XY036: Vento Cortante<br>AG167: Lâmina de Vento",
       "clips": "[ouvir EP075](</snippets/EP075_00-18-11.89_Razor_Wind.m4a>) · [ouvir AG167](</snippets/AG167_00-13-56.26_Razor_Wind.m4a>) · [ouvir DP083](</snippets/DP083_00-12-52.32_Razor_Wind_PT.m4a>) · [ouvir XY036](</snippets/XY036_00-13-44.76_Razor_Wind.m4a>)"
     },
     {
@@ -1101,7 +1101,7 @@
     {
       "attack": "[Reflect](<https://bulbapedia.bulbagarden.net/wiki/Reflect_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "EP227: Refletir<br>AG056: Reflexo<br>BW079, XY118, SM049, JN102: Refletir",
+      "portuguese": "EP227, BW079, XY118, SM049, JN102: Refletir<br>AG056: Reflexo",
       "clips": "[ouvir EP227](</snippets/EP227_00-15-45.37_Reflect.m4a>) · [ouvir AG056](</snippets/AG056_00-05-39.33_Reflect.m4a>) · [ouvir BW079](</snippets/BW079_00-11-05.92_Reflect.m4a>) · [ouvir XY118](</snippets/XY118_00-14-17.79_Reflect.m4a>) · [ouvir SM049](</snippets/SM049_00-03-05.63_Reflect.m4a>) · [ouvir JN102](</snippets/JN102_00-12-55.91_Reflect.m4a>)"
     },
     {
@@ -1143,7 +1143,7 @@
     {
       "attack": "[Rock Smash](<https://bulbapedia.bulbagarden.net/wiki/Rock_Smash_(move)>)",
       "bulbapedia": "Esmaga-rocha (animated series)",
-      "portuguese": "EP269: Esmaga Rocha<br>AG111: Esmagadela<br>DP072, BW033: Esmaga Rocha",
+      "portuguese": "EP269, DP072, BW033: Esmaga Rocha<br>AG111: Esmagadela",
       "clips": "[ouvir EP269](</snippets/EP269_00-16-22.86_Rock_Smash.m4a>) · [ouvir AG111](</snippets/AG111_00-06-49.93_Rock_Smash.m4a>) · [ouvir DP072](</snippets/DP072_00-14-49.77_Rock_Smash.m4a>) · [ouvir BW033](</snippets/BW033_00-05-17.28_Rock_Smash.m4a>)"
     },
     {
@@ -1203,13 +1203,13 @@
     {
       "attack": "[Scratch](<https://bulbapedia.bulbagarden.net/wiki/Scratch_(move)>)",
       "bulbapedia": "Arranhadela",
-      "portuguese": "EP032: Arranhão<br>EP050: Arranhadelas<br>AG070: Ataque Arranhão<br>DP068, BW140, XY038, SM035: Arranhão",
+      "portuguese": "EP032, DP068, BW140, XY038, SM035: Arranhão<br>EP050: Arranhadelas<br>AG070: Ataque Arranhão",
       "clips": "[ouvir EP032](</snippets/EP032_00-13-11.59_Scratch.m4a>) · [ouvir EP050](</snippets/EP050_00-15-17.05_Bite.m4a>) · [ouvir AG070](</snippets/AG070_00-07-28.28_Scratch.m4a>) · [ouvir DP068](</snippets/DP068_00-06-14.04_Scratch.m4a>) · [ouvir BW140](</snippets/BW140_00-08-06.60_Scratch.m4a>) · [ouvir XY038](</snippets/XY038_00-09-33.29_Scratch.m4a>) · [ouvir SM035](</snippets/SM035_00-15-44.13_Scratch.m4a>)"
     },
     {
       "attack": "[Screech](<https://bulbapedia.bulbagarden.net/wiki/Screech_(move)>)",
       "bulbapedia": "Grito",
-      "portuguese": "EP032: Grito<br>AG039: Guincho<br>DP108, BW084: Grito",
+      "portuguese": "EP032, DP108, BW084: Grito<br>AG039: Guincho",
       "clips": "[ouvir EP032](</snippets/EP032_00-17-57.50_Screech.m4a>) · [ouvir AG039](</snippets/AG039_00-17-49.72_Screech.m4a>) · [ouvir DP108](</snippets/DP108_00-08-13.51_Screech.m4a>) · [ouvir BW084](</snippets/BW084_00-03-33.76_Screech_dub_call.m4a>)"
     },
     {
@@ -1239,7 +1239,7 @@
     {
       "attack": "[Shadow Claw](<https://bulbapedia.bulbagarden.net/wiki/Shadow_Claw_(move)>)",
       "bulbapedia": "Garra Sombra (DP055–present) / Garra de Sombra (DP012–DP049)",
-      "portuguese": "DP177, BW070: Garra Sombra<br>XY102: Garra de Sombra<br>SM077: Garra Sombra",
+      "portuguese": "DP177, BW070, SM077: Garra Sombra<br>XY102: Garra de Sombra",
       "clips": "[ouvir DP177](</snippets/DP177_00-07-45.07_Shadow_Claw.m4a>) · [ouvir BW070](</snippets/BW070_00-16-09.91_Shadow_Claw.m4a>) · [ouvir XY102](</snippets/XY102_00-15-55.20_Shadow_Claw.m4a>) · [ouvir SM077](</snippets/SM077_00-07-57.34_Shadow_Claw.m4a>)"
     },
     {
@@ -1299,7 +1299,7 @@
     {
       "attack": "[Sludge Bomb](<https://bulbapedia.bulbagarden.net/wiki/Sludge_Bomb_(move)>)",
       "bulbapedia": "Bomba de Lodo (EP270, DP050–present) / Bomba de Lama (AG056–AG160)",
-      "portuguese": "EP270: Bomba de Lodo<br>AG160: Bomba de Lama<br>DP185, BW061, XY102, SM142, JN129: Bomba de Lodo",
+      "portuguese": "EP270, DP185, BW061, XY102, SM142, JN129: Bomba de Lodo<br>AG160: Bomba de Lama",
       "clips": "[ouvir EP270](</snippets/EP270_00-02-30.03_Sludge_Bomb.m4a>) · [ouvir AG160](</snippets/AG160_00-15-26.44_Sludge_Bomb.m4a>) · [ouvir DP185](</snippets/DP185_00-08-09.70_Sludge_Bomb.m4a>) · [ouvir BW061](</snippets/BW061_00-08-24.46_Sludge_Bomb.m4a>) · [ouvir XY102](</snippets/XY102_00-13-17.76_Sludge_Bomb.m4a>) · [ouvir SM142](</snippets/SM142_00-11-13.54_Sludge_Bomb_second.m4a>) · [ouvir JN129](</snippets/JN129_00-17-15.16_Sludge_Bomb.m4a>)"
     },
     {
@@ -1311,13 +1311,13 @@
     {
       "attack": "[Smog](<https://bulbapedia.bulbagarden.net/wiki/Smog_(move)>)",
       "bulbapedia": "Poluição",
-      "portuguese": "EP056: Poluição<br>AG056: Fumo<br>DP132, BW051: Poluição",
+      "portuguese": "EP056, DP132, BW051: Poluição<br>AG056: Fumo",
       "clips": "[ouvir EP056](</snippets/EP056_00-13-05.48_Smog.m4a>) · [ouvir AG056](</snippets/AG056_00-08-38.61_Smog.m4a>) · [ouvir DP132](</snippets/DP132_00-04-55.53_Smog.m4a>) · [ouvir BW051](</snippets/BW051_00-17-14.82_Smog.m4a>)"
     },
     {
       "attack": "[SmokeScreen](<https://bulbapedia.bulbagarden.net/wiki/Smokescreen_(move)>)",
       "bulbapedia": "Cortina de Fumo",
-      "portuguese": "EP040: Cortina de Fumo<br>AG006: Ecrã de Fumo<br>DP144, BW093, XY017: Cortina de Fumo",
+      "portuguese": "EP040, DP144, BW093, XY017: Cortina de Fumo<br>AG006: Ecrã de Fumo",
       "clips": "[ouvir EP040](</snippets/EP040_00-10-24.79_SmokeScreen.m4a>) · [ouvir AG006](</snippets/AG006_00-14-13.93_SmokeScreen.m4a>) · [ouvir DP144](</snippets/DP144_00-04-02.96_SmokeScreen.m4a>) · [ouvir BW093](</snippets/BW093_00-14-59.06_SmokeScreen.m4a>) · [ouvir XY017](</snippets/XY017_00-03-47.61_SmokeScreen_second.m4a>)"
     },
     {
@@ -1353,7 +1353,7 @@
     {
       "attack": "[Steel Wing](<https://bulbapedia.bulbagarden.net/wiki/Steel_Wing_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "EP270: Asa de Aço<br>AG128: Asa de Ferro<br>DP171, XY036, SM142, JN109: Asa de Aço",
+      "portuguese": "EP270, DP171, XY036, SM142, JN109: Asa de Aço<br>AG128: Asa de Ferro",
       "clips": "[ouvir EP270](</snippets/EP270_00-10-31.01_Steel_Wing.m4a>) · [ouvir AG128](</snippets/AG128_00-06-19.15_Steel_Wing.m4a>) · [ouvir DP171](</snippets/DP171_00-07-58.46_Steel_Wing.m4a>) · [ouvir XY036](</snippets/XY036_00-17-20.28_Steel_Wing.m4a>) · [ouvir SM142](</snippets/SM142_00-05-41.14_Steel_Wing_second.m4a>) · [ouvir JN109](</snippets/JN109_00-04-33.29_Steel_Wing.m4a>)"
     },
     {
@@ -1401,7 +1401,7 @@
     {
       "attack": "[Supersonic](<https://bulbapedia.bulbagarden.net/wiki/Supersonic_(move)>)",
       "bulbapedia": "Supersônico",
-      "portuguese": "EP006: Ataque Supersónico<br>AG039: Supersónico<br>DP020: Ataque Supersónico<br>BW032, XY116, SM042, JN088: Supersónico",
+      "portuguese": "EP006, DP020: Ataque Supersónico<br>AG039, BW032, XY116, SM042, JN088: Supersónico",
       "clips": "[ouvir EP006](</snippets/EP006_00-07-33.35_Supersonic.m4a>) · [ouvir AG039](</snippets/AG039_00-18-04.28_Supersonic.m4a>) · [ouvir DP020](</snippets/DP020_00-16-55.62_Supersonic.m4a>) · [ouvir BW032](</snippets/BW032_00-16-42.49_Supersonic.m4a>) · [ouvir XY116](</snippets/XY116_00-08-18.08_Supersonic.m4a>) · [ouvir SM042](</snippets/SM042_00-16-56.22_Supersonic.m4a>) · [ouvir JN088](</snippets/JN088_00-07-28.26_Supersonic.m4a>)"
     },
     {
@@ -1425,7 +1425,7 @@
     {
       "attack": "[Tackle](<https://bulbapedia.bulbagarden.net/wiki/Tackle_(move)>)",
       "bulbapedia": "Investida",
-      "portuguese": "EP131: Investida<br>AG033: Placagem<br>DP030, BW023, XY102, SM035, JN105: Investida",
+      "portuguese": "EP131, DP030, BW023, XY102, SM035, JN105: Investida<br>AG033: Placagem",
       "clips": "[ouvir EP131](</snippets/EP131_00-10-09.84_Tackle.m4a>) · [ouvir AG033](</snippets/AG033_00-05-59.85_Tackle.m4a>) · [ouvir DP030](</snippets/DP030_00-07-08.15_Tackle_second.m4a>) · [ouvir BW023](</snippets/BW023_00-02-38.46_Tackle_audio.m4a>) · [ouvir XY102](</snippets/XY102_00-10-35.47_Tackle.m4a>) · [ouvir SM035](</snippets/SM035_00-16-19.03_Tackle.m4a>) · [ouvir JN105](</snippets/JN105_00-14-00.15_Tackle.m4a>)"
     },
     {
@@ -1443,7 +1443,7 @@
     {
       "attack": "[Teleport](<https://bulbapedia.bulbagarden.net/wiki/Teleport_(move)>)",
       "bulbapedia": "Teletransporte",
-      "portuguese": "EP201: Teleporte<br>AG164: Teletransporte<br>DP142, BW030: Teleporte<br>SM050: Teletransporte",
+      "portuguese": "EP201, DP142, BW030: Teleporte<br>AG164, SM050: Teletransporte",
       "clips": "[ouvir EP201](</snippets/EP201_00-17-11.36_Teleport.m4a>) · [ouvir AG164](</snippets/AG164_00-14-46.03_Teleport.m4a>) · [ouvir DP142](</snippets/DP142_00-03-40.55_Teleport.m4a>) · [ouvir BW030](</snippets/BW030_00-07-02.34_Teleport.m4a>) · [ouvir SM050](</snippets/SM050_00-10-54.13_Teleport.m4a>)"
     },
     {
@@ -1539,7 +1539,7 @@
     {
       "attack": "[Water Gun](<https://bulbapedia.bulbagarden.net/wiki/Water_Gun_(move)>)",
       "bulbapedia": "Jato D'água / Pistola d'água / Arma de água",
-      "portuguese": "EP025: Arma de Água<br>EP040: Pistola de Água<br>AG111: Jato de Água<br>DP052, BW004, XY022, SM043, JN054: Pistola de Água",
+      "portuguese": "EP025: Arma de Água<br>EP040, DP052, BW004, XY022, SM043, JN054: Pistola de Água<br>AG111: Jato de Água",
       "clips": "[ouvir EP025](</snippets/EP025_00-14-56.76_Water_Gun.m4a>) · [ouvir EP040](</snippets/EP040_00-13-15.52_Water_Gun.m4a>) · [ouvir AG111](</snippets/AG111_00-04-41.81_Water_Gun.m4a>) · [ouvir DP052](</snippets/DP052_00-16-15.53_Water_Gun.m4a>) · [ouvir BW004](</snippets/BW004_00-03-18.26_Water_Gun.m4a>) · [ouvir XY022](</snippets/XY022_00-18-36.12_Water_Gun.m4a>) · [ouvir SM043](</snippets/SM043_00-03-45.13_Water_Gun.m4a>) · [ouvir JN054](</snippets/JN054_00-17-17.34_Water_Gun_second.m4a>)"
     },
     {
@@ -1569,7 +1569,7 @@
     {
       "attack": "[Will-o-Wisp](<https://bulbapedia.bulbagarden.net/wiki/Will-O-Wisp_(move)>)",
       "bulbapedia": "Fogo-fátuo (AG061–AG123, DP093–present) / Ilusão (AG175–AG190)",
-      "portuguese": "AG062: Fogo-fátuo<br>AG180: Ilusão<br>DP128, BW014, XY038, SM094, JN114: Fogo-fátuo",
+      "portuguese": "AG062, DP128, BW014, XY038, SM094, JN114: Fogo-fátuo<br>AG180: Ilusão",
       "clips": "[ouvir AG062](</snippets/AG062_00-07-08.37_Will_o_Wisp.m4a>) · [ouvir AG180](</snippets/AG180_00-17-09.85_Will_o_Wisp.m4a>) · [ouvir DP128](</snippets/DP128_00-14-08.18_Will_o_Wisp.m4a>) · [ouvir BW014](</snippets/BW014_00-20-12.82_Will-o-Wisp.m4a>) · [ouvir XY038](</snippets/XY038_00-13-45.43_Will_o_Wisp.m4a>) · [ouvir SM094](</snippets/SM094_00-05-35.43_Will_o_Wisp.m4a>) · [ouvir JN114](</snippets/JN114_00-18-16.12_Will-o-Wisp_PT.m4a>)"
     },
     {
@@ -1599,7 +1599,7 @@
     {
       "attack": "[Zen Headbutt](<https://bulbapedia.bulbagarden.net/wiki/Zen_Headbutt_(move)>)",
       "bulbapedia": "Cabeçada Zen (DP015–DP018, DP107–present)<br>Cabeça Zen (DP050)",
-      "portuguese": "DP015: Cabeçada Zen<br>DP050: Cabeça Zen<br>JN123: Cabeçada Zen",
+      "portuguese": "DP015, JN123: Cabeçada Zen<br>DP050: Cabeça Zen",
       "clips": "[ouvir DP015](</snippets/DP015_00-15-35.55_Zen_Headbutt.m4a>) · [ouvir DP050](</snippets/DP050_00-12-55.88_Zen_Headbutt.m4a>) · [ouvir JN123](</snippets/JN123_00-14-32.63_Zen_Headbutt.m4a>)"
     }
   ],
@@ -1764,7 +1764,7 @@
     {
       "item": "[Poké Ball](<https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Ball>)",
       "bulbapedia": "Pokébola / Bola Poké",
-      "portuguese": "EP001, AG111, DP181: Pokébola<br>BW045: Pokébolas<br>XY004, SM112, JN068: Pokébola",
+      "portuguese": "EP001, AG111, DP181, XY004, SM112, JN068: Pokébola<br>BW045: Pokébolas",
       "clips": "[ouvir EP001](</snippets/EP001_00-03-46.42_Poke_Ball.m4a>) · [ouvir AG111](</snippets/AG111_00-02-51.23_Pok_Ball.m4a>) · [ouvir DP181](</snippets/DP181_00-18-06.38_Pok_Ball.m4a>) · [ouvir BW045](</snippets/BW045_00-08-18.52_Poke_Ball.m4a>) · [ouvir XY004](</snippets/XY004_00-16-45.96_Pok_Ball.m4a>) · [ouvir SM112](</snippets/SM112_00-19-08.69_Pok_Ball.m4a>) · [ouvir JN068](</snippets/JN068_00-05-36.90_Pok_Ball.m4a>)"
     },
     {
@@ -1800,7 +1800,7 @@
     {
       "item": "[Thunder Stone](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Stone>)",
       "bulbapedia": "Pedra Trovoada",
-      "portuguese": "EP014: Pedra Trovão<br>AG011: Pedra Raio<br>DP074, BW069: Pedra Trovão<br>BW135: Pedra Trovoada<br>XY012, JN035: Pedra Trovão",
+      "portuguese": "EP014, DP074, BW069, XY012, JN035: Pedra Trovão<br>AG011: Pedra Raio<br>BW135: Pedra Trovoada",
       "clips": "[ouvir EP014](</snippets/EP014_00-10-03.71_Thunder_Stone.m4a>) · [ouvir AG011](</snippets/AG011_00-09-18.39_Thunder_Stone.m4a>) · [ouvir DP074](</snippets/DP074_00-07-54.98_Thunder_Stone.m4a>) · [ouvir BW069](</snippets/BW069_00-09-18.55_Thunder_Stone.m4a>) · [ouvir BW135](</snippets/BW135_00-17-57.53_Thunder_Stone.m4a>) · [ouvir XY012](</snippets/XY012_00-07-10.46_Thunder_Stone.m4a>) · [ouvir JN035](</snippets/JN035_00-06-34.73_Thunder_Stone.m4a>)"
     },
     {

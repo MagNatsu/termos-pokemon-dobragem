@@ -12,6 +12,5 @@
 
 - Usa sempre os códigos e a numeração da Bulbapedia no backoffice, tanto nos botões de áudio como na coluna Dobragem e nos nomes dos ficheiros. Confirma a correspondência pelo título e pelo conteúdo do episódio, pois a numeração portuguesa e a das legendas japonesas podem divergir. Se a Bulbapedia não atribuir um código a um especial, identifica-o pelo título que lá consta.
 - Apresenta os snippets pela ordem dos episódios, do mais antigo para o mais recente.
-- Em ataques, itens e habilidades, segue na coluna Dobragem a mesma ordem dos botões de áudio da coluna Excerto.
-- Na coluna Dobragem, agrupa os códigos dos excertos consecutivos que tenham a mesma tradução, como em «XY001, SM071: Capa Reflexo». Se houver outra tradução pelo meio, mantém os grupos separados para respeitar a ordem dos áudios. Se todos os excertos tiverem a mesma tradução, apresenta-a uma só vez, sem códigos.
+- Na coluna Dobragem, apresenta cada tradução numa única linha com todos os seus códigos por ordem cronológica, mesmo quando há outras traduções pelo meio. Ordena as linhas pela primeira ocorrência de cada tradução. Ignora diferenças de maiúsculas e minúsculas e mantém a grafia da primeira ocorrência. Se todos os excertos tiverem a mesma tradução, apresenta-a uma só vez, sem códigos.
 - Confirma que cada código indicado na dobragem tem um áudio correspondente e que nenhum episódio ficou de fora.
