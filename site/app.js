@@ -145,6 +145,32 @@ function addCellContent(cell, label) {
   return content;
 }
 
+function distinguishEpisodeClips(list, translation) {
+  const buttons = Array.from(list.querySelectorAll(".clip-button"));
+  const episodes = buttons.map(button => button.textContent.slice(1).trim());
+  if (new Set(episodes).size === episodes.length) return;
+  const variants = new Map();
+  translation.split("<br>").forEach(line => {
+    const split = line.indexOf(": ");
+    if (split < 0) return;
+    line.slice(0, split).split(", ").forEach(code => {
+      if (!variants.has(code)) variants.set(code, []);
+      variants.get(code).push(line.slice(split + 2));
+    });
+  });
+  buttons.forEach((button, index) => {
+    const code = episodes[index];
+    const names = variants.get(code);
+    if (!names || episodes.indexOf(code) === episodes.lastIndexOf(code)) return;
+    const name = names.shift();
+    if (!name) return;
+    button.append(document.createTextNode(" · " + name));
+    button.dataset.label += " · " + name;
+    button.title = "Ouvir " + code + " · " + name;
+    button.setAttribute("aria-label", button.title);
+  });
+}
+
 function renderCatalog(kind, records) {
   const config = CATALOGS[kind];
   state.catalogs[kind] = records;
@@ -160,6 +186,7 @@ function renderCatalog(kind, records) {
         const clipList = document.createElement("div");
         clipList.className = "clip-list";
         appendInline(clipList, record[field] || "");
+        distinguishEpisodeClips(clipList, record.portuguese || record.heard || "");
         content.appendChild(clipList);
         state.totalClips += clipList.querySelectorAll(".clip-button").length;
       } else {

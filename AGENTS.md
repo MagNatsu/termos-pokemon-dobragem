@@ -8,6 +8,11 @@
 - Se dois snippets confirmados apresentarem traduções diferentes para o mesmo termo, procura uma terceira ocorrência na temporada mais recente disponível para esclarecer a diferença.
 - Regista apenas traduções confirmadas pela audição da dobragem portuguesa.
 
+## Comparar com a Bulbapedia
+
+- Na coluna da Bulbapedia usa as traduções publicadas para Portugal. Usa português genérico apenas quando a ficha não distingue Portugal nem Brasil. Exclui as traduções exclusivas do Brasil e os comentários ocultos.
+- Mantém separadas a referência da Bulbapedia e a fala confirmada. Se um episódio apresentar duas traduções distintas, conserva os dois excertos e identifica cada botão pela tradução correspondente.
+
 ## Apresentar snippets
 
 - Mantém as tabelas de ataques, itens e habilidades com a mesma ordem e largura de colunas em todos os ecrãs. A primeira coluna identifica o termo, seguida de Dobragem, Excerto e Dobragem da Bulbapedia.
