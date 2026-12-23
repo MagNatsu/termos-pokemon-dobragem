@@ -1,12 +1,18 @@
 const DATA_FILE = "data.json";
 const $ = function (selector, root) { return (root || document).querySelector(selector); };
 
+function catalogColumns(nameField, label, translationField = "portuguese") {
+  return {
+    fields: [nameField, translationField, "clips", "bulbapedia"],
+    labels: [label, "Dobragem", "Excerto", "Bulbapedia"],
+    clipField: "clips"
+  };
+}
+
 const CATALOGS = {
   moves: {
     body: "#moves-body",
-    fields: ["attack", "portuguese", "clips", "bulbapedia"],
-    labels: ["Ataque", "Dobragem", "Excerto", "Bulbapedia"],
-    clipField: "clips",
+    ...catalogColumns("attack", "Ataque"),
     count: "#result-count",
     shell: "#moves-table-shell",
     empty: "#moves-empty-state",
@@ -15,9 +21,7 @@ const CATALOGS = {
   },
   items: {
     body: "#items-body",
-    fields: ["item", "bulbapedia", "portuguese", "clips"],
-    labels: ["Item", "Bulbapedia", "Dobragem", "Excerto"],
-    clipField: "clips",
+    ...catalogColumns("item", "Item"),
     count: "#items-result-count",
     shell: "#items-table-shell",
     empty: "#items-empty-state",
@@ -26,9 +30,7 @@ const CATALOGS = {
   },
   abilities: {
     body: "#abilities-body",
-    fields: ["ability", "heard", "clips", "bulbapedia"],
-    labels: ["Habilidade", "Dobragem", "Excerto", "Bulbapedia"],
-    clipField: "clips",
+    ...catalogColumns("ability", "Habilidade", "heard"),
     count: "#abilities-result-count",
     shell: "#abilities-table-shell",
     empty: "#abilities-empty-state",

@@ -10,6 +10,8 @@
 
 ## Apresentar snippets
 
+- Mantém as tabelas de ataques, itens e habilidades com a mesma ordem e largura de colunas em todos os ecrãs. A primeira coluna identifica o termo, seguida de Dobragem, Excerto e Dobragem da Bulbapedia.
+
 - Usa sempre os códigos e a numeração da Bulbapedia no backoffice, tanto nos botões de áudio como na coluna Dobragem e nos nomes dos ficheiros. Confirma a correspondência pelo título e pelo conteúdo do episódio, pois a numeração portuguesa e a das legendas japonesas podem divergir. Se a Bulbapedia não atribuir um código a um especial, identifica-o pelo título que lá consta.
 - Apresenta os snippets pela ordem dos episódios, do mais antigo para o mais recente.
 - Na coluna Dobragem, apresenta cada tradução numa única linha com todos os seus códigos por ordem cronológica, mesmo quando há outras traduções pelo meio. Ordena as linhas pela primeira ocorrência de cada tradução. Ignora diferenças de maiúsculas e minúsculas e mantém a grafia da primeira ocorrência. Se todos os excertos tiverem a mesma tradução, apresenta-a uma só vez, sem códigos.
