@@ -1900,11 +1900,200 @@
       "bulbapedia": "Gulodice"
     },
     {
+      "ability": "[Speed Boost](<https://bulbapedia.bulbagarden.net/wiki/Speed_Boost_(Ability)>)",
+      "heard": "DP114: Velocidade Acrescida<br>DP187: Aceleração",
+      "episode": "DP114, DP187",
+      "clips": "[ouvir DP114](</snippets/DP114_00-09-04.25_Speed_Boost.m4a>) · [ouvir DP187](</snippets/DP187_00-11-58.10_Speed_Boost.m4a>)",
+      "bulbapedia": "Aceleração<br>Velocidade Acrescida"
+    },
+    {
+      "ability": "[Flash Fire](<https://bulbapedia.bulbagarden.net/wiki/Flash_Fire_(Ability)>)",
+      "heard": "Luz de Fogo",
+      "episode": "DP169",
+      "clips": "[ouvir DP169](</snippets/DP169_00-10-43.65_Flash_Fire.m4a>)",
+      "bulbapedia": "Luz de Fogo"
+    },
+    {
+      "ability": "[Intimidate](<https://bulbapedia.bulbagarden.net/wiki/Intimidate_(Ability)>)",
+      "heard": "Intimidar",
+      "episode": "SM074",
+      "clips": "[ouvir SM074](</snippets/SM074_00-14-41.19_Intimidate.m4a>)",
+      "bulbapedia": "Intimidar"
+    },
+    {
+      "ability": "[Rough Skin](<https://bulbapedia.bulbagarden.net/wiki/Rough_Skin_(Ability)>)",
+      "heard": "Pele Áspera",
+      "episode": "AG019",
+      "clips": "[ouvir AG019](</snippets/AG019_00-07-18.33_Rough_Skin.m4a>)",
+      "bulbapedia": "Pele Áspera"
+    },
+    {
+      "ability": "[Levitate](<https://bulbapedia.bulbagarden.net/wiki/Levitate_(Ability)>)",
+      "heard": "Levitar",
+      "episode": "DP102",
+      "clips": "[ouvir DP102](</snippets/DP102_00-03-25.36_Levitate.m4a>)",
+      "bulbapedia": "Levitar"
+    },
+    {
       "ability": "[Natural Cure](<https://bulbapedia.bulbagarden.net/wiki/Natural_Cure_(Ability)>)",
       "heard": "Cura Natural",
       "episode": "JN124",
       "clips": "[ouvir JN124](</snippets/JN124_00-05-27.67_Natural_Cure.m4a>)",
       "bulbapedia": "Cura Natural"
+    },
+    {
+      "ability": "[Lightning Rod](<https://bulbapedia.bulbagarden.net/wiki/Lightning_Rod_(Ability)>)",
+      "heard": "Para-raios",
+      "episode": "DP050, XY126, SM002",
+      "clips": "[ouvir DP050](</snippets/DP050_00-16-06.48_Lightning_Rod.m4a>) · [ouvir XY126](</snippets/XY126_00-16-44.46_Lightning_Rod.m4a>) · [ouvir SM002](</snippets/SM002_00-10-14.38_Lightning_Rod.m4a>)",
+      "bulbapedia": "Para-raios"
+    },
+    {
+      "ability": "[Serene Grace](<https://bulbapedia.bulbagarden.net/wiki/Serene_Grace_(Ability)>)",
+      "heard": "Graça Serena",
+      "episode": "JN123",
+      "clips": "[ouvir JN123](</snippets/JN123_00-14-45.20_Serene_Grace.m4a>)",
+      "bulbapedia": "Graça Serena"
+    },
+    {
+      "ability": "[Soundproof](<https://bulbapedia.bulbagarden.net/wiki/Soundproof_(Ability)>)",
+      "heard": "À Prova de Som",
+      "episode": "AG039",
+      "clips": "[ouvir AG039](</snippets/AG039_00-10-33.49_Soundproof.m4a>)",
+      "bulbapedia": "À Prova de Som"
+    },
+    {
+      "ability": "[Sand Stream](<https://bulbapedia.bulbagarden.net/wiki/Sand_Stream_(Ability)>)",
+      "heard": "Torrente de Areia",
+      "episode": "XY130",
+      "clips": "[ouvir XY130](</snippets/XY130_00-02-23.47_Sand_Stream.m4a>)",
+      "bulbapedia": "Torrente de Areia"
+    },
+    {
+      "ability": "[Flame Body](<https://bulbapedia.bulbagarden.net/wiki/Flame_Body_(Ability)>)",
+      "heard": "DP132: Inflamar<br>XY076: Corpo Chama",
+      "episode": "DP132, XY076",
+      "clips": "[ouvir DP132](</snippets/DP132_00-02-17.66_Flame_Body.m4a>) · [ouvir XY076](</snippets/XY076_00-04-45.81_Flame_Body.m4a>)",
+      "bulbapedia": "Corpo Chama<br>Inflamar"
+    },
+    {
+      "ability": "[Keen Eye](<https://bulbapedia.bulbagarden.net/wiki/Keen_Eye_(Ability)>)",
+      "heard": "Olhar Apurado",
+      "episode": "XY093",
+      "clips": "[ouvir XY093](</snippets/XY093_00-06-18.57_Keen_Eye.m4a>)",
+      "bulbapedia": "Olhar Apurado"
+    },
+    {
+      "ability": "[Cute Charm](<https://bulbapedia.bulbagarden.net/wiki/Cute_Charm_(Ability)>)",
+      "heard": "AG138: Encanto<br>DP095: Encantamento",
+      "episode": "AG138, DP095",
+      "clips": "[ouvir AG138](</snippets/AG138_00-03-50.02_Cute_Charm.m4a>) · [ouvir DP095](</snippets/DP095_00-14-50.16_Cute_Charm.m4a>)",
+      "bulbapedia": "Encantamento<br>Encanto"
+    },
+    {
+      "ability": "[Sticky Hold](<https://bulbapedia.bulbagarden.net/wiki/Sticky_Hold_(Ability)>)",
+      "heard": "Viscosidade",
+      "episode": "JN058",
+      "clips": "[ouvir JN058](</snippets/JN058_00-08-46.55_Sticky_Hold.m4a>)",
+      "bulbapedia": "Viscosidade"
+    },
+    {
+      "ability": "[Guts](<https://bulbapedia.bulbagarden.net/wiki/Guts_(Ability)>)",
+      "heard": "Bravura",
+      "episode": "DP132",
+      "clips": "[ouvir DP132](</snippets/DP132_00-13-03.27_Guts.m4a>)",
+      "bulbapedia": "Bravura"
+    },
+    {
+      "ability": "[Overgrow](<https://bulbapedia.bulbagarden.net/wiki/Overgrow_(Ability)>)",
+      "heard": "AG070: Crescimento<br>AG191: Vegetação<br>XY015: Supercrescimento",
+      "episode": "AG070, AG191, XY015",
+      "clips": "[ouvir AG070](</snippets/AG070_00-15-32.21_Overgrow.m4a>) · [ouvir AG191](</snippets/AG191_00-18-28.32_Overgrow.m4a>) · [ouvir XY015](</snippets/XY015_00-17-21.85_Overgrow.m4a>)",
+      "bulbapedia": "Supercrescimento"
+    },
+    {
+      "ability": "[Blaze](<https://bulbapedia.bulbagarden.net/wiki/Blaze_(Ability)>)",
+      "heard": "AG191: Chama<br>DP081: Labareda",
+      "episode": "AG191, DP081",
+      "clips": "[ouvir AG191](</snippets/AG191_00-18-53.92_Blaze.m4a>) · [ouvir DP081](</snippets/DP081_00-15-26.32_Blaze.m4a>)",
+      "bulbapedia": "Labareda"
+    },
+    {
+      "ability": "[Torrent](<https://bulbapedia.bulbagarden.net/wiki/Torrent_(Ability)>)",
+      "heard": "Torrente",
+      "episode": "DP184",
+      "clips": "[ouvir DP184](</snippets/DP184_00-17-01.00_Torrent.m4a>)",
+      "bulbapedia": "Torrente"
+    },
+    {
+      "ability": "[Rock Head](<https://bulbapedia.bulbagarden.net/wiki/Rock_Head_(Ability)>)",
+      "heard": "Cabeça de Rocha",
+      "episode": "DP015",
+      "clips": "[ouvir DP015](</snippets/DP015_00-11-28.21_Rock_Head.m4a>)",
+      "bulbapedia": "Cabeça de Rocha"
+    },
+    {
+      "ability": "[Drought](<https://bulbapedia.bulbagarden.net/wiki/Drought_(Ability)>)",
+      "heard": "Seca",
+      "episode": "XY125",
+      "clips": "[ouvir XY125](</snippets/XY125_00-10-46.25_Drought.m4a>)",
+      "bulbapedia": "Seca"
+    },
+    {
+      "ability": "[Vital Spirit](<https://bulbapedia.bulbagarden.net/wiki/Vital_Spirit_(Ability)>)",
+      "heard": "Espírito Vital",
+      "episode": "AG088",
+      "clips": "[ouvir AG088](</snippets/AG088_00-13-25.28_Vital_Spirit.m4a>)",
+      "bulbapedia": "Espírito Vital"
+    },
+    {
+      "ability": "[Motor Drive](<https://bulbapedia.bulbagarden.net/wiki/Motor_Drive_(Ability)>)",
+      "heard": "DP179: Transmissão<br>JN077: Eletromotor",
+      "episode": "DP179, JN077",
+      "clips": "[ouvir DP179](</snippets/DP179_00-05-53.38_Motor_Drive.m4a>) · [ouvir JN077](</snippets/JN077_00-09-12.68_Motor_Drive.m4a>)",
+      "bulbapedia": "Eletromotor<br>Transmissão"
+    },
+    {
+      "ability": "[Snow Cloak](<https://bulbapedia.bulbagarden.net/wiki/Snow_Cloak_(Ability)>)",
+      "heard": "Manto de Neve",
+      "episode": "DP187",
+      "clips": "[ouvir DP187](</snippets/DP187_00-13-48.43_Snow_Cloak.m4a>)",
+      "bulbapedia": "Manto de Neve"
+    },
+    {
+      "ability": "[Heatproof](<https://bulbapedia.bulbagarden.net/wiki/Heatproof_(Ability)>)",
+      "heard": "À Prova de Calor",
+      "episode": "DP108",
+      "clips": "[ouvir DP108](</snippets/DP108_00-02-46.56_Heatproof.m4a>)",
+      "bulbapedia": "À Prova de Calor"
+    },
+    {
+      "ability": "[Hydration](<https://bulbapedia.bulbagarden.net/wiki/Hydration_(Ability)>)",
+      "heard": "Hidratação",
+      "episode": "XY067",
+      "clips": "[ouvir XY067](</snippets/XY067_00-15-42.64_Hydration.m4a>)",
+      "bulbapedia": "Hidratação"
+    },
+    {
+      "ability": "[Magic Guard](<https://bulbapedia.bulbagarden.net/wiki/Magic_Guard_(Ability)>)",
+      "heard": "Escudo Mágico",
+      "episode": "SM054",
+      "clips": "[ouvir SM054](</snippets/SM054_00-10-18.96_Magic_Guard.m4a>)",
+      "bulbapedia": "Escudo Mágico"
+    },
+    {
+      "ability": "[Mold Breaker](<https://bulbapedia.bulbagarden.net/wiki/Mold_Breaker_(Ability)>)",
+      "heard": "Quebra-forma",
+      "episode": "DP018",
+      "clips": "[ouvir DP018](</snippets/DP018_00-14-16.87_Mold_Breaker.m4a>)",
+      "bulbapedia": "Quebra-forma"
+    },
+    {
+      "ability": "[Aftermath](<https://bulbapedia.bulbagarden.net/wiki/Aftermath_(Ability)>)",
+      "heard": "Repercussão",
+      "episode": "JN018",
+      "clips": "[ouvir JN018](</snippets/JN018_00-18-30.62_Aftermath.m4a>)",
+      "bulbapedia": "Repercussão"
     },
     {
       "ability": "[Sap Sipper](<https://bulbapedia.bulbagarden.net/wiki/Sap_Sipper_(Ability)>)",
