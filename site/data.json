@@ -27,8 +27,8 @@
     {
       "attack": "[Air Slash](<https://bulbapedia.bulbagarden.net/wiki/Air_Slash_(move)>)",
       "bulbapedia": "Golpe de Ar (DP052, DP171–presente)<br>Corte ao Ar (DP168)",
-      "portuguese": "DP168: Corte ao Ar<br>BW055, XY130, SM136, JN045: Golpe de Ar",
-      "clips": "[ouvir DP168](</snippets/DP168_00-18-12.74_Air_Slash.m4a>) · [ouvir BW055](</snippets/BW055_00-09-09.02_Air_Slash.m4a>) · [ouvir XY130](</snippets/XY130_00-13-08.07_Air_Slash.m4a>) · [ouvir SM136](</snippets/SM136_00-02-32.80_Air_Slash.m4a>) · [ouvir JN045](</snippets/JN045_00-11-05.69_Air_Slash.m4a>)"
+      "portuguese": "DP052, BW055, XY130, SM136, JN045: Golpe de Ar<br>DP168: Corte ao Ar",
+      "clips": "[ouvir DP052](</snippets/DP052_00-07-48.21_Air_Slash.m4a>) · [ouvir DP168](</snippets/DP168_00-18-12.74_Air_Slash.m4a>) · [ouvir BW055](</snippets/BW055_00-09-09.02_Air_Slash.m4a>) · [ouvir XY130](</snippets/XY130_00-13-08.07_Air_Slash.m4a>) · [ouvir SM136](</snippets/SM136_00-02-32.80_Air_Slash.m4a>) · [ouvir JN045](</snippets/JN045_00-11-05.69_Air_Slash.m4a>)"
     },
     {
       "attack": "[AncientPower](<https://bulbapedia.bulbagarden.net/wiki/Ancient_Power_(move)>)",
@@ -57,8 +57,8 @@
     {
       "attack": "[Arm Thrust](<https://bulbapedia.bulbagarden.net/wiki/Arm_Thrust_(move)>)",
       "bulbapedia": "Impulso de Braços (DP128–presente)<br>Empurrão (AG131–AG149)<br>Impulso de Braço (AG020–AG031)",
-      "portuguese": "AG020: Impulso de Braço<br>DP128, BW103: Impulso de Braços<br>BW071, XY095, SM010, JN007: Empurrão",
-      "clips": "[ouvir AG020](</snippets/AG020_00-15-30.03_Arm_Thrust.m4a>) · [ouvir DP128](</snippets/DP128_00-11-26.26_Arm_Thrust.m4a>) · [ouvir BW071](</snippets/BW071_00-18-27.53_Arm_Thrust.m4a>) · [ouvir BW103](</snippets/BW103_00-16-12.59_Arm_Thrust.m4a>) · [ouvir XY095](</snippets/XY095_00-09-57.41_Arm_Thrust.m4a>) · [ouvir SM010](</snippets/SM010_00-11-49.32_Arm_Thrust.m4a>) · [ouvir JN007](</snippets/JN007_00-14-06.58_Arm_Thrust_second.m4a>)"
+      "portuguese": "AG020: Impulso de Braço<br>AG131, BW071, XY095, SM010, JN007: Empurrão<br>DP128, BW103: Impulso de Braços",
+      "clips": "[ouvir AG020](</snippets/AG020_00-15-30.03_Arm_Thrust.m4a>) · [ouvir AG131](</snippets/AG131_00-03-39.10_Arm_Thrust.m4a>) · [ouvir DP128](</snippets/DP128_00-11-26.26_Arm_Thrust.m4a>) · [ouvir BW071](</snippets/BW071_00-18-27.53_Arm_Thrust.m4a>) · [ouvir BW103](</snippets/BW103_00-16-12.59_Arm_Thrust.m4a>) · [ouvir XY095](</snippets/XY095_00-09-57.41_Arm_Thrust.m4a>) · [ouvir SM010](</snippets/SM010_00-11-49.32_Arm_Thrust.m4a>) · [ouvir JN007](</snippets/JN007_00-14-06.58_Arm_Thrust_second.m4a>)"
     },
     {
       "attack": "[Aromatherapy](<https://bulbapedia.bulbagarden.net/wiki/Aromatherapy_(move)>)",
@@ -159,7 +159,7 @@
     {
       "attack": "[Bullet Seed](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Seed_(move)>)",
       "bulbapedia": "Semente de Bala (AG037, AG149–AG172, AG178–AG191, DP060–presente)<br>Bala de Semente (DP004–DP052)<br>Outros nomes: Bala Semente (AG174), Sementes Bala (AG041–AG140)",
-      "portuguese": "AG037, DP181, BW005, SM097, JN105: Semente-Bala<br>AG110: Sementes Bala<br>AG174: Bala Semente<br>DP052: Bala de Semente<br>XY073: Semente Bala",
+      "portuguese": "AG037, DP181, BW005, XY073, SM097, JN105: Semente-Bala<br>AG110: Sementes Bala<br>AG174: Bala Semente<br>DP052: Bala de Semente",
       "clips": "[ouvir AG037](</snippets/AG037_00-13-49.40_Bullet_Seed.m4a>) · [ouvir AG110](</snippets/AG110_00-20-06.37_Bullet_Seed.m4a>) · [ouvir AG174](</snippets/AG174_00-13-19.27_Bullet_Seed.m4a>) · [ouvir DP052](</snippets/DP052_00-02-29.06_Bullet_Seed.m4a>) · [ouvir DP181](</snippets/DP181_00-15-41.27_Bullet_Seed.m4a>) · [ouvir BW005](</snippets/BW005_00-19-50.00_Bullet_Seed.m4a>) · [ouvir XY073](</snippets/XY073_00-08-48.43_Bullet_Seed.m4a>) · [ouvir SM097](</snippets/SM097_00-11-09.84_Bullet_Seed.m4a>) · [ouvir JN105](</snippets/JN105_00-11-28.89_Bullet_Seed.m4a>)"
     },
     {
@@ -411,8 +411,8 @@
     {
       "attack": "[Fire Blast](<https://bulbapedia.bulbagarden.net/wiki/Fire_Blast_(move)>)",
       "bulbapedia": "Rajada de Fogo",
-      "portuguese": "EP058, AG153: Explosão de Fogo<br>EP076: Lança Fogo<br>EP237: Ataque de Bola de Fogo<br>EP269: Descarga de Fogo<br>DP051, BW058, XY036, SM136, JN115: Rajada de Fogo",
-      "clips": "[ouvir EP058](</snippets/EP058_00-19-04.97_Fire_Blast.m4a>) · [ouvir EP076](</snippets/EP076_00-17-34.96_Fire_Blast.m4a>) · [ouvir EP237](</snippets/EP237_00-13-20.62_Fire_Blast.m4a>) · [ouvir EP269](</snippets/EP269_00-18-31.28_Fire_Blast.m4a>) · [ouvir AG153](</snippets/AG153_00-12-13.53_Fire_Blast.m4a>) · [ouvir DP051](</snippets/DP051_00-16-47.42_Fire_Blast.m4a>) · [ouvir BW058](</snippets/BW058_00-12-42.16_Fire_Blast.m4a>) · [ouvir XY036](</snippets/XY036_00-16-51.80_Fire_Blast_second.m4a>) · [ouvir SM136](</snippets/SM136_00-14-15.14_Fire_Blast.m4a>) · [ouvir JN115](</snippets/JN115_00-15-54.50_Fire_Blast.m4a>)"
+      "portuguese": "EP058, AG153: Explosão de Fogo<br>EP076: Lança Fogo<br>EP076: Lançamento de Fogo<br>EP237: Ataque de Bola de Fogo<br>EP269: Descarga de Fogo<br>DP051, BW058, XY036, SM136, JN115: Rajada de Fogo",
+      "clips": "[ouvir EP058](</snippets/EP058_00-19-04.97_Fire_Blast.m4a>) · [ouvir EP076](</snippets/EP076_00-17-34.96_Fire_Blast.m4a>) · [ouvir EP076](</snippets/EP076_00-18-24.04_Fire_Blast.m4a>) · [ouvir EP237](</snippets/EP237_00-13-20.62_Fire_Blast.m4a>) · [ouvir EP269](</snippets/EP269_00-18-31.28_Fire_Blast.m4a>) · [ouvir AG153](</snippets/AG153_00-12-13.53_Fire_Blast.m4a>) · [ouvir DP051](</snippets/DP051_00-16-47.42_Fire_Blast.m4a>) · [ouvir BW058](</snippets/BW058_00-12-42.16_Fire_Blast.m4a>) · [ouvir XY036](</snippets/XY036_00-16-51.80_Fire_Blast_second.m4a>) · [ouvir SM136](</snippets/SM136_00-14-15.14_Fire_Blast.m4a>) · [ouvir JN115](</snippets/JN115_00-15-54.50_Fire_Blast.m4a>)"
     },
     {
       "attack": "[Fire Fang](<https://bulbapedia.bulbagarden.net/wiki/Fire_Fang_(move)>)",
@@ -477,8 +477,8 @@
     {
       "attack": "[Flash](<https://bulbapedia.bulbagarden.net/wiki/Flash_(move)>)",
       "bulbapedia": "Clarão",
-      "portuguese": "AG013, DP060, BW102, XY102: Clarão<br>AG182: Flash",
-      "clips": "[ouvir AG013](</snippets/AG013_00-17-19.49_Flash.m4a>) · [ouvir AG182](</snippets/AG182_00-09-18.04_Flash.m4a>) · [ouvir DP060](</snippets/DP060_00-05-06.33_Flash_second.m4a>) · [ouvir BW102](</snippets/BW102_00-13-21.86_Flash.m4a>) · [ouvir XY102](</snippets/XY102_00-17-49.94_Flash.m4a>)"
+      "portuguese": "AG013, DP060, BW102, XY102: Clarão<br>AG182: Flash<br>AG182: Ataque Flash",
+      "clips": "[ouvir AG013](</snippets/AG013_00-17-19.49_Flash.m4a>) · [ouvir AG182](</snippets/AG182_00-09-18.04_Flash.m4a>) · [ouvir AG182](</snippets/AG182_00-05-11.86_Flash.m4a>) · [ouvir DP060](</snippets/DP060_00-05-06.33_Flash_second.m4a>) · [ouvir BW102](</snippets/BW102_00-13-21.86_Flash.m4a>) · [ouvir XY102](</snippets/XY102_00-17-49.94_Flash.m4a>)"
     },
     {
       "attack": "[Flash Cannon](<https://bulbapedia.bulbagarden.net/wiki/Flash_Cannon_(move)>)",
@@ -645,7 +645,7 @@
     {
       "attack": "[Horn Drill](<https://bulbapedia.bulbagarden.net/wiki/Horn_Drill_(move)>)",
       "bulbapedia": "—",
-      "portuguese": "EP061: Perfuração<br>AG110: Broca<br>DP057, XY063: Chifre Broca<br>BW061, JN117: Chifre-Broca",
+      "portuguese": "EP061: Perfuração<br>AG110: Broca<br>DP057, BW061, XY063, JN117: Chifre Broca",
       "clips": "[ouvir EP061](</snippets/EP061_00-13-51.99_Horn_Drill.m4a>) · [ouvir AG110](</snippets/AG110_00-12-40.45_Horn_Drill.m4a>) · [ouvir DP057](</snippets/DP057_00-14-31.98_Horn_Drill.m4a>) · [ouvir BW061](</snippets/BW061_00-15-58.71_Horn_Drill.m4a>) · [ouvir XY063](</snippets/XY063_00-18-29.74_Horn_Drill.m4a>) · [ouvir JN117](</snippets/JN117_00-06-52.69_Horn_Drill_second.m4a>)"
     },
     {
@@ -831,7 +831,7 @@
     {
       "attack": "[Mean Look](<https://bulbapedia.bulbagarden.net/wiki/Mean_Look_(move)>)",
       "bulbapedia": "Mau-olhado",
-      "portuguese": "EP182: Olhar Mau<br>EP259: Mau Olhado<br>AG189, DP185, BW015, SM053: Mau-olhado",
+      "portuguese": "EP182: Olhar Mau<br>EP259, AG189, DP185, BW015, SM053: Mau Olhado",
       "clips": "[ouvir EP182](</snippets/EP182_00-11-37.41_Mean_Look.m4a>) · [ouvir EP259](</snippets/EP259_00-14-14.68_Mean_Look.m4a>) · [ouvir AG189](</snippets/AG189_00-17-01.19_Mean_Look.m4a>) · [ouvir DP185](</snippets/DP185_00-15-41.56_Mean_Look.m4a>) · [ouvir BW015](</snippets/BW015_00-10-54.82_Mean_Look.m4a>) · [ouvir SM053](</snippets/SM053_00-15-34.62_Mean_Look_recut.m4a>)"
     },
     {
@@ -1281,7 +1281,7 @@
     {
       "attack": "[Skull Bash](<https://bulbapedia.bulbagarden.net/wiki/Skull_Bash_(move)>)",
       "bulbapedia": "Esmaga-crânios",
-      "portuguese": "EP076: Esmaga-Crânios<br>AG190: Cabeçada<br>XY065, SM027, JN113: Esmaga Crânios",
+      "portuguese": "EP076, XY065, SM027, JN113: Esmaga-Crânios<br>AG190: Cabeçada",
       "clips": "[ouvir EP076](</snippets/EP076_00-02-20.40_Skull_Bash.m4a>) · [ouvir AG190](</snippets/AG190_00-08-38.75_Skull_Bash.m4a>) · [ouvir XY065](</snippets/XY065_00-18-50.31_Skull_Bash.m4a>) · [ouvir SM027](</snippets/SM027_00-07-12.33_Skull_Bash.m4a>) · [ouvir JN113](</snippets/JN113_00-15-34.04_Skull_Bash.m4a>)"
     },
     {
@@ -1618,7 +1618,8 @@
         "- **Max Repel / Max Potion** — A dobragem portuguesa confunde os dois itens ao chamar «Poção Max» (BW069) e «Poção Máxima» (SM029) ao Max Repel. Em SM029, a Lillie explica que usou o spray para afastar Pokémon selvagens.",
         "- **Needle Arm / Pin Missile** — Em AG059, James diz «Míssil Espinho» ao pedir a Cacnea que use Needle Arm.",
         "- **Double-Edge / Fire Blast** — Em SM120, a ordem «Rajada de Fogo» acompanha o ataque Double-Edge de Sandy.",
-        "- **Dragon Rush / Draco Meteor** — Em XY127, o Mega Garchomp de Remo usa Dragon Rush. Na dobragem portuguesa ouve-se «Meteoro Draco», o mesmo nome usado para Draco Meteor em XY125. Em SM118 e JN036, Dragon Rush é «Ataque Dragão»."
+        "- **Dragon Rush / Draco Meteor** — Em XY127, o Mega Garchomp de Remo usa Dragon Rush. Na dobragem portuguesa ouve-se «Meteoro Draco», o mesmo nome usado para Draco Meteor em XY125. Em SM118 e JN036, Dragon Rush é «Ataque Dragão».",
+        "- **Air Cutter / Air Slash** — Em DP118 ouve-se «Corta o Ar» para Air Cutter (エアカッター). A fala de DP168, registada como «Corte ao Ar», soa muito semelhante, mas corresponde a Air Slash (エアスラッシュ). Em DP045, Air Cutter é «Ar Cortante». Em DP052 e DP171, Air Slash é «Golpe de Ar»."
       ]
     },
     {
