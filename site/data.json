@@ -1898,6 +1898,27 @@
       "episode": "BW058",
       "clips": "[ouvir BW058](<snippets/BW058_00-12-11.46_Gluttony.m4a>)",
       "bulbapedia": "Gulodice"
+    },
+    {
+      "ability": "[Natural Cure](<https://bulbapedia.bulbagarden.net/wiki/Natural_Cure_(Ability)>)",
+      "heard": "Cura Natural",
+      "episode": "JN124",
+      "clips": "[ouvir JN124](</snippets/JN124_00-05-27.67_Natural_Cure.m4a>)",
+      "bulbapedia": "Cura Natural"
+    },
+    {
+      "ability": "[Sap Sipper](<https://bulbapedia.bulbagarden.net/wiki/Sap_Sipper_(Ability)>)",
+      "heard": "Suga-Seiva",
+      "episode": "BW093",
+      "clips": "[ouvir BW093](</snippets/BW093_00-01-32.01_Sap_Sipper.m4a>)",
+      "bulbapedia": "Suga-Seiva"
+    },
+    {
+      "ability": "[Libero](<https://bulbapedia.bulbagarden.net/wiki/Libero_(Ability)>)",
+      "heard": "Líbero",
+      "episode": "JN129",
+      "clips": "[ouvir JN129](</snippets/JN129_00-10-43.87_Libero.m4a>)",
+      "bulbapedia": "Líbero"
     }
   ]
 }
