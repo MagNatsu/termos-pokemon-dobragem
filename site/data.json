@@ -1603,6 +1603,12 @@
       "clips": "[ouvir DP015](</snippets/DP015_00-15-35.55_Zen_Headbutt.m4a>) · [ouvir DP050](</snippets/DP050_00-12-55.88_Zen_Headbutt.m4a>) · [ouvir JN123](</snippets/JN123_00-14-32.63_Zen_Headbutt.m4a>)"
     },
     {
+      "attack": "[Accelerock](<https://bulbapedia.bulbagarden.net/wiki/Accelerock_(move)>)",
+      "bulbapedia": "Acelerrocha",
+      "portuguese": "Acelerrocha",
+      "clips": "[ouvir SM077](</snippets/SM077_00-12-56.86_Accelerock.m4a>)"
+    },
+    {
       "attack": "[Agility](<https://bulbapedia.bulbagarden.net/wiki/Agility_(move)>)",
       "bulbapedia": "Agilidade",
       "portuguese": "Agilidade",
@@ -1627,10 +1633,22 @@
       "clips": "[ouvir BW041](</snippets/BW041_00-08-42.19_Bug_Buzz.m4a>)"
     },
     {
+      "attack": "[Bulldoze](<https://bulbapedia.bulbagarden.net/wiki/Bulldoze_(move)>)",
+      "bulbapedia": "Arrasar",
+      "portuguese": "Arrasar",
+      "clips": "[ouvir SM109](</snippets/SM109_00-11-03.26_Bulldoze.m4a>)"
+    },
+    {
       "attack": "[Bullet Punch](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Punch_(move)>)",
       "bulbapedia": "Soco Bala",
       "portuguese": "Soco Bala",
       "clips": "[ouvir JN085](</snippets/JN085_00-16-04.48_Bullet_Punch.m4a>)"
+    },
+    {
+      "attack": "[Continental Crush](<https://bulbapedia.bulbagarden.net/wiki/Continental_Crush_(move)>)",
+      "bulbapedia": "Esmagamento Megalítico",
+      "portuguese": "Esmagamento Megalítico",
+      "clips": "[ouvir SM054](</snippets/SM054_00-03-36.67_Continental_Crush.m4a>)"
     },
     {
       "attack": "[Counter Shield](<https://bulbapedia.bulbagarden.net/wiki/Counter_Shield>)",
@@ -1681,6 +1699,18 @@
       "clips": "[ouvir BW122](</snippets/BW122_00-06-50.51_Fusion_Flare.m4a>)"
     },
     {
+      "attack": "[G-Max Depletion](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Depletion_(move)>)",
+      "bulbapedia": "Desgaste G-Max",
+      "portuguese": "Desgaste G-Max",
+      "clips": "[ouvir JN109](</snippets/JN109_00-15-39.27_G_Max_Depletion.m4a>)"
+    },
+    {
+      "attack": "[G-Max Terror](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Terror_(move)>)",
+      "bulbapedia": "Terror G-Max",
+      "portuguese": "Terror G-Max",
+      "clips": "[ouvir JN109](</snippets/JN109_00-10-34.91_G_Max_Terror.m4a>)"
+    },
+    {
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
       "bulbapedia": "Granizo",
       "portuguese": "Granizo",
@@ -1691,6 +1721,18 @@
       "bulbapedia": "Pancada Pesada",
       "portuguese": "Pancada Pesada",
       "clips": "[ouvir BW096](</snippets/BW096_00-10-32.32_Heavy_Slam.m4a>)"
+    },
+    {
+      "attack": "[High Horsepower](<https://bulbapedia.bulbagarden.net/wiki/High_Horsepower_(move)>)",
+      "bulbapedia": "Alta Cavalagem",
+      "portuguese": "Alta Cavalagem",
+      "clips": "[ouvir SM109](</snippets/SM109_00-09-50.27_High_Horsepower.m4a>)"
+    },
+    {
+      "attack": "[Hydro Vortex](<https://bulbapedia.bulbagarden.net/wiki/Hydro_Vortex_(move)>)",
+      "bulbapedia": "Vórtice de Água",
+      "portuguese": "Vórtice de Água",
+      "clips": "[ouvir SM054](</snippets/SM054_00-06-15.47_Hydro_Vortex.m4a>)"
     },
     {
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
@@ -1717,6 +1759,30 @@
       "clips": "[ouvir BW119](</snippets/BW119_00-10-30.12_Magnet_Bomb.m4a>)"
     },
     {
+      "attack": "[Max Starfall](<https://bulbapedia.bulbagarden.net/wiki/Max_Starfall_(move)>)",
+      "bulbapedia": "Chuva Estelar Max",
+      "portuguese": "Chuva Estelar Max",
+      "clips": "[ouvir JN109](</snippets/JN109_00-13-00.25_Max_Starfall.m4a>)"
+    },
+    {
+      "attack": "[Max Steelspike](<https://bulbapedia.bulbagarden.net/wiki/Max_Steelspike_(move)>)",
+      "bulbapedia": "Picos de Aço Max",
+      "portuguese": "Picos de Aço Max",
+      "clips": "[ouvir JN109](</snippets/JN109_00-15-18.96_Max_Steelspike.m4a>)"
+    },
+    {
+      "attack": "[Mud-Slap](<https://bulbapedia.bulbagarden.net/wiki/Mud-Slap_(move)>)",
+      "bulbapedia": "Bofetada de Lama",
+      "portuguese": "Bofetada de Lama",
+      "clips": "[ouvir SM077](</snippets/SM077_00-04-10.91_Mud_Slap.m4a>)"
+    },
+    {
+      "attack": "[Multi-Attack](<https://bulbapedia.bulbagarden.net/wiki/Multi-Attack_(move)>)",
+      "bulbapedia": "Multiataque",
+      "portuguese": "Multiataque",
+      "clips": "[ouvir SM054](</snippets/SM054_00-02-46.09_Multi_Attack.m4a>)"
+    },
+    {
       "attack": "[Octolock](<https://bulbapedia.bulbagarden.net/wiki/Octolock_(move)>)",
       "bulbapedia": "Octobloquear",
       "portuguese": "Octobloquear",
@@ -1732,13 +1798,19 @@
       "attack": "[Power Gem](<https://bulbapedia.bulbagarden.net/wiki/Power_Gem_(move)>)",
       "bulbapedia": "Pedra Preciosa",
       "portuguese": "Pedra Preciosa",
-      "clips": "[ouvir BW096](</snippets/BW096_00-13-29.78_Power_Gem.m4a>)"
+      "clips": "[ouvir BW096](</snippets/BW096_00-13-29.78_Power_Gem.m4a>) · [ouvir SM077](</snippets/SM077_00-11-20.76_Power_Gem.m4a>)"
     },
     {
       "attack": "[Reversal](<https://bulbapedia.bulbagarden.net/wiki/Reversal_(move)>)",
       "bulbapedia": "Inversão",
       "portuguese": "Inversão",
       "clips": "[ouvir JN085](</snippets/JN085_00-20-11.76_Reversal.m4a>)"
+    },
+    {
+      "attack": "[Rock Throw](<https://bulbapedia.bulbagarden.net/wiki/Rock_Throw_(move)>)",
+      "bulbapedia": "Arremesso de Pedras<br>Lança Rochas",
+      "portuguese": "Lança Rochas",
+      "clips": "[ouvir SM077](</snippets/SM077_00-05-01.02_Rock_Throw.m4a>)"
     },
     {
       "attack": "[Shadow Bone](<https://bulbapedia.bulbagarden.net/wiki/Shadow_Bone_(move)>)",
@@ -1789,10 +1861,22 @@
       "clips": "[ouvir BW098](</snippets/BW098_00-18-36.92_Tail_Slap.m4a>)"
     },
     {
+      "attack": "[Tectonic Rage](<https://bulbapedia.bulbagarden.net/wiki/Tectonic_Rage_(move)>)",
+      "bulbapedia": "Fúria Tectónica",
+      "portuguese": "Fúria Tectónica",
+      "clips": "[ouvir SM109](</snippets/SM109_00-12-37.06_Tectonic_Rage.m4a>)"
+    },
+    {
       "attack": "[Trump Card](<https://bulbapedia.bulbagarden.net/wiki/Trump_Card_(move)>)",
       "bulbapedia": "Cartas de Trunfo",
       "portuguese": "Cartas de Trunfo",
       "clips": "[ouvir BW108](</snippets/BW108_00-14-31.21_Trump_Card.m4a>)"
+    },
+    {
+      "attack": "[Zing Zap](<https://bulbapedia.bulbagarden.net/wiki/Zing_Zap_(move)>)",
+      "bulbapedia": "Eletrogolpe",
+      "portuguese": "Eletrogolpe",
+      "clips": "[ouvir SM054](</snippets/SM054_00-05-48.34_Zing_Zap.m4a>)"
     }
   ],
   "sections": [
