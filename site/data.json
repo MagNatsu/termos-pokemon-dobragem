@@ -1675,6 +1675,12 @@
       "clips": "[ouvir BW091](</snippets/BW091_00-18-16.55_Frenzy_Plant.m4a>)"
     },
     {
+      "attack": "[Fusion Flare](<https://bulbapedia.bulbagarden.net/wiki/Fusion_Flare_(move)>)",
+      "bulbapedia": "Chama de Fusão",
+      "portuguese": "Chama de Fusão",
+      "clips": "[ouvir BW122](</snippets/BW122_00-06-50.51_Fusion_Flare.m4a>)"
+    },
+    {
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
       "bulbapedia": "Granizo",
       "portuguese": "Granizo",
@@ -1687,10 +1693,28 @@
       "clips": "[ouvir BW096](</snippets/BW096_00-10-32.32_Heavy_Slam.m4a>)"
     },
     {
+      "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
+      "bulbapedia": "Escudo Real",
+      "portuguese": "Escudo Real",
+      "clips": "[ouvir XY126](</snippets/XY126_00-07-43.43_King_s_Shield.m4a>)"
+    },
+    {
       "attack": "[Leech Seed](<https://bulbapedia.bulbagarden.net/wiki/Leech_Seed_(move)>)",
       "bulbapedia": "Semente Sanguessuga",
       "portuguese": "Semente Sanguessuga",
       "clips": "[ouvir BW098](</snippets/BW098_00-16-26.21_Leech_Seed.m4a>)"
+    },
+    {
+      "attack": "[Magical Leaf](<https://bulbapedia.bulbagarden.net/wiki/Magical_Leaf_(move)>)",
+      "bulbapedia": "Folha Mágica",
+      "portuguese": "Folha Mágica",
+      "clips": "[ouvir BW122](</snippets/BW122_00-01-45.82_Magical_Leaf.m4a>)"
+    },
+    {
+      "attack": "[Magnet Bomb](<https://bulbapedia.bulbagarden.net/wiki/Magnet_Bomb_(move)>)",
+      "bulbapedia": "Bomba Magnética",
+      "portuguese": "Bomba Magnética",
+      "clips": "[ouvir BW119](</snippets/BW119_00-10-30.12_Magnet_Bomb.m4a>)"
     },
     {
       "attack": "[Octolock](<https://bulbapedia.bulbagarden.net/wiki/Octolock_(move)>)",
@@ -1726,7 +1750,7 @@
       "attack": "[Signal Beam](<https://bulbapedia.bulbagarden.net/wiki/Signal_Beam_(move)>)",
       "bulbapedia": "Sinalizador<br>Raio Luminoso",
       "portuguese": "Sinalizador",
-      "clips": "[ouvir SM131](</snippets/SM131_00-05-52.04_Signal_Beam.m4a>)"
+      "clips": "[ouvir BW125](</snippets/BW125_00-09-51.64_Signal_Beam.m4a>) · [ouvir SM131](</snippets/SM131_00-05-52.04_Signal_Beam.m4a>)"
     },
     {
       "attack": "[Sky Attack](<https://bulbapedia.bulbagarden.net/wiki/Sky_Attack_(move)>)",
@@ -1751,6 +1775,12 @@
       "bulbapedia": "Dia de Sol<br>Dia Ensolarado",
       "portuguese": "Dia de Sol",
       "clips": "[ouvir BW053](</snippets/BW053_00-19-17.71_Sunny_Day.m4a>)"
+    },
+    {
+      "attack": "[Swords Dance](<https://bulbapedia.bulbagarden.net/wiki/Swords_Dance_(move)>)",
+      "bulbapedia": "Dança das Espadas",
+      "portuguese": "BW126: Dança de Espadas<br>XY126, JN007: Dança das Espadas",
+      "clips": "[ouvir BW126](</snippets/BW126_00-12-11.88_Swords_Dance.m4a>) · [ouvir XY126](</snippets/XY126_00-06-21.03_Swords_Dance.m4a>) · [ouvir JN007](</snippets/JN007_00-09-43.26_Swords_Dance.m4a>)"
     },
     {
       "attack": "[Tail Slap](<https://bulbapedia.bulbagarden.net/wiki/Tail_Slap_(move)>)",
