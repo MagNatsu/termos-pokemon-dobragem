@@ -2806,6 +2806,13 @@
       "bulbapedia": "Megalançador"
     },
     {
+      "ability": "[Disguise](<https://bulbapedia.bulbagarden.net/wiki/Disguise_(Ability)>)",
+      "heard": "Disfarce",
+      "episode": "SM076",
+      "clips": "[ouvir SM076](</snippets/SM076_00-10-57.06_Disguise.m4a>)",
+      "bulbapedia": "Disfarce"
+    },
+    {
       "ability": "[Comatose](<https://bulbapedia.bulbagarden.net/wiki/Comatose_(Ability)>)",
       "heard": "Comatoso",
       "episode": "SM013",
@@ -2825,6 +2832,13 @@
       "episode": "SM023",
       "clips": "[ouvir SM023](</snippets/SM023_00-16-45.74_Tangling_Hair.m4a>)",
       "bulbapedia": "Cabelos Rebeldes"
+    },
+    {
+      "ability": "[Electric Surge](<https://bulbapedia.bulbagarden.net/wiki/Electric_Surge_(Ability)>)",
+      "heard": "Efeito Elétrico",
+      "episode": "SM019",
+      "clips": "[ouvir SM019](</snippets/SM019_00-07-31.92_Electric_Surge.m4a>)",
+      "bulbapedia": "Efeito Elétrico"
     },
     {
       "ability": "[Libero](<https://bulbapedia.bulbagarden.net/wiki/Libero_(Ability)>)",
