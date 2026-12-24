@@ -1723,10 +1723,28 @@
       "clips": "[ouvir JN109](</snippets/JN109_00-15-39.27_G_Max_Depletion.m4a>)"
     },
     {
+      "attack": "[G-Max Finale](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Finale_(move)>)",
+      "bulbapedia": "Final G-Max",
+      "portuguese": "Final G-Max",
+      "clips": "[ouvir JN082](</snippets/JN082_00-18-33.20_G_Max_Finale.m4a>)"
+    },
+    {
+      "attack": "[G-Max Gold Rush](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Gold_Rush_(move)>)",
+      "bulbapedia": "Febre do Ouro G-Max",
+      "portuguese": "Febre do Ouro G-Max",
+      "clips": "[ouvir JN045](</snippets/JN045_00-02-17.96_G_Max_Gold_Rush.m4a>)"
+    },
+    {
       "attack": "[G-Max Terror](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Terror_(move)>)",
       "bulbapedia": "Terror G-Max",
       "portuguese": "Terror G-Max",
       "clips": "[ouvir JN109](</snippets/JN109_00-10-34.91_G_Max_Terror.m4a>)"
+    },
+    {
+      "attack": "[G-Max Volt Crash](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Volt_Crash_(move)>)",
+      "bulbapedia": "Impacto Elétrico G-Max",
+      "portuguese": "Impacto Elétrico G-Max",
+      "clips": "[ouvir JN082](</snippets/JN082_00-19-19.57_G_Max_Volt_Crash.m4a>)"
     },
     {
       "attack": "[Gigavolt Havoc](<https://bulbapedia.bulbagarden.net/wiki/Gigavolt_Havoc_(move)>)",
@@ -1789,6 +1807,36 @@
       "clips": "[ouvir JN112](</snippets/JN112_00-17-50.57_Malicious_Moonsault.m4a>)"
     },
     {
+      "attack": "[Max Geyser](<https://bulbapedia.bulbagarden.net/wiki/Max_Geyser_(move)>)",
+      "bulbapedia": "Géiser Max",
+      "portuguese": "Géiser Max",
+      "clips": "[ouvir JN012](</snippets/JN012_00-13-44.08_Max_Geyser.m4a>)"
+    },
+    {
+      "attack": "[Max Guard](<https://bulbapedia.bulbagarden.net/wiki/Max_Guard_(move)>)",
+      "bulbapedia": "Proteção Max",
+      "portuguese": "Proteção Max",
+      "clips": "[ouvir JN012](</snippets/JN012_00-14-50.11_Max_Guard.m4a>)"
+    },
+    {
+      "attack": "[Max Hailstorm](<https://bulbapedia.bulbagarden.net/wiki/Max_Hailstorm_(move)>)",
+      "bulbapedia": "Saraivada Max",
+      "portuguese": "Saraivada Max",
+      "clips": "[ouvir JN116](</snippets/JN116_00-16-16.59_Max_Hailstorm.m4a>)"
+    },
+    {
+      "attack": "[Max Lightning](<https://bulbapedia.bulbagarden.net/wiki/Max_Lightning_(move)>)",
+      "bulbapedia": "Raio Max",
+      "portuguese": "Raio Max",
+      "clips": "[ouvir JN012](</snippets/JN012_00-13-56.08_Max_Lightning.m4a>)"
+    },
+    {
+      "attack": "[Max Quake](<https://bulbapedia.bulbagarden.net/wiki/Max_Quake_(move)>)",
+      "bulbapedia": "Tremor Max",
+      "portuguese": "Tremor Max",
+      "clips": "[ouvir JN115](</snippets/JN115_00-13-03.52_Max_Quake.m4a>)"
+    },
+    {
       "attack": "[Max Starfall](<https://bulbapedia.bulbagarden.net/wiki/Max_Starfall_(move)>)",
       "bulbapedia": "Chuva Estelar Max",
       "portuguese": "Chuva Estelar Max",
@@ -1807,6 +1855,12 @@
       "clips": "[ouvir AG182](</snippets/AG182_00-06-45.82_Mega_Kick.m4a>)"
     },
     {
+      "attack": "[Meteor Assault](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Assault_(move)>)",
+      "bulbapedia": "Ofensiva Meteórica",
+      "portuguese": "Ofensiva Meteórica",
+      "clips": "[ouvir JN104](</snippets/JN104_00-08-06.88_Meteor_Assault.m4a>)"
+    },
+    {
       "attack": "[Meteor Beam](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Beam_(move)>)",
       "bulbapedia": "Raio Meteórico",
       "portuguese": "Raio Meteórico",
@@ -1819,10 +1873,22 @@
       "clips": "[ouvir SM077](</snippets/SM077_00-04-10.91_Mud_Slap.m4a>)"
     },
     {
+      "attack": "[Muddy Water](<https://bulbapedia.bulbagarden.net/wiki/Muddy_Water_(move)>)",
+      "bulbapedia": "Mar de Lama",
+      "portuguese": "Mar de Lama",
+      "clips": "[ouvir JN105](</snippets/JN105_00-11-23.39_Muddy_Water.m4a>)"
+    },
+    {
       "attack": "[Multi-Attack](<https://bulbapedia.bulbagarden.net/wiki/Multi-Attack_(move)>)",
       "bulbapedia": "Multiataque",
       "portuguese": "Multiataque",
       "clips": "[ouvir SM054](</snippets/SM054_00-02-46.09_Multi_Attack.m4a>)"
+    },
+    {
+      "attack": "[Mystical Fire](<https://bulbapedia.bulbagarden.net/wiki/Mystical_Fire_(move)>)",
+      "bulbapedia": "Fogo Místico",
+      "portuguese": "Fogo Místico",
+      "clips": "[ouvir JN105](</snippets/JN105_00-15-20.26_Mystical_Fire.m4a>)"
     },
     {
       "attack": "[Octolock](<https://bulbapedia.bulbagarden.net/wiki/Octolock_(move)>)",
@@ -1835,6 +1901,12 @@
       "bulbapedia": "Sobreaquecer<br>Sobreaquecimento",
       "portuguese": "AG182: Sobreaquecimento<br>JN014: Sobreaquecer",
       "clips": "[ouvir AG182](</snippets/AG182_00-08-04.74_Overheat.m4a>) · [ouvir JN014](</snippets/JN014_00-18-03.89_Overheat.m4a>)"
+    },
+    {
+      "attack": "[Phantom Force](<https://bulbapedia.bulbagarden.net/wiki/Phantom_Force_(move)>)",
+      "bulbapedia": "Força Fantasma",
+      "portuguese": "Força Fantasma",
+      "clips": "[ouvir JN116](</snippets/JN116_00-10-05.29_Phantom_Force.m4a>)"
     },
     {
       "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
@@ -1853,6 +1925,12 @@
       "bulbapedia": "Inversão",
       "portuguese": "Inversão",
       "clips": "[ouvir JN085](</snippets/JN085_00-20-11.76_Reversal.m4a>)"
+    },
+    {
+      "attack": "[Rising Voltage](<https://bulbapedia.bulbagarden.net/wiki/Rising_Voltage_(move)>)",
+      "bulbapedia": "Voltagem Crescente",
+      "portuguese": "Voltagem Crescente",
+      "clips": "[ouvir JN077](</snippets/JN077_00-03-45.87_Rising_Voltage.m4a>)"
     },
     {
       "attack": "[Rock Throw](<https://bulbapedia.bulbagarden.net/wiki/Rock_Throw_(move)>)",
@@ -1895,6 +1973,12 @@
       "bulbapedia": "Farpas<br>Picos<br>Espigão",
       "portuguese": "EP176: Espigão<br>AG156: Picos<br>DP184: Farpas",
       "clips": "[ouvir EP176](</snippets/EP176_00-08-02.83_Spikes.m4a>) · [ouvir AG156](</snippets/AG156_00-18-13.20_Spikes.m4a>) · [ouvir DP184](</snippets/DP184_00-09-03.18_Spikes.m4a>)"
+    },
+    {
+      "attack": "[Spiky Shield](<https://bulbapedia.bulbagarden.net/wiki/Spiky_Shield_(move)>)",
+      "bulbapedia": "Escudo de Picos",
+      "portuguese": "Escudo de Picos",
+      "clips": "[ouvir JN115](</snippets/JN115_00-12-12.70_Spiky_Shield.m4a>)"
     },
     {
       "attack": "[Spit Up](<https://bulbapedia.bulbagarden.net/wiki/Spit_Up_(move)>)",
@@ -1943,6 +2027,18 @@
       "bulbapedia": "Fúria Tectónica",
       "portuguese": "Fúria Tectónica",
       "clips": "[ouvir SM109](</snippets/SM109_00-12-37.06_Tectonic_Rage.m4a>)"
+    },
+    {
+      "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
+      "bulbapedia": "Onda Trovão",
+      "portuguese": "Onda Trovão",
+      "clips": "[ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
+    },
+    {
+      "attack": "[Trick-or-Treat](<https://bulbapedia.bulbagarden.net/wiki/Trick-or-Treat_(move)>)",
+      "bulbapedia": "Doçura ou Travessura",
+      "portuguese": "Doçura ou Travessura",
+      "clips": "[ouvir JN116](</snippets/JN116_00-08-43.94_Trick_or_Treat.m4a>)"
     },
     {
       "attack": "[Trump Card](<https://bulbapedia.bulbagarden.net/wiki/Trump_Card_(move)>)",
