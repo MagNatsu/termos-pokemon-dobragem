@@ -1601,6 +1601,48 @@
       "bulbapedia": "Cabeçada Zen (DP015–DP018, DP107–presente)<br>Cabeça Zen (DP050)",
       "portuguese": "DP015, JN123: Cabeçada Zen<br>DP050: Cabeça Zen",
       "clips": "[ouvir DP015](</snippets/DP015_00-15-35.55_Zen_Headbutt.m4a>) · [ouvir DP050](</snippets/DP050_00-12-55.88_Zen_Headbutt.m4a>) · [ouvir JN123](</snippets/JN123_00-14-32.63_Zen_Headbutt.m4a>)"
+    },
+    {
+      "attack": "[Aurora Veil](<https://bulbapedia.bulbagarden.net/wiki/Aurora_Veil_(move)>)",
+      "bulbapedia": "Véu Aurora",
+      "portuguese": "Véu Aurora",
+      "clips": "[ouvir SM131](</snippets/SM131_00-16-50.68_Aurora_Veil.m4a>)"
+    },
+    {
+      "attack": "[Bonemerang](<https://bulbapedia.bulbagarden.net/wiki/Bonemerang_(move)>)",
+      "bulbapedia": "Ossomerangue",
+      "portuguese": "Ossomerangue",
+      "clips": "[ouvir SM131](</snippets/SM131_00-12-07.59_Bonemerang.m4a>)"
+    },
+    {
+      "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
+      "bulbapedia": "Granizo",
+      "portuguese": "Granizo",
+      "clips": "[ouvir SM131](</snippets/SM131_00-16-10.80_Hail.m4a>)"
+    },
+    {
+      "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
+      "bulbapedia": "Bola de Pólen",
+      "portuguese": "Bola de Pólen",
+      "clips": "[ouvir SM131](</snippets/SM131_00-04-46.25_Pollen_Puff.m4a>)"
+    },
+    {
+      "attack": "[Shadow Bone](<https://bulbapedia.bulbagarden.net/wiki/Shadow_Bone_(move)>)",
+      "bulbapedia": "Osso Sombra",
+      "portuguese": "Osso Sombra",
+      "clips": "[ouvir SM131](</snippets/SM131_00-12-21.20_Shadow_Bone.m4a>)"
+    },
+    {
+      "attack": "[Signal Beam](<https://bulbapedia.bulbagarden.net/wiki/Signal_Beam_(move)>)",
+      "bulbapedia": "Sinalizador<br>Raio Luminoso",
+      "portuguese": "Sinalizador",
+      "clips": "[ouvir SM131](</snippets/SM131_00-05-52.04_Signal_Beam.m4a>)"
+    },
+    {
+      "attack": "[Subzero Slammer](<https://bulbapedia.bulbagarden.net/wiki/Subzero_Slammer_(move)>)",
+      "bulbapedia": "Impacto Glacial",
+      "portuguese": "Impacto Glacial",
+      "clips": "[ouvir SM131](</snippets/SM131_00-17-39.35_Subzero_Slammer.m4a>)"
     }
   ],
   "sections": [
