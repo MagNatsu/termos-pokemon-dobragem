@@ -1633,6 +1633,12 @@
       "clips": "[ouvir SM010](</snippets/SM010_00-13-58.47_All_Out_Pummeling.m4a>)"
     },
     {
+      "attack": "[Amnesia](<https://bulbapedia.bulbagarden.net/wiki/Amnesia_(move)>)",
+      "bulbapedia": "Amnésia",
+      "portuguese": "Amnésia",
+      "clips": "[ouvir EP066](</snippets/EP066_00-17-59.08_Amnesia.m4a>)"
+    },
+    {
       "attack": "[Assist](<https://bulbapedia.bulbagarden.net/wiki/Assist_(move)>)",
       "bulbapedia": "Assistência",
       "portuguese": "Assistência",
@@ -1649,6 +1655,12 @@
       "bulbapedia": "Olhar Terno",
       "portuguese": "Olhar Terno",
       "clips": "[ouvir SM065](</snippets/SM065_00-15-06.01_Baby_Doll_Eyes.m4a>)"
+    },
+    {
+      "attack": "[Bide](<https://bulbapedia.bulbagarden.net/wiki/Bide_(move)>)",
+      "bulbapedia": "Aguardar",
+      "portuguese": "DP001: Paciência<br>DP079, XY065: Aguardar",
+      "clips": "[ouvir DP001](</snippets/DP001_00-15-25.78_Bide.m4a>) · [ouvir DP079](</snippets/DP079_00-02-23.09_Bide.m4a>) · [ouvir XY065](</snippets/XY065_00-17-38.99_Bide.m4a>)"
     },
     {
       "attack": "[Bone Club](<https://bulbapedia.bulbagarden.net/wiki/Bone_Club_(move)>)",
@@ -1939,6 +1951,12 @@
       "clips": "[ouvir DP078](</snippets/DP078_00-14-33.40_Ice_Aqua_Jet.m4a>)"
     },
     {
+      "attack": "[Ice Ball](<https://bulbapedia.bulbagarden.net/wiki/Ice_Ball_(move)>)",
+      "bulbapedia": "Bola de Gelo",
+      "portuguese": "Bola de Gelo",
+      "clips": "[ouvir AG110](</snippets/AG110_00-17-12.64_Ice_Ball.m4a>)"
+    },
+    {
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
       "bulbapedia": "Escudo Real",
       "portuguese": "Escudo Real",
@@ -2155,6 +2173,12 @@
       "clips": "[ouvir JN134](</snippets/JN134_00-02-22.23_Precipice_Blades.m4a>)"
     },
     {
+      "attack": "[Punishment](<https://bulbapedia.bulbagarden.net/wiki/Punishment_(move)>)",
+      "bulbapedia": "Castigo",
+      "portuguese": "Castigo",
+      "clips": "[ouvir BW095](</snippets/BW095_00-08-31.09_Punishment.m4a>)"
+    },
+    {
       "attack": "[Quiver Dance](<https://bulbapedia.bulbagarden.net/wiki/Quiver_Dance_(move)>)",
       "bulbapedia": "Dança Vibratória",
       "portuguese": "Dança Vibratória",
@@ -2183,6 +2207,12 @@
       "bulbapedia": "Arremesso de Pedras<br>Lança Rochas",
       "portuguese": "Lança Rochas",
       "clips": "[ouvir SM077](</snippets/SM077_00-05-01.02_Rock_Throw.m4a>)"
+    },
+    {
+      "attack": "[Sacred Fire](<https://bulbapedia.bulbagarden.net/wiki/Sacred_Fire_(move)>)",
+      "bulbapedia": "Fogo Sagrado",
+      "portuguese": "Fogo Sagrado",
+      "clips": "[ouvir EP227](</snippets/EP227_00-03-41.72_Sacred_Fire.m4a>) · [ouvir AG013](</snippets/AG013_00-12-01.48_Sacred_Fire.m4a>)"
     },
     {
       "attack": "[Secret Power](<https://bulbapedia.bulbagarden.net/wiki/Secret_Power_(move)>)",
@@ -2243,6 +2273,12 @@
       "bulbapedia": "Bomba Sónica",
       "portuguese": "Bomba Sónica",
       "clips": "[ouvir BW112](</snippets/BW112_00-12-05.70_Sonic_Boom.m4a>)"
+    },
+    {
+      "attack": "[Spark](<https://bulbapedia.bulbagarden.net/wiki/Spark_(move)>)",
+      "bulbapedia": "Faísca",
+      "portuguese": "Faísca",
+      "clips": "[ouvir DP088](</snippets/DP088_00-05-46.80_Spark.m4a>)"
     },
     {
       "attack": "[Sparkling Aria](<https://bulbapedia.bulbagarden.net/wiki/Sparkling_Aria_(move)>)",
@@ -2341,6 +2377,12 @@
       "clips": "[ouvir SM008](</snippets/SM008_00-18-30.48_Teeter_Dance.m4a>)"
     },
     {
+      "attack": "[Thrash](<https://bulbapedia.bulbagarden.net/wiki/Thrash_(move)>)",
+      "bulbapedia": "Açoitar<br>Destruição",
+      "portuguese": "Espancamento",
+      "clips": "[ouvir JN008](</snippets/JN008_00-16-50.50_Thrash.m4a>)"
+    },
+    {
       "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
       "bulbapedia": "Onda Trovão",
       "portuguese": "Onda Trovão",
@@ -2351,6 +2393,12 @@
       "bulbapedia": "Tormento",
       "portuguese": "Tormento",
       "clips": "[ouvir AG123](</snippets/AG123_00-03-25.26_Torment.m4a>)"
+    },
+    {
+      "attack": "[Transform](<https://bulbapedia.bulbagarden.net/wiki/Transform_(move)>)",
+      "bulbapedia": "Transformação",
+      "portuguese": "Transformação",
+      "clips": "[ouvir EP037](</snippets/EP037_00-02-37.25_Transform.m4a>)"
     },
     {
       "attack": "[Trick Room](<https://bulbapedia.bulbagarden.net/wiki/Trick_Room_(move)>)",
@@ -2375,6 +2423,12 @@
       "bulbapedia": "Cartas de Trunfo",
       "portuguese": "Cartas de Trunfo",
       "clips": "[ouvir BW108](</snippets/BW108_00-14-31.21_Trump_Card.m4a>)"
+    },
+    {
+      "attack": "[Vise Grip](<https://bulbapedia.bulbagarden.net/wiki/Vise_Grip_(move)>)",
+      "bulbapedia": "—",
+      "portuguese": "AG111: Apertão<br>AG153: Aperto Maldoso<br>AG170: Ataque Pinças",
+      "clips": "[ouvir AG111](</snippets/AG111_00-05-18.41_Vise_Grip.m4a>) · [ouvir AG153](</snippets/AG153_00-09-22.97_Vise_Grip.m4a>) · [ouvir AG170](</snippets/AG170_00-10-29.72_Vise_Grip.m4a>)"
     },
     {
       "attack": "[Waterfall](<https://bulbapedia.bulbagarden.net/wiki/Waterfall_(move)>)",
