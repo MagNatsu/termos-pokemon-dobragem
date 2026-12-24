@@ -1603,10 +1603,22 @@
       "clips": "[ouvir DP015](</snippets/DP015_00-15-35.55_Zen_Headbutt.m4a>) · [ouvir DP050](</snippets/DP050_00-12-55.88_Zen_Headbutt.m4a>) · [ouvir JN123](</snippets/JN123_00-14-32.63_Zen_Headbutt.m4a>)"
     },
     {
+      "attack": "[Absorb](<https://bulbapedia.bulbagarden.net/wiki/Absorb_(move)>)",
+      "bulbapedia": "Absorção",
+      "portuguese": "Absorção",
+      "clips": "[ouvir DP134](</snippets/DP134_00-11-58.73_Absorb.m4a>)"
+    },
+    {
       "attack": "[Accelerock](<https://bulbapedia.bulbagarden.net/wiki/Accelerock_(move)>)",
       "bulbapedia": "Acelerrocha",
       "portuguese": "Acelerrocha",
       "clips": "[ouvir SM077](</snippets/SM077_00-12-56.86_Accelerock.m4a>)"
+    },
+    {
+      "attack": "[Aerial Submission](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
+      "bulbapedia": "—",
+      "portuguese": "Submissão Aérea",
+      "clips": "[ouvir EP059](</snippets/EP059_00-17-57.79_Aerial_Submission.m4a>)"
     },
     {
       "attack": "[Agility](<https://bulbapedia.bulbagarden.net/wiki/Agility_(move)>)",
@@ -1619,6 +1631,12 @@
       "bulbapedia": "Rajada Demolidora",
       "portuguese": "Rajada Demolidora",
       "clips": "[ouvir SM010](</snippets/SM010_00-13-58.47_All_Out_Pummeling.m4a>)"
+    },
+    {
+      "attack": "[Assist](<https://bulbapedia.bulbagarden.net/wiki/Assist_(move)>)",
+      "bulbapedia": "Assistência",
+      "portuguese": "Assistência",
+      "clips": "[ouvir AG123](</snippets/AG123_00-12-21.55_Assist.m4a>)"
     },
     {
       "attack": "[Aurora Veil](<https://bulbapedia.bulbagarden.net/wiki/Aurora_Veil_(move)>)",
@@ -1675,6 +1693,18 @@
       "clips": "[ouvir JN085](</snippets/JN085_00-10-34.94_Detect.m4a>)"
     },
     {
+      "attack": "[Devastating Drake](<https://bulbapedia.bulbagarden.net/wiki/Devastating_Drake_(move)>)",
+      "bulbapedia": "Drago-Devastação",
+      "portuguese": "Drago-Devastação",
+      "clips": "[ouvir SM127](</snippets/SM127_00-00-19.33_Devastating_Drake.m4a>)"
+    },
+    {
+      "attack": "[Disable](<https://bulbapedia.bulbagarden.net/wiki/Disable_(move)>)",
+      "bulbapedia": "Incapacitar<br>Debilitar",
+      "portuguese": "Incapacitar",
+      "clips": "[ouvir EP032](</snippets/EP032_00-15-53.51_Disable.m4a>)"
+    },
+    {
       "attack": "[Double Hit](<https://bulbapedia.bulbagarden.net/wiki/Double_Hit_(move)>)",
       "bulbapedia": "Golpe Duplo",
       "portuguese": "Golpe Duplo",
@@ -1699,6 +1729,12 @@
       "clips": "[ouvir EP095](</snippets/EP095_00-14-29.64_Dream_Eater.m4a>) · [ouvir AG132](</snippets/AG132_00-13-35.50_Dream_Eater.m4a>) · [ouvir DP189](</snippets/DP189_00-03-30.87_Dream_Eater.m4a>) · [ouvir JN123](</snippets/JN123_00-07-52.36_Dream_Eater.m4a>)"
     },
     {
+      "attack": "[Earthquake](<https://bulbapedia.bulbagarden.net/wiki/Earthquake_(move)>)",
+      "bulbapedia": "Tremor de Terra",
+      "portuguese": "Terramoto",
+      "clips": "[ouvir AG066](</snippets/AG066_00-06-32.20_Earthquake.m4a>)"
+    },
+    {
       "attack": "[False Swipe](<https://bulbapedia.bulbagarden.net/wiki/False_Swipe_(move)>)",
       "bulbapedia": "Patada Falsa",
       "portuguese": "Patada Falsa",
@@ -1715,6 +1751,18 @@
       "bulbapedia": "Branquimordida",
       "portuguese": "Branquimordida",
       "clips": "[ouvir JN130](</snippets/JN130_00-11-17.50_Fishious_Rend.m4a>)"
+    },
+    {
+      "attack": "[Flaming Tackle](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
+      "bulbapedia": "—",
+      "portuguese": "Bola de Fogo",
+      "clips": "[ouvir EP240](</snippets/EP240_00-10-57.44_Flaming_Tackle.m4a>)"
+    },
+    {
+      "attack": "[Flatter](<https://bulbapedia.bulbagarden.net/wiki/Flatter_(move)>)",
+      "bulbapedia": "Adulação",
+      "portuguese": "Adulação",
+      "clips": "[ouvir BW090](</snippets/BW090_00-07-29.73_Flatter.m4a>)"
     },
     {
       "attack": "[Frenzy Plant](<https://bulbapedia.bulbagarden.net/wiki/Frenzy_Plant_(move)>)",
@@ -1771,6 +1819,12 @@
       "clips": "[ouvir SM010](</snippets/SM010_00-19-40.16_Gigavolt_Havoc.m4a>)"
     },
     {
+      "attack": "[Growth](<https://bulbapedia.bulbagarden.net/wiki/Growth_(move)>)",
+      "bulbapedia": "Incremento",
+      "portuguese": "Incremento",
+      "clips": "[ouvir DP134](</snippets/DP134_00-16-13.63_Growth.m4a>)"
+    },
+    {
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
       "bulbapedia": "Granizo",
       "portuguese": "Granizo",
@@ -1799,6 +1853,12 @@
       "bulbapedia": "Vórtice de Água",
       "portuguese": "Vórtice de Água",
       "clips": "[ouvir SM054](</snippets/SM054_00-06-15.47_Hydro_Vortex.m4a>)"
+    },
+    {
+      "attack": "[Ice Aqua Jet](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
+      "bulbapedia": "—",
+      "portuguese": "Jato de Água Gelada",
+      "clips": "[ouvir DP078](</snippets/DP078_00-14-33.40_Ice_Aqua_Jet.m4a>)"
     },
     {
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
@@ -1903,6 +1963,12 @@
       "clips": "[ouvir JN112](</snippets/JN112_00-11-02.53_Meteor_Beam.m4a>)"
     },
     {
+      "attack": "[Miracle Eye](<https://bulbapedia.bulbagarden.net/wiki/Miracle_Eye_(move)>)",
+      "bulbapedia": "Olho Milagre",
+      "portuguese": "Olho Milagre",
+      "clips": "[ouvir SM049](</snippets/SM049_00-03-14.09_Miracle_Eye.m4a>)"
+    },
+    {
       "attack": "[Mud-Slap](<https://bulbapedia.bulbagarden.net/wiki/Mud-Slap_(move)>)",
       "bulbapedia": "Bofetada de Lama",
       "portuguese": "Bofetada de Lama",
@@ -1981,6 +2047,12 @@
       "clips": "[ouvir JN134](</snippets/JN134_00-02-22.23_Precipice_Blades.m4a>)"
     },
     {
+      "attack": "[Revelation Dance](<https://bulbapedia.bulbagarden.net/wiki/Revelation_Dance_(move)>)",
+      "bulbapedia": "Dança Despertar",
+      "portuguese": "Dança Despertar",
+      "clips": "[ouvir SM008](</snippets/SM008_00-15-10.79_Revelation_Dance.m4a>)"
+    },
+    {
       "attack": "[Reversal](<https://bulbapedia.bulbagarden.net/wiki/Reversal_(move)>)",
       "bulbapedia": "Inversão",
       "portuguese": "Inversão",
@@ -2039,6 +2111,12 @@
       "bulbapedia": "Bomba Sónica",
       "portuguese": "Bomba Sónica",
       "clips": "[ouvir BW112](</snippets/BW112_00-12-05.70_Sonic_Boom.m4a>)"
+    },
+    {
+      "attack": "[Sparkling Aria](<https://bulbapedia.bulbagarden.net/wiki/Sparkling_Aria_(move)>)",
+      "bulbapedia": "Ária Cintilante",
+      "portuguese": "Ária Cintilante",
+      "clips": "[ouvir SM127](</snippets/SM127_00-10-21.13_Sparkling_Aria.m4a>)"
     },
     {
       "attack": "[Spikes](<https://bulbapedia.bulbagarden.net/wiki/Spikes_(move)>)",
@@ -2107,16 +2185,34 @@
       "clips": "[ouvir BW098](</snippets/BW098_00-18-36.92_Tail_Slap.m4a>)"
     },
     {
+      "attack": "[Tail Whip](<https://bulbapedia.bulbagarden.net/wiki/Tail_Whip_(move)>)",
+      "bulbapedia": "—",
+      "portuguese": "Chicote de Cauda",
+      "clips": "[ouvir EP032](</snippets/EP032_00-12-58.69_Tail_Whip.m4a>)"
+    },
+    {
       "attack": "[Tectonic Rage](<https://bulbapedia.bulbagarden.net/wiki/Tectonic_Rage_(move)>)",
       "bulbapedia": "Fúria Tectónica",
       "portuguese": "Fúria Tectónica",
       "clips": "[ouvir SM109](</snippets/SM109_00-12-37.06_Tectonic_Rage.m4a>)"
     },
     {
+      "attack": "[Teeter Dance](<https://bulbapedia.bulbagarden.net/wiki/Teeter_Dance_(move)>)",
+      "bulbapedia": "Dança Caótica<br>Dança do Baloiço",
+      "portuguese": "Dança Caótica",
+      "clips": "[ouvir SM008](</snippets/SM008_00-18-30.48_Teeter_Dance.m4a>)"
+    },
+    {
       "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
       "bulbapedia": "Onda Trovão",
       "portuguese": "Onda Trovão",
       "clips": "[ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
+    },
+    {
+      "attack": "[Torment](<https://bulbapedia.bulbagarden.net/wiki/Torment_(move)>)",
+      "bulbapedia": "Tormento",
+      "portuguese": "Tormento",
+      "clips": "[ouvir AG123](</snippets/AG123_00-03-25.26_Torment.m4a>)"
     },
     {
       "attack": "[Trick Room](<https://bulbapedia.bulbagarden.net/wiki/Trick_Room_(move)>)",
