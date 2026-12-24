@@ -1615,6 +1615,12 @@
       "clips": "[ouvir BW057](</snippets/BW057_00-18-20.58_Agility.m4a>)"
     },
     {
+      "attack": "[All-Out Pummeling](<https://bulbapedia.bulbagarden.net/wiki/All-Out_Pummeling_(move)>)",
+      "bulbapedia": "Rajada Demolidora",
+      "portuguese": "Rajada Demolidora",
+      "clips": "[ouvir SM010](</snippets/SM010_00-13-58.47_All_Out_Pummeling.m4a>)"
+    },
+    {
       "attack": "[Aurora Veil](<https://bulbapedia.bulbagarden.net/wiki/Aurora_Veil_(move)>)",
       "bulbapedia": "Véu Aurora",
       "portuguese": "Véu Aurora",
@@ -1643,6 +1649,12 @@
       "bulbapedia": "Soco Bala",
       "portuguese": "Soco Bala",
       "clips": "[ouvir JN085](</snippets/JN085_00-16-04.48_Bullet_Punch.m4a>)"
+    },
+    {
+      "attack": "[Captivate](<https://bulbapedia.bulbagarden.net/wiki/Captivate_(move)>)",
+      "bulbapedia": "Encantar",
+      "portuguese": "Encantar",
+      "clips": "[ouvir DP114](</snippets/DP114_00-10-49.15_Captivate.m4a>)"
     },
     {
       "attack": "[Continental Crush](<https://bulbapedia.bulbagarden.net/wiki/Continental_Crush_(move)>)",
@@ -1681,6 +1693,12 @@
       "clips": "[ouvir JN130](</snippets/JN130_00-12-33.82_Dragon_Darts.m4a>)"
     },
     {
+      "attack": "[Feather Dance](<https://bulbapedia.bulbagarden.net/wiki/Feather_Dance_(move)>)",
+      "bulbapedia": "Dança de Penas",
+      "portuguese": "Dança de Penas",
+      "clips": "[ouvir AG182](</snippets/AG182_00-16-08.84_Feather_Dance.m4a>)"
+    },
+    {
       "attack": "[Fishious Rend](<https://bulbapedia.bulbagarden.net/wiki/Fishious_Rend_(move)>)",
       "bulbapedia": "Branquimordida",
       "portuguese": "Branquimordida",
@@ -1709,6 +1727,12 @@
       "bulbapedia": "Terror G-Max",
       "portuguese": "Terror G-Max",
       "clips": "[ouvir JN109](</snippets/JN109_00-10-34.91_G_Max_Terror.m4a>)"
+    },
+    {
+      "attack": "[Gigavolt Havoc](<https://bulbapedia.bulbagarden.net/wiki/Gigavolt_Havoc_(move)>)",
+      "bulbapedia": "Gigavolts de Caos",
+      "portuguese": "Gigavolts de Caos",
+      "clips": "[ouvir SM010](</snippets/SM010_00-19-40.16_Gigavolt_Havoc.m4a>)"
     },
     {
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
@@ -1759,6 +1783,12 @@
       "clips": "[ouvir BW119](</snippets/BW119_00-10-30.12_Magnet_Bomb.m4a>)"
     },
     {
+      "attack": "[Malicious Moonsault](<https://bulbapedia.bulbagarden.net/wiki/Malicious_Moonsault_(move)>)",
+      "bulbapedia": "Salto Presa Brutal",
+      "portuguese": "Salto Prensa Brutal",
+      "clips": "[ouvir JN112](</snippets/JN112_00-17-50.57_Malicious_Moonsault.m4a>)"
+    },
+    {
       "attack": "[Max Starfall](<https://bulbapedia.bulbagarden.net/wiki/Max_Starfall_(move)>)",
       "bulbapedia": "Chuva Estelar Max",
       "portuguese": "Chuva Estelar Max",
@@ -1769,6 +1799,18 @@
       "bulbapedia": "Picos de Aço Max",
       "portuguese": "Picos de Aço Max",
       "clips": "[ouvir JN109](</snippets/JN109_00-15-18.96_Max_Steelspike.m4a>)"
+    },
+    {
+      "attack": "[Mega Kick](<https://bulbapedia.bulbagarden.net/wiki/Mega_Kick_(move)>)",
+      "bulbapedia": "Megachute<br>Mega Pontapé",
+      "portuguese": "Mega Pontapé",
+      "clips": "[ouvir AG182](</snippets/AG182_00-06-45.82_Mega_Kick.m4a>)"
+    },
+    {
+      "attack": "[Meteor Beam](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Beam_(move)>)",
+      "bulbapedia": "Raio Meteórico",
+      "portuguese": "Raio Meteórico",
+      "clips": "[ouvir JN112](</snippets/JN112_00-11-02.53_Meteor_Beam.m4a>)"
     },
     {
       "attack": "[Mud-Slap](<https://bulbapedia.bulbagarden.net/wiki/Mud-Slap_(move)>)",
@@ -1787,6 +1829,12 @@
       "bulbapedia": "Octobloquear",
       "portuguese": "Octobloquear",
       "clips": "[ouvir JN085](</snippets/JN085_00-12-33.58_Octolock.m4a>)"
+    },
+    {
+      "attack": "[Overheat](<https://bulbapedia.bulbagarden.net/wiki/Overheat_(move)>)",
+      "bulbapedia": "Sobreaquecer<br>Sobreaquecimento",
+      "portuguese": "AG182: Sobreaquecimento<br>JN014: Sobreaquecer",
+      "clips": "[ouvir AG182](</snippets/AG182_00-08-04.74_Overheat.m4a>) · [ouvir JN014](</snippets/JN014_00-18-03.89_Overheat.m4a>)"
     },
     {
       "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
@@ -1813,10 +1861,16 @@
       "clips": "[ouvir SM077](</snippets/SM077_00-05-01.02_Rock_Throw.m4a>)"
     },
     {
+      "attack": "[Secret Power](<https://bulbapedia.bulbagarden.net/wiki/Secret_Power_(move)>)",
+      "bulbapedia": "Poder Secreto",
+      "portuguese": "Poder Secreto",
+      "clips": "[ouvir DP066](</snippets/DP066_00-13-29.93_Secret_Power.m4a>)"
+    },
+    {
       "attack": "[Shadow Bone](<https://bulbapedia.bulbagarden.net/wiki/Shadow_Bone_(move)>)",
       "bulbapedia": "Osso Sombra",
       "portuguese": "Osso Sombra",
-      "clips": "[ouvir SM131](</snippets/SM131_00-12-21.20_Shadow_Bone.m4a>)"
+      "clips": "[ouvir SM131](</snippets/SM131_00-12-21.20_Shadow_Bone.m4a>) · [ouvir JN112](</snippets/JN112_00-11-59.35_Shadow_Bone.m4a>)"
     },
     {
       "attack": "[Signal Beam](<https://bulbapedia.bulbagarden.net/wiki/Signal_Beam_(move)>)",
@@ -1837,6 +1891,24 @@
       "clips": "[ouvir BW112](</snippets/BW112_00-12-05.70_Sonic_Boom.m4a>)"
     },
     {
+      "attack": "[Spikes](<https://bulbapedia.bulbagarden.net/wiki/Spikes_(move)>)",
+      "bulbapedia": "Farpas<br>Picos<br>Espigão",
+      "portuguese": "EP176: Espigão<br>AG156: Picos<br>DP184: Farpas",
+      "clips": "[ouvir EP176](</snippets/EP176_00-08-02.83_Spikes.m4a>) · [ouvir AG156](</snippets/AG156_00-18-13.20_Spikes.m4a>) · [ouvir DP184](</snippets/DP184_00-09-03.18_Spikes.m4a>)"
+    },
+    {
+      "attack": "[Spit Up](<https://bulbapedia.bulbagarden.net/wiki/Spit_Up_(move)>)",
+      "bulbapedia": "Cuspir<br>Sopro",
+      "portuguese": "AG065: Sopro<br>DP066: Cuspir",
+      "clips": "[ouvir AG065](</snippets/AG065_00-08-12.42_Spit_Up.m4a>) · [ouvir DP066](</snippets/DP066_00-16-43.70_Spit_Up.m4a>)"
+    },
+    {
+      "attack": "[Stockpile](<https://bulbapedia.bulbagarden.net/wiki/Stockpile_(move)>)",
+      "bulbapedia": "Reserva<br>Feixe de Luz",
+      "portuguese": "AG065: Feixe de Luz<br>DP066: Reserva",
+      "clips": "[ouvir AG065](</snippets/AG065_00-08-04.72_Stockpile.m4a>) · [ouvir DP066](</snippets/DP066_00-15-59.94_Stockpile.m4a>)"
+    },
+    {
       "attack": "[Subzero Slammer](<https://bulbapedia.bulbagarden.net/wiki/Subzero_Slammer_(move)>)",
       "bulbapedia": "Impacto Glacial",
       "portuguese": "Impacto Glacial",
@@ -1847,6 +1919,12 @@
       "bulbapedia": "Dia de Sol<br>Dia Ensolarado",
       "portuguese": "Dia de Sol",
       "clips": "[ouvir BW053](</snippets/BW053_00-19-17.71_Sunny_Day.m4a>)"
+    },
+    {
+      "attack": "[Super Fang](<https://bulbapedia.bulbagarden.net/wiki/Super_Fang_(move)>)",
+      "bulbapedia": "Superpresas<br>Superpresa",
+      "portuguese": "DP066, JN104: Superpresas<br>DP114, XY088: Superpresa",
+      "clips": "[ouvir DP066](</snippets/DP066_00-13-20.21_Super_Fang.m4a>) · [ouvir DP114](</snippets/DP114_00-17-56.78_Super_Fang.m4a>) · [ouvir XY088](</snippets/XY088_00-09-54.05_Super_Fang.m4a>) · [ouvir JN104](</snippets/JN104_00-10-02.01_Super_Fang.m4a>)"
     },
     {
       "attack": "[Swords Dance](<https://bulbapedia.bulbagarden.net/wiki/Swords_Dance_(move)>)",
@@ -1871,6 +1949,12 @@
       "bulbapedia": "Cartas de Trunfo",
       "portuguese": "Cartas de Trunfo",
       "clips": "[ouvir BW108](</snippets/BW108_00-14-31.21_Trump_Card.m4a>)"
+    },
+    {
+      "attack": "[Yawn](<https://bulbapedia.bulbagarden.net/wiki/Yawn_(move)>)",
+      "bulbapedia": "Bocejo",
+      "portuguese": "Bocejo",
+      "clips": "[ouvir AG182](</snippets/AG182_00-16-18.24_Yawn.m4a>)"
     },
     {
       "attack": "[Zing Zap](<https://bulbapedia.bulbagarden.net/wiki/Zing_Zap_(move)>)",
