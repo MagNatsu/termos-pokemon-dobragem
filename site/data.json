@@ -1615,16 +1615,64 @@
       "clips": "[ouvir SM131](</snippets/SM131_00-12-07.59_Bonemerang.m4a>)"
     },
     {
+      "attack": "[Bullet Punch](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Punch_(move)>)",
+      "bulbapedia": "Soco Bala",
+      "portuguese": "Soco Bala",
+      "clips": "[ouvir JN085](</snippets/JN085_00-16-04.48_Bullet_Punch.m4a>)"
+    },
+    {
+      "attack": "[Detect](<https://bulbapedia.bulbagarden.net/wiki/Detect_(move)>)",
+      "bulbapedia": "Detetar",
+      "portuguese": "Detetar",
+      "clips": "[ouvir JN085](</snippets/JN085_00-10-34.94_Detect.m4a>)"
+    },
+    {
+      "attack": "[Dragon Dance](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Dance_(move)>)",
+      "bulbapedia": "Dança do Dragão",
+      "portuguese": "Dança do Dragão",
+      "clips": "[ouvir JN130](</snippets/JN130_00-12-37.56_Dragon_Dance.m4a>)"
+    },
+    {
+      "attack": "[Dragon Darts](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Darts_(move)>)",
+      "bulbapedia": "Setas de Dragão",
+      "portuguese": "Setas de Dragão",
+      "clips": "[ouvir JN130](</snippets/JN130_00-12-33.82_Dragon_Darts.m4a>)"
+    },
+    {
+      "attack": "[Fishious Rend](<https://bulbapedia.bulbagarden.net/wiki/Fishious_Rend_(move)>)",
+      "bulbapedia": "Branquimordida",
+      "portuguese": "Branquimordida",
+      "clips": "[ouvir JN130](</snippets/JN130_00-11-17.50_Fishious_Rend.m4a>)"
+    },
+    {
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
       "bulbapedia": "Granizo",
       "portuguese": "Granizo",
       "clips": "[ouvir SM131](</snippets/SM131_00-16-10.80_Hail.m4a>)"
     },
     {
+      "attack": "[High Jump Kick](<https://bulbapedia.bulbagarden.net/wiki/High_Jump_Kick_(move)>)",
+      "bulbapedia": "Pontapé em Salto",
+      "portuguese": "Pontapé em Salto",
+      "clips": "[ouvir JN085](</snippets/JN085_00-13-34.77_High_Jump_Kick.m4a>)"
+    },
+    {
+      "attack": "[Octolock](<https://bulbapedia.bulbagarden.net/wiki/Octolock_(move)>)",
+      "bulbapedia": "Octobloquear",
+      "portuguese": "Octobloquear",
+      "clips": "[ouvir JN085](</snippets/JN085_00-12-33.58_Octolock.m4a>)"
+    },
+    {
       "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
       "bulbapedia": "Bola de Pólen",
       "portuguese": "Bola de Pólen",
       "clips": "[ouvir SM131](</snippets/SM131_00-04-46.25_Pollen_Puff.m4a>)"
+    },
+    {
+      "attack": "[Reversal](<https://bulbapedia.bulbagarden.net/wiki/Reversal_(move)>)",
+      "bulbapedia": "Inversão",
+      "portuguese": "Inversão",
+      "clips": "[ouvir JN085](</snippets/JN085_00-20-11.76_Reversal.m4a>)"
     },
     {
       "attack": "[Shadow Bone](<https://bulbapedia.bulbagarden.net/wiki/Shadow_Bone_(move)>)",
@@ -1637,6 +1685,12 @@
       "bulbapedia": "Sinalizador<br>Raio Luminoso",
       "portuguese": "Sinalizador",
       "clips": "[ouvir SM131](</snippets/SM131_00-05-52.04_Signal_Beam.m4a>)"
+    },
+    {
+      "attack": "[Sky Attack](<https://bulbapedia.bulbagarden.net/wiki/Sky_Attack_(move)>)",
+      "bulbapedia": "Ataque Aéreo",
+      "portuguese": "Ataque Aéreo",
+      "clips": "[ouvir JN085](</snippets/JN085_00-14-09.41_Sky_Attack.m4a>)"
     },
     {
       "attack": "[Subzero Slammer](<https://bulbapedia.bulbagarden.net/wiki/Subzero_Slammer_(move)>)",
