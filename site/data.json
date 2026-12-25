@@ -1624,7 +1624,7 @@
       "attack": "[Agility](<https://bulbapedia.bulbagarden.net/wiki/Agility_(move)>)",
       "bulbapedia": "Agilidade",
       "portuguese": "Agilidade",
-      "clips": "[ouvir BW057](</snippets/BW057_00-18-20.58_Agility.m4a>)"
+      "clips": "[ouvir AG006](</snippets/AG006_00-08-34.19_Agility.m4a>) · [ouvir BW057](</snippets/BW057_00-18-20.58_Agility.m4a>)"
     },
     {
       "attack": "[All-Out Pummeling](<https://bulbapedia.bulbagarden.net/wiki/All-Out_Pummeling_(move)>)",
@@ -1684,7 +1684,7 @@
       "attack": "[Bulldoze](<https://bulbapedia.bulbagarden.net/wiki/Bulldoze_(move)>)",
       "bulbapedia": "Arrasar",
       "portuguese": "Arrasar",
-      "clips": "[ouvir SM109](</snippets/SM109_00-11-03.26_Bulldoze.m4a>)"
+      "clips": "[ouvir XY009](</snippets/XY009_00-13-31.86_Bulldoze.m4a>) · [ouvir SM109](</snippets/SM109_00-11-03.26_Bulldoze.m4a>) · [ouvir JN113](</snippets/JN113_00-12-10.05_Bulldoze.m4a>)"
     },
     {
       "attack": "[Bullet Punch](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Punch_(move)>)",
@@ -1703,6 +1703,12 @@
       "bulbapedia": "Charme",
       "portuguese": "Charme",
       "clips": "[ouvir EP151](</snippets/EP151_00-11-08.68_Charm.m4a>) · [ouvir EP243](</snippets/EP243_00-17-25.10_Charm.m4a>)"
+    },
+    {
+      "attack": "[Clamp](<https://bulbapedia.bulbagarden.net/wiki/Clamp_(move)>)",
+      "bulbapedia": "Gancho",
+      "portuguese": "Gancho",
+      "clips": "[ouvir AG093](</snippets/AG093_00-16-02.43_Clamp.m4a>)"
     },
     {
       "attack": "[Comet Punch](<https://bulbapedia.bulbagarden.net/wiki/Comet_Punch_(move)>)",
@@ -1768,7 +1774,7 @@
       "attack": "[Dragon Dance](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Dance_(move)>)",
       "bulbapedia": "Dança do Dragão",
       "portuguese": "Dança do Dragão",
-      "clips": "[ouvir JN130](</snippets/JN130_00-12-37.56_Dragon_Dance.m4a>)"
+      "clips": "[ouvir XY109](</snippets/XY109_00-10-51.02_Dragon_Dance.m4a>) · [ouvir JN130](</snippets/JN130_00-12-37.56_Dragon_Dance.m4a>)"
     },
     {
       "attack": "[Dragon Darts](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Darts_(move)>)",
@@ -1804,7 +1810,7 @@
       "attack": "[Feather Dance](<https://bulbapedia.bulbagarden.net/wiki/Feather_Dance_(move)>)",
       "bulbapedia": "Dança de Penas",
       "portuguese": "Dança de Penas",
-      "clips": "[ouvir AG182](</snippets/AG182_00-16-08.84_Feather_Dance.m4a>)"
+      "clips": "[ouvir AG182](</snippets/AG182_00-16-08.84_Feather_Dance.m4a>) · [ouvir SM142](</snippets/SM142_00-08-15.98_Feather_Dance.m4a>)"
     },
     {
       "attack": "[Feint Attack](<https://bulbapedia.bulbagarden.net/wiki/Feint_Attack_(move)>)",
@@ -1978,7 +1984,7 @@
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
       "bulbapedia": "Escudo Real",
       "portuguese": "Escudo Real",
-      "clips": "[ouvir XY126](</snippets/XY126_00-07-43.43_King_s_Shield.m4a>)"
+      "clips": "[ouvir XY126](</snippets/XY126_00-07-43.43_King_s_Shield.m4a>) · [ouvir JN060](</snippets/JN060_00-11-58.16_King_s_Shield.m4a>)"
     },
     {
       "attack": "[Leech Life](<https://bulbapedia.bulbagarden.net/wiki/Leech_Life_(move)>)",
@@ -2032,7 +2038,7 @@
       "attack": "[Malicious Moonsault](<https://bulbapedia.bulbagarden.net/wiki/Malicious_Moonsault_(move)>)",
       "bulbapedia": "Salto Presa Brutal",
       "portuguese": "Salto Prensa Brutal",
-      "clips": "[ouvir JN112](</snippets/JN112_00-17-50.57_Malicious_Moonsault.m4a>)"
+      "clips": "[ouvir SM081](</snippets/SM081_00-17-23.26_Malicious_Moonsault.m4a>) · [ouvir JN112](</snippets/JN112_00-17-50.57_Malicious_Moonsault.m4a>)"
     },
     {
       "attack": "[Max Geyser](<https://bulbapedia.bulbagarden.net/wiki/Max_Geyser_(move)>)",
@@ -2158,7 +2164,7 @@
       "attack": "[Phantom Force](<https://bulbapedia.bulbagarden.net/wiki/Phantom_Force_(move)>)",
       "bulbapedia": "Força Fantasma",
       "portuguese": "Força Fantasma",
-      "clips": "[ouvir JN116](</snippets/JN116_00-10-05.29_Phantom_Force.m4a>)"
+      "clips": "[ouvir SM088](</snippets/SM088_00-06-17.40_Phantom_Force.m4a>) · [ouvir JN116](</snippets/JN116_00-10-05.29_Phantom_Force.m4a>)"
     },
     {
       "attack": "[Plasma Fists](<https://bulbapedia.bulbagarden.net/wiki/Plasma_Fists_(move)>)",
@@ -2326,7 +2332,7 @@
       "attack": "[Spiky Shield](<https://bulbapedia.bulbagarden.net/wiki/Spiky_Shield_(move)>)",
       "bulbapedia": "Escudo de Picos",
       "portuguese": "Escudo de Picos",
-      "clips": "[ouvir JN115](</snippets/JN115_00-12-12.70_Spiky_Shield.m4a>)"
+      "clips": "[ouvir SM129](</snippets/SM129_00-06-52.97_Spiky_Shield.m4a>) · [ouvir JN115](</snippets/JN115_00-12-12.70_Spiky_Shield.m4a>)"
     },
     {
       "attack": "[Spit Up](<https://bulbapedia.bulbagarden.net/wiki/Spit_Up_(move)>)",
@@ -2428,7 +2434,7 @@
       "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
       "bulbapedia": "Onda Trovão",
       "portuguese": "Onda Trovão",
-      "clips": "[ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
+      "clips": "[ouvir AG059](</snippets/AG059_00-07-08.61_Thunder_Wave.m4a>) · [ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
     },
     {
       "attack": "[Torment](<https://bulbapedia.bulbagarden.net/wiki/Torment_(move)>)",
