@@ -1813,6 +1813,12 @@
       "clips": "[ouvir JN130](</snippets/JN130_00-11-17.50_Fishious_Rend.m4a>)"
     },
     {
+      "attack": "[Flame Ice](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
+      "bulbapedia": "—",
+      "portuguese": "Chama de Gelo",
+      "clips": "[ouvir DP161](</snippets/DP161_00-00-16.87_Flame_Ice.m4a>)"
+    },
+    {
       "attack": "[Flaming Tackle](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
       "bulbapedia": "—",
       "portuguese": "Bola de Fogo",
@@ -1955,6 +1961,12 @@
       "bulbapedia": "Bola de Gelo",
       "portuguese": "Bola de Gelo",
       "clips": "[ouvir AG110](</snippets/AG110_00-17-12.64_Ice_Ball.m4a>)"
+    },
+    {
+      "attack": "[Ice Chandelier](<https://bulbapedia.bulbagarden.net/wiki/Moves_not_in_the_Pokémon_games>)",
+      "bulbapedia": "—",
+      "portuguese": "Candelabro de Gelo",
+      "clips": "[ouvir DP176](</snippets/DP176_00-00-09.11_Ice_Chandelier.m4a>)"
     },
     {
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
