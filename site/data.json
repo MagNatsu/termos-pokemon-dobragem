@@ -1657,6 +1657,12 @@
       "clips": "[ouvir SM065](</snippets/SM065_00-15-06.01_Baby_Doll_Eyes.m4a>)"
     },
     {
+      "attack": "[Beak Blast](<https://bulbapedia.bulbagarden.net/wiki/Beak_Blast_(move)>)",
+      "bulbapedia": "Bico Explosivo",
+      "portuguese": "Bico Explosivo",
+      "clips": "[ouvir SM110](</snippets/SM110_00-18-31.53_Beak_Blast.m4a>)"
+    },
+    {
       "attack": "[Bide](<https://bulbapedia.bulbagarden.net/wiki/Bide_(move)>)",
       "bulbapedia": "Aguardar",
       "portuguese": "DP001: Paciência<br>DP079, XY065: Aguardar",
@@ -1723,6 +1729,12 @@
       "clips": "[ouvir SM054](</snippets/SM054_00-03-36.67_Continental_Crush.m4a>)"
     },
     {
+      "attack": "[Corkscrew Crash](<https://bulbapedia.bulbagarden.net/wiki/Corkscrew_Crash_(move)>)",
+      "bulbapedia": "Espiral Perfurante",
+      "portuguese": "Espiral Perfurante",
+      "clips": "[ouvir SM115](</snippets/SM115_00-16-07.57_Corkscrew_Crash.m4a>)"
+    },
+    {
       "attack": "[Cotton Spore](<https://bulbapedia.bulbagarden.net/wiki/Cotton_Spore_(move)>)",
       "bulbapedia": "Esporos de Algodão",
       "portuguese": "Bola de Sabão",
@@ -1781,6 +1793,12 @@
       "bulbapedia": "Setas de Dragão",
       "portuguese": "Setas de Dragão",
       "clips": "[ouvir JN130](</snippets/JN130_00-12-33.82_Dragon_Darts.m4a>)"
+    },
+    {
+      "attack": "[Dragon Hammer](<https://bulbapedia.bulbagarden.net/wiki/Dragon_Hammer_(move)>)",
+      "bulbapedia": "Martelo Dragão",
+      "portuguese": "Martelo Dragão",
+      "clips": "[ouvir SM130](</snippets/SM130_00-10-43.53_Dragon_Hammer.m4a>)"
     },
     {
       "attack": "[Dream Eater](<https://bulbapedia.bulbagarden.net/wiki/Dream_Eater_(move)>)",
@@ -1877,6 +1895,12 @@
       "bulbapedia": "Febre do Ouro G-Max",
       "portuguese": "Febre do Ouro G-Max",
       "clips": "[ouvir JN045](</snippets/JN045_00-02-17.96_G_Max_Gold_Rush.m4a>)"
+    },
+    {
+      "attack": "[G-Max Snooze](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Snooze_(move)>)",
+      "bulbapedia": "Sono G-Max",
+      "portuguese": "Sono G-Max",
+      "clips": "[ouvir JN099](</snippets/JN099_00-12-37.25_G_Max_Snooze.m4a>)"
     },
     {
       "attack": "[G-Max Terror](<https://bulbapedia.bulbagarden.net/wiki/G-Max_Terror_(move)>)",
@@ -1979,6 +2003,18 @@
       "bulbapedia": "—",
       "portuguese": "Candelabro de Gelo",
       "clips": "[ouvir DP176](</snippets/DP176_00-00-09.11_Ice_Chandelier.m4a>)"
+    },
+    {
+      "attack": "[Incinerate](<https://bulbapedia.bulbagarden.net/wiki/Incinerate_(move)>)",
+      "bulbapedia": "Incinerar",
+      "portuguese": "Incinerar",
+      "clips": "[ouvir XY128](</snippets/XY128_00-07-13.41_Incinerate.m4a>)"
+    },
+    {
+      "attack": "[Instruct](<https://bulbapedia.bulbagarden.net/wiki/Instruct_(move)>)",
+      "bulbapedia": "Comando",
+      "portuguese": "Comando",
+      "clips": "[ouvir SM039](</snippets/SM039_00-16-25.52_Instruct.m4a>)"
     },
     {
       "attack": "[King’s Shield](<https://bulbapedia.bulbagarden.net/wiki/King's_Shield_(move)>)",
@@ -2089,6 +2125,12 @@
       "clips": "[ouvir AG182](</snippets/AG182_00-06-45.82_Mega_Kick.m4a>)"
     },
     {
+      "attack": "[Menacing Moonraze Maelstrom](<https://bulbapedia.bulbagarden.net/wiki/Menacing_Moonraze_Maelstrom_(move)>)",
+      "bulbapedia": "Superturbilhão Lunar",
+      "portuguese": "Superturbilhão Lunar",
+      "clips": "[ouvir SM090](</snippets/SM090_00-14-28.64_Menacing_Moonraze_Maelstrom.m4a>)"
+    },
+    {
       "attack": "[Meteor Assault](<https://bulbapedia.bulbagarden.net/wiki/Meteor_Assault_(move)>)",
       "bulbapedia": "Ofensiva Meteórica",
       "portuguese": "Ofensiva Meteórica",
@@ -2131,10 +2173,22 @@
       "clips": "[ouvir JN105](</snippets/JN105_00-15-20.26_Mystical_Fire.m4a>)"
     },
     {
+      "attack": "[Never-Ending Nightmare](<https://bulbapedia.bulbagarden.net/wiki/Never-Ending_Nightmare_(move)>)",
+      "bulbapedia": "Pesadelo Interminável",
+      "portuguese": "Pesadelo Interminável",
+      "clips": "[ouvir SM139](</snippets/SM139_00-03-05.22_Never_Ending_Nightmare.m4a>)"
+    },
+    {
       "attack": "[Octolock](<https://bulbapedia.bulbagarden.net/wiki/Octolock_(move)>)",
       "bulbapedia": "Octobloquear",
       "portuguese": "Octobloquear",
       "clips": "[ouvir JN085](</snippets/JN085_00-12-33.58_Octolock.m4a>)"
+    },
+    {
+      "attack": "[Odor Sleuth](<https://bulbapedia.bulbagarden.net/wiki/Odor_Sleuth_(move)>)",
+      "bulbapedia": "Farejar",
+      "portuguese": "Farejar",
+      "clips": "[ouvir SM017](</snippets/SM017_00-14-11.37_Odor_Sleuth.m4a>)"
     },
     {
       "attack": "[Ominous Wind](<https://bulbapedia.bulbagarden.net/wiki/Ominous_Wind_(move)>)",
@@ -2209,6 +2263,12 @@
       "clips": "[ouvir JN134](</snippets/JN134_00-02-22.23_Precipice_Blades.m4a>)"
     },
     {
+      "attack": "[Psycho Boost](<https://bulbapedia.bulbagarden.net/wiki/Psycho_Boost_(move)>)",
+      "bulbapedia": "Psicobola",
+      "portuguese": "Psicobola",
+      "clips": "[ouvir AG171](</snippets/AG171_00-13-05.75_Psycho_Boost.m4a>)"
+    },
+    {
       "attack": "[Punishment](<https://bulbapedia.bulbagarden.net/wiki/Punishment_(move)>)",
       "bulbapedia": "Castigo",
       "portuguese": "Castigo",
@@ -2239,6 +2299,12 @@
       "clips": "[ouvir JN077](</snippets/JN077_00-03-45.87_Rising_Voltage.m4a>)"
     },
     {
+      "attack": "[Roar of Time](<https://bulbapedia.bulbagarden.net/wiki/Roar_of_Time_(move)>)",
+      "bulbapedia": "Rugir do Tempo",
+      "portuguese": "Rugir do Tempo",
+      "clips": "[ouvir DP152](</snippets/DP152_00-13-23.52_Roar_of_Time.m4a>)"
+    },
+    {
       "attack": "[Rock Throw](<https://bulbapedia.bulbagarden.net/wiki/Rock_Throw_(move)>)",
       "bulbapedia": "Arremesso de Pedras<br>Lança Rochas",
       "portuguese": "Lança Rochas",
@@ -2249,6 +2315,12 @@
       "bulbapedia": "Fogo Sagrado",
       "portuguese": "Fogo Sagrado",
       "clips": "[ouvir EP227](</snippets/EP227_00-03-41.72_Sacred_Fire.m4a>) · [ouvir AG013](</snippets/AG013_00-12-01.48_Sacred_Fire.m4a>)"
+    },
+    {
+      "attack": "[Searing Sunraze Smash](<https://bulbapedia.bulbagarden.net/wiki/Searing_Sunraze_Smash_(move)>)",
+      "bulbapedia": "Supercolisão Solar",
+      "portuguese": "Supercolisão Solar",
+      "clips": "[ouvir SM090](</snippets/SM090_00-14-22.05_Searing_Sunraze_Smash.m4a>)"
     },
     {
       "attack": "[Secret Power](<https://bulbapedia.bulbagarden.net/wiki/Secret_Power_(move)>)",
@@ -2335,6 +2407,12 @@
       "clips": "[ouvir SM129](</snippets/SM129_00-06-52.97_Spiky_Shield.m4a>) · [ouvir JN115](</snippets/JN115_00-12-12.70_Spiky_Shield.m4a>)"
     },
     {
+      "attack": "[Spirit Break](<https://bulbapedia.bulbagarden.net/wiki/Spirit_Break_(move)>)",
+      "bulbapedia": "Choque Anímico",
+      "portuguese": "Choque Anímico",
+      "clips": "[ouvir JN099](</snippets/JN099_00-10-22.91_Spirit_Break.m4a>)"
+    },
+    {
       "attack": "[Spit Up](<https://bulbapedia.bulbagarden.net/wiki/Spit_Up_(move)>)",
       "bulbapedia": "Cuspir<br>Sopro",
       "portuguese": "AG065: Sopro<br>DP066: Cuspir",
@@ -2389,6 +2467,12 @@
       "clips": "[ouvir DP066](</snippets/DP066_00-13-20.21_Super_Fang.m4a>) · [ouvir DP114](</snippets/DP114_00-17-56.78_Super_Fang.m4a>) · [ouvir XY088](</snippets/XY088_00-09-54.05_Super_Fang.m4a>) · [ouvir JN104](</snippets/JN104_00-10-02.01_Super_Fang.m4a>)"
     },
     {
+      "attack": "[Surging Strikes](<https://bulbapedia.bulbagarden.net/wiki/Surging_Strikes_(move)>)",
+      "bulbapedia": "Ataque Torrencial",
+      "portuguese": "Ataque Torrencial",
+      "clips": "[ouvir JN080](</snippets/JN080_00-18-27.17_Surging_Strikes.m4a>)"
+    },
+    {
       "attack": "[Swagger](<https://bulbapedia.bulbagarden.net/wiki/Swagger_(move)>)",
       "bulbapedia": "Hipnose (também usada para Hypnosis)",
       "portuguese": "Hipnose",
@@ -2411,6 +2495,12 @@
       "bulbapedia": "—",
       "portuguese": "Chicote de Cauda",
       "clips": "[ouvir EP032](</snippets/EP032_00-12-58.69_Tail_Whip.m4a>)"
+    },
+    {
+      "attack": "[Tailwind](<https://bulbapedia.bulbagarden.net/wiki/Tailwind_(move)>)",
+      "bulbapedia": "Vento de Cauda",
+      "portuguese": "Vento de Cauda",
+      "clips": "[ouvir SM110](</snippets/SM110_00-07-55.29_Tailwind.m4a>)"
     },
     {
       "attack": "[Tectonic Rage](<https://bulbapedia.bulbagarden.net/wiki/Tectonic_Rage_(move)>)",
