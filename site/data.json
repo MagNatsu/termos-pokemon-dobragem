@@ -2149,6 +2149,12 @@
       "clips": "[ouvir JN116](</snippets/JN116_00-10-05.29_Phantom_Force.m4a>)"
     },
     {
+      "attack": "[Plasma Fists](<https://bulbapedia.bulbagarden.net/wiki/Plasma_Fists_(move)>)",
+      "bulbapedia": "Punhos Plasma",
+      "portuguese": "Punhos Plasma",
+      "clips": "[ouvir SM101](</snippets/SM101_00-11-59.38_Plasma_Fists.m4a>)"
+    },
+    {
       "attack": "[Poison Fang](<https://bulbapedia.bulbagarden.net/wiki/Poison_Fang_(move)>)",
       "bulbapedia": "Presas Venenosas",
       "portuguese": "Presas Venenosas",
@@ -2315,6 +2321,12 @@
       "bulbapedia": "Cuspir<br>Sopro",
       "portuguese": "AG065: Sopro<br>DP066: Cuspir",
       "clips": "[ouvir AG065](</snippets/AG065_00-08-12.42_Spit_Up.m4a>) · [ouvir DP066](</snippets/DP066_00-16-43.70_Spit_Up.m4a>)"
+    },
+    {
+      "attack": "[Steel Beam](<https://bulbapedia.bulbagarden.net/wiki/Steel_Beam_(move)>)",
+      "bulbapedia": "Feixe de Aço",
+      "portuguese": "Feixe de Aço",
+      "clips": "[ouvir JN086](</snippets/JN086_00-17-14.76_Steel_Beam.m4a>)"
     },
     {
       "attack": "[Stockpile](<https://bulbapedia.bulbagarden.net/wiki/Stockpile_(move)>)",
