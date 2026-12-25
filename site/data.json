@@ -1699,6 +1699,12 @@
       "clips": "[ouvir DP114](</snippets/DP114_00-10-49.15_Captivate.m4a>)"
     },
     {
+      "attack": "[Charm](<https://bulbapedia.bulbagarden.net/wiki/Charm_(move)>)",
+      "bulbapedia": "Charme",
+      "portuguese": "Charme",
+      "clips": "[ouvir EP151](</snippets/EP151_00-11-08.68_Charm.m4a>) · [ouvir EP243](</snippets/EP243_00-17-25.10_Charm.m4a>)"
+    },
+    {
       "attack": "[Comet Punch](<https://bulbapedia.bulbagarden.net/wiki/Comet_Punch_(move)>)",
       "bulbapedia": "Soco Cometa",
       "portuguese": "Soco Cometa",
@@ -2143,6 +2149,12 @@
       "clips": "[ouvir XY009](</snippets/XY009_00-14-17.07_Parabolic_Charge.m4a>)"
     },
     {
+      "attack": "[Pay Day](<https://bulbapedia.bulbagarden.net/wiki/Pay_Day_(move)>)",
+      "bulbapedia": "—",
+      "portuguese": "EP096: Dia do Pagamento<br>EP123: Dia de Pagamento",
+      "clips": "[ouvir EP096](</snippets/EP096_00-12-07.90_Pay_Day.m4a>) · [ouvir EP123](</snippets/EP123_00-06-14.94_Pay_Day.m4a>)"
+    },
+    {
       "attack": "[Phantom Force](<https://bulbapedia.bulbagarden.net/wiki/Phantom_Force_(move)>)",
       "bulbapedia": "Força Fantasma",
       "portuguese": "Força Fantasma",
@@ -2371,6 +2383,12 @@
       "clips": "[ouvir DP066](</snippets/DP066_00-13-20.21_Super_Fang.m4a>) · [ouvir DP114](</snippets/DP114_00-17-56.78_Super_Fang.m4a>) · [ouvir XY088](</snippets/XY088_00-09-54.05_Super_Fang.m4a>) · [ouvir JN104](</snippets/JN104_00-10-02.01_Super_Fang.m4a>)"
     },
     {
+      "attack": "[Swagger](<https://bulbapedia.bulbagarden.net/wiki/Swagger_(move)>)",
+      "bulbapedia": "Hipnose (também usada para Hypnosis)",
+      "portuguese": "Hipnose",
+      "clips": "[ouvir EP247](</snippets/EP247_00-18-25.66_Swagger.m4a>)"
+    },
+    {
       "attack": "[Swords Dance](<https://bulbapedia.bulbagarden.net/wiki/Swords_Dance_(move)>)",
       "bulbapedia": "Dança das Espadas",
       "portuguese": "BW126: Dança de Espadas<br>XY126, JN007: Dança das Espadas",
@@ -2423,6 +2441,12 @@
       "bulbapedia": "Transformação",
       "portuguese": "Transformação",
       "clips": "[ouvir EP037](</snippets/EP037_00-02-37.25_Transform.m4a>)"
+    },
+    {
+      "attack": "[Trick](<https://bulbapedia.bulbagarden.net/wiki/Trick_(move)>)",
+      "bulbapedia": "Truque",
+      "portuguese": "Truque",
+      "clips": "[ouvir AG141](</snippets/AG141_00-18-14.24_Trick.m4a>)"
     },
     {
       "attack": "[Trick Room](<https://bulbapedia.bulbagarden.net/wiki/Trick_Room_(move)>)",
