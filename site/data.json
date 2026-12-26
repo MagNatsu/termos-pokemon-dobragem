@@ -2253,8 +2253,8 @@
     {
       "attack": "[Poison Jab](<https://bulbapedia.bulbagarden.net/wiki/Poison_Jab_(move)>)",
       "bulbapedia": "Picada Venenosa<br>Soco Venenoso",
-      "portuguese": "DP052: Soco Venenoso<br>DP082, XY052, SM115, JN124: Picada Venenosa",
-      "clips": "[ouvir DP052](</snippets/DP052_00-09-19.10_Poison_Jab.m4a>) · [ouvir DP082](</snippets/DP082_00-15-22.65_Poison_Jab.m4a>) · [ouvir XY052](</snippets/XY052_00-06-30.62_Poison_Jab.m4a>) · [ouvir SM115](</snippets/SM115_00-16-34.24_Poison_Jab.m4a>) · [ouvir JN124](</snippets/JN124_00-05-53.73_Poison_Jab.m4a>)"
+      "portuguese": "DP052: Soco Venenoso<br>DP082, XY052, SM115, JN124: Picada Venenosa<br>DP190: Ferroada Venenosa",
+      "clips": "[ouvir DP052](</snippets/DP052_00-09-19.10_Poison_Jab.m4a>) · [ouvir DP082](</snippets/DP082_00-15-22.65_Poison_Jab.m4a>) · [ouvir DP190](</snippets/DP190_00-09-36.52_Poison_Jab.m4a>) · [ouvir XY052](</snippets/XY052_00-06-30.62_Poison_Jab.m4a>) · [ouvir SM115](</snippets/SM115_00-16-34.24_Poison_Jab.m4a>) · [ouvir JN124](</snippets/JN124_00-05-53.73_Poison_Jab.m4a>)"
     },
     {
       "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
@@ -2493,8 +2493,8 @@
     {
       "attack": "[Swords Dance](<https://bulbapedia.bulbagarden.net/wiki/Swords_Dance_(move)>)",
       "bulbapedia": "Dança das Espadas",
-      "portuguese": "EP042, DP049, XY126, SM139, JN007: Dança das Espadas<br>AG048, BW126: Dança de Espadas",
-      "clips": "[ouvir EP042](</snippets/EP042_00-12-03.09_Swords_Dance.m4a>) · [ouvir AG048](</snippets/AG048_00-05-35.59_Swords_Dance.m4a>) · [ouvir DP049](</snippets/DP049_00-09-09.63_Swords_Dance.m4a>) · [ouvir BW126](</snippets/BW126_00-12-11.88_Swords_Dance.m4a>) · [ouvir XY126](</snippets/XY126_00-06-21.03_Swords_Dance.m4a>) · [ouvir SM139](</snippets/SM139_00-12-16.45_Swords_Dance.m4a>) · [ouvir JN007](</snippets/JN007_00-09-43.26_Swords_Dance.m4a>)"
+      "portuguese": "EP042, DP049, XY126, SM139, JN007: Dança das Espadas<br>AG048, DP177, BW126: Dança de Espadas",
+      "clips": "[ouvir EP042](</snippets/EP042_00-12-03.09_Swords_Dance.m4a>) · [ouvir AG048](</snippets/AG048_00-05-35.59_Swords_Dance.m4a>) · [ouvir DP049](</snippets/DP049_00-09-09.63_Swords_Dance.m4a>) · [ouvir DP177](</snippets/DP177_00-07-09.79_Swords_Dance.m4a>) · [ouvir BW126](</snippets/BW126_00-12-11.88_Swords_Dance.m4a>) · [ouvir XY126](</snippets/XY126_00-06-21.03_Swords_Dance.m4a>) · [ouvir SM139](</snippets/SM139_00-12-16.45_Swords_Dance.m4a>) · [ouvir JN007](</snippets/JN007_00-09-43.26_Swords_Dance.m4a>)"
     },
     {
       "attack": "[Tail Slap](<https://bulbapedia.bulbagarden.net/wiki/Tail_Slap_(move)>)",
