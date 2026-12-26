@@ -1647,8 +1647,8 @@
     {
       "attack": "[Assist](<https://bulbapedia.bulbagarden.net/wiki/Assist_(move)>)",
       "bulbapedia": "Assistência",
-      "portuguese": "Assistência",
-      "clips": "[ouvir AG123](</snippets/AG123_00-12-21.55_Assist.m4a>)"
+      "portuguese": "AG072: Ataque Assistência<br>AG123: Assistência",
+      "clips": "[ouvir AG072](</snippets/AG072_00-05-50.28_Assist.m4a>) · [ouvir AG123](</snippets/AG123_00-12-21.55_Assist.m4a>)"
     },
     {
       "attack": "[Aurora Veil](<https://bulbapedia.bulbagarden.net/wiki/Aurora_Veil_(move)>)",
@@ -2253,8 +2253,8 @@
     {
       "attack": "[Poison Jab](<https://bulbapedia.bulbagarden.net/wiki/Poison_Jab_(move)>)",
       "bulbapedia": "Picada Venenosa<br>Soco Venenoso",
-      "portuguese": "DP052: Soco Venenoso<br>DP082, XY052, SM115, JN124: Picada Venenosa<br>DP190: Ferroada Venenosa",
-      "clips": "[ouvir DP052](</snippets/DP052_00-09-19.10_Poison_Jab.m4a>) · [ouvir DP082](</snippets/DP082_00-15-22.65_Poison_Jab.m4a>) · [ouvir DP190](</snippets/DP190_00-09-36.52_Poison_Jab.m4a>) · [ouvir XY052](</snippets/XY052_00-06-30.62_Poison_Jab.m4a>) · [ouvir SM115](</snippets/SM115_00-16-34.24_Poison_Jab.m4a>) · [ouvir JN124](</snippets/JN124_00-05-53.73_Poison_Jab.m4a>)"
+      "portuguese": "DP052: Soco Venenoso<br>DP082, XY052, SM115, JN124: Picada Venenosa<br>DP135: Ferroada<br>DP190: Ferroada Venenosa",
+      "clips": "[ouvir DP052](</snippets/DP052_00-09-19.10_Poison_Jab.m4a>) · [ouvir DP082](</snippets/DP082_00-15-22.65_Poison_Jab.m4a>) · [ouvir DP135](</snippets/DP135_00-06-24.73_Poison_Jab.m4a>) · [ouvir DP190](</snippets/DP190_00-09-36.52_Poison_Jab.m4a>) · [ouvir XY052](</snippets/XY052_00-06-30.62_Poison_Jab.m4a>) · [ouvir SM115](</snippets/SM115_00-16-34.24_Poison_Jab.m4a>) · [ouvir JN124](</snippets/JN124_00-05-53.73_Poison_Jab.m4a>)"
     },
     {
       "attack": "[Pollen Puff](<https://bulbapedia.bulbagarden.net/wiki/Pollen_Puff_(move)>)",
@@ -2475,8 +2475,8 @@
     {
       "attack": "[Super Fang](<https://bulbapedia.bulbagarden.net/wiki/Super_Fang_(move)>)",
       "bulbapedia": "Superpresas<br>Superpresa",
-      "portuguese": "DP066, JN104: Superpresas<br>DP114, XY088: Superpresa",
-      "clips": "[ouvir DP066](</snippets/DP066_00-13-20.21_Super_Fang.m4a>) · [ouvir DP114](</snippets/DP114_00-17-56.78_Super_Fang.m4a>) · [ouvir XY088](</snippets/XY088_00-09-54.05_Super_Fang.m4a>) · [ouvir JN104](</snippets/JN104_00-10-02.01_Super_Fang.m4a>)"
+      "portuguese": "DP066, JN104: Superpresas<br>DP114, XY088, SM049: Superpresa",
+      "clips": "[ouvir DP066](</snippets/DP066_00-13-20.21_Super_Fang.m4a>) · [ouvir DP114](</snippets/DP114_00-17-56.78_Super_Fang.m4a>) · [ouvir XY088](</snippets/XY088_00-09-54.05_Super_Fang.m4a>) · [ouvir SM049](</snippets/SM049_00-06-42.66_Super_Fang.m4a>) · [ouvir JN104](</snippets/JN104_00-10-02.01_Super_Fang.m4a>)"
     },
     {
       "attack": "[Surging Strikes](<https://bulbapedia.bulbagarden.net/wiki/Surging_Strikes_(move)>)",
