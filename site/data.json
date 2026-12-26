@@ -1755,8 +1755,8 @@
     {
       "attack": "[Defense Curl](<https://bulbapedia.bulbagarden.net/wiki/Defense_Curl_(move)>)",
       "bulbapedia": "Roda Defesa",
-      "portuguese": "EP191: Rodopio de Defesa<br>AG154: Anel de Defesa",
-      "clips": "[ouvir EP191](</snippets/EP191_00-13-31.51_Defense_Curl.m4a>) · [ouvir AG154](</snippets/AG154_00-16-32.81_Defense_Curl.m4a>)"
+      "portuguese": "EP191: Rodopio de Defesa<br>EP259: Defesa<br>AG154: Anel de Defesa<br>AG177: Concha Defensiva",
+      "clips": "[ouvir EP191](</snippets/EP191_00-13-31.51_Defense_Curl.m4a>) · [ouvir EP259](</snippets/EP259_00-13-46.29_Defense_Curl.m4a>) · [ouvir AG154](</snippets/AG154_00-16-32.81_Defense_Curl.m4a>) · [ouvir AG177](</snippets/AG177_00-13-59.71_Defense_Curl.m4a>)"
     },
     {
       "attack": "[Detect](<https://bulbapedia.bulbagarden.net/wiki/Detect_(move)>)",
@@ -1809,8 +1809,8 @@
     {
       "attack": "[Dream Eater](<https://bulbapedia.bulbagarden.net/wiki/Dream_Eater_(move)>)",
       "bulbapedia": "Come-sonhos",
-      "portuguese": "EP095: Comedor de Sonhos<br>AG132: Devorador de Sonho<br>DP189, JN123: Come-Sonhos",
-      "clips": "[ouvir EP095](</snippets/EP095_00-14-29.64_Dream_Eater.m4a>) · [ouvir AG132](</snippets/AG132_00-13-35.50_Dream_Eater.m4a>) · [ouvir DP189](</snippets/DP189_00-03-30.87_Dream_Eater.m4a>) · [ouvir JN123](</snippets/JN123_00-07-52.36_Dream_Eater.m4a>)"
+      "portuguese": "EP095: Comedor de Sonhos<br>EP271: Ataque Comedor de Sonhos<br>AG132: Devorador de Sonho<br>DP189, JN123: Come-Sonhos",
+      "clips": "[ouvir EP095](</snippets/EP095_00-14-29.64_Dream_Eater.m4a>) · [ouvir EP271](</snippets/EP271_00-09-46.36_Dream_Eater.m4a>) · [ouvir AG132](</snippets/AG132_00-13-35.50_Dream_Eater.m4a>) · [ouvir DP189](</snippets/DP189_00-03-30.87_Dream_Eater.m4a>) · [ouvir JN123](</snippets/JN123_00-07-52.36_Dream_Eater.m4a>)"
     },
     {
       "attack": "[Earthquake](<https://bulbapedia.bulbagarden.net/wiki/Earthquake_(move)>)",
@@ -2043,8 +2043,8 @@
     {
       "attack": "[Leech Seed](<https://bulbapedia.bulbagarden.net/wiki/Leech_Seed_(move)>)",
       "bulbapedia": "Semente Sanguessuga",
-      "portuguese": "EP032: Supersucção<br>EP051: Ataque de Sanguessuga<br>EP077, DP037, BW098, XY073: Semente Sanguessuga<br>AG009: Semente Daninha",
-      "clips": "[ouvir EP032](</snippets/EP032_00-07-26.02_Leech_Seed.m4a>) · [ouvir EP051](</snippets/EP051_00-00-30.98_Leech_Seed.m4a>) · [ouvir EP077](</snippets/EP077_00-06-29.31_Leech_Seed.m4a>) · [ouvir AG009](</snippets/AG009_00-18-47.86_Leech_Seed.m4a>) · [ouvir DP037](</snippets/DP037_00-09-45.48_Leech_Seed.m4a>) · [ouvir BW098](</snippets/BW098_00-16-26.21_Leech_Seed.m4a>) · [ouvir XY073](</snippets/XY073_00-07-37.71_Leech_Seed.m4a>)"
+      "portuguese": "EP032: Supersucção<br>EP051: Ataque de Sanguessuga<br>EP077, DP037, BW098, XY073: Semente Sanguessuga<br>AG009: Semente Daninha<br>AG190: Semente de Sanguessuga",
+      "clips": "[ouvir EP032](</snippets/EP032_00-07-26.02_Leech_Seed.m4a>) · [ouvir EP051](</snippets/EP051_00-00-30.98_Leech_Seed.m4a>) · [ouvir EP077](</snippets/EP077_00-06-29.31_Leech_Seed.m4a>) · [ouvir AG009](</snippets/AG009_00-18-47.86_Leech_Seed.m4a>) · [ouvir AG190](</snippets/AG190_00-02-22.91_Leech_Seed.m4a>) · [ouvir DP037](</snippets/DP037_00-09-45.48_Leech_Seed.m4a>) · [ouvir BW098](</snippets/BW098_00-16-26.21_Leech_Seed.m4a>) · [ouvir XY073](</snippets/XY073_00-07-37.71_Leech_Seed.m4a>)"
     },
     {
       "attack": "[Let's Snuggle Forever](<https://bulbapedia.bulbagarden.net/wiki/Let's_Snuggle_Forever_(move)>)",
@@ -2247,8 +2247,8 @@
     {
       "attack": "[Poison Gas](<https://bulbapedia.bulbagarden.net/wiki/Poison_Gas_(move)>)",
       "bulbapedia": "Gás Venenoso",
-      "portuguese": "Gás Venenoso",
-      "clips": "[ouvir EP020](</snippets/EP020_00-15-41.45_Poison_Gas.m4a>) · [ouvir DP088](</snippets/DP088_00-16-34.42_Poison_Gas.m4a>)"
+      "portuguese": "EP020, DP088: Gás Venenoso<br>EP026: Ataque Gás Venenoso<br>EP045: Ataque de Gás Venenoso",
+      "clips": "[ouvir EP020](</snippets/EP020_00-15-41.45_Poison_Gas.m4a>) · [ouvir EP026](</snippets/EP026_00-03-53.90_Poison_Gas.m4a>) · [ouvir EP045](</snippets/EP045_00-06-36.05_Poison_Gas.m4a>) · [ouvir DP088](</snippets/DP088_00-16-34.42_Poison_Gas.m4a>)"
     },
     {
       "attack": "[Poison Jab](<https://bulbapedia.bulbagarden.net/wiki/Poison_Jab_(move)>)",
@@ -2535,8 +2535,8 @@
     {
       "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
       "bulbapedia": "Onda Trovão",
-      "portuguese": "EP224: Ataque Trovão<br>EP224: Trovão<br>AG059, XY130, JN077: Onda Trovão",
-      "clips": "[ouvir EP224](</snippets/EP224_00-07-49.43_Thunder_Wave.m4a>) · [ouvir EP224](</snippets/EP224_00-08-51.47_Thunder_Wave.m4a>) · [ouvir AG059](</snippets/AG059_00-07-08.61_Thunder_Wave.m4a>) · [ouvir XY130](</snippets/XY130_00-10-50.23_Thunder_Wave.m4a>) · [ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
+      "portuguese": "EP224: Ataque Trovão<br>EP224: Trovão<br>EP268: Onda Magnética<br>AG059, XY130, JN077: Onda Trovão",
+      "clips": "[ouvir EP224](</snippets/EP224_00-07-49.43_Thunder_Wave.m4a>) · [ouvir EP224](</snippets/EP224_00-08-51.47_Thunder_Wave.m4a>) · [ouvir EP268](</snippets/EP268_00-10-26.07_Thunder_Wave.m4a>) · [ouvir AG059](</snippets/AG059_00-07-08.61_Thunder_Wave.m4a>) · [ouvir XY130](</snippets/XY130_00-10-50.23_Thunder_Wave.m4a>) · [ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
     },
     {
       "attack": "[Torment](<https://bulbapedia.bulbagarden.net/wiki/Torment_(move)>)",
