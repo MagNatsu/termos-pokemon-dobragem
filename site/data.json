@@ -1678,7 +1678,7 @@
       "attack": "[Bonemerang](<https://bulbapedia.bulbagarden.net/wiki/Bonemerang_(move)>)",
       "bulbapedia": "Ossomerangue",
       "portuguese": "Ossomerangue",
-      "clips": "[ouvir SM131](</snippets/SM131_00-12-07.59_Bonemerang.m4a>)"
+      "clips": "[ouvir AG127](</snippets/AG127_00-05-54.74_Bonemerang.m4a>) · [ouvir SM131](</snippets/SM131_00-12-07.59_Bonemerang.m4a>)"
     },
     {
       "attack": "[Bug Buzz](<https://bulbapedia.bulbagarden.net/wiki/Bug_Buzz_(move)>)",
@@ -1695,8 +1695,8 @@
     {
       "attack": "[Bullet Punch](<https://bulbapedia.bulbagarden.net/wiki/Bullet_Punch_(move)>)",
       "bulbapedia": "Soco Bala",
-      "portuguese": "Soco Bala",
-      "clips": "[ouvir JN085](</snippets/JN085_00-16-04.48_Bullet_Punch.m4a>)"
+      "portuguese": "DP051, JN085: Soco Bala<br>DP051: Soco Bola",
+      "clips": "[ouvir DP051](</snippets/DP051_00-15-21.03_Bullet_Punch.m4a>) · [ouvir DP051](</snippets/DP051_00-17-10.29_Bullet_Punch.m4a>) · [ouvir JN085](</snippets/JN085_00-16-04.48_Bullet_Punch.m4a>)"
     },
     {
       "attack": "[Captivate](<https://bulbapedia.bulbagarden.net/wiki/Captivate_(move)>)",
@@ -1861,10 +1861,16 @@
       "clips": "[ouvir BW090](</snippets/BW090_00-07-29.73_Flatter.m4a>)"
     },
     {
+      "attack": "[Forest’s Curse](<https://bulbapedia.bulbagarden.net/wiki/Forest's_Curse_(move)>)",
+      "bulbapedia": "Maldição da Floresta",
+      "portuguese": "Maldição da Floresta",
+      "clips": "[ouvir XY117](</snippets/XY117_00-10-31.26_Forest_s_Curse.m4a>)"
+    },
+    {
       "attack": "[Frenzy Plant](<https://bulbapedia.bulbagarden.net/wiki/Frenzy_Plant_(move)>)",
       "bulbapedia": "Planta Furiosa<br>Fúria de Plantas",
-      "portuguese": "Planta Furiosa",
-      "clips": "[ouvir BW091](</snippets/BW091_00-18-16.55_Frenzy_Plant.m4a>)"
+      "portuguese": "AG151: Fúria de Plantas<br>BW091, XY128: Planta Furiosa",
+      "clips": "[ouvir AG151](</snippets/AG151_00-15-48.64_Frenzy_Plant.m4a>) · [ouvir BW091](</snippets/BW091_00-18-16.55_Frenzy_Plant.m4a>) · [ouvir XY128](</snippets/XY128_00-12-46.65_Frenzy_Plant.m4a>)"
     },
     {
       "attack": "[Fusion Flare](<https://bulbapedia.bulbagarden.net/wiki/Fusion_Flare_(move)>)",
@@ -1954,7 +1960,7 @@
       "attack": "[Heat Wave](<https://bulbapedia.bulbagarden.net/wiki/Heat_Wave_(move)>)",
       "bulbapedia": "Onda de Calor",
       "portuguese": "Onda de Calor",
-      "clips": "[ouvir XY125](</snippets/XY125_00-10-53.21_Heat_Wave.m4a>)"
+      "clips": "[ouvir AG139](</snippets/AG139_00-02-15.98_Heat_Wave.m4a>) · [ouvir XY125](</snippets/XY125_00-10-53.21_Heat_Wave.m4a>)"
     },
     {
       "attack": "[Heavy Slam](<https://bulbapedia.bulbagarden.net/wiki/Heavy_Slam_(move)>)",
@@ -2056,7 +2062,7 @@
       "attack": "[Magical Leaf](<https://bulbapedia.bulbagarden.net/wiki/Magical_Leaf_(move)>)",
       "bulbapedia": "Folha Mágica",
       "portuguese": "Folha Mágica",
-      "clips": "[ouvir BW122](</snippets/BW122_00-01-45.82_Magical_Leaf.m4a>)"
+      "clips": "[ouvir AG035](</snippets/AG035_00-14-27.81_Magical_Leaf.m4a>) · [ouvir BW122](</snippets/BW122_00-01-45.82_Magical_Leaf.m4a>)"
     },
     {
       "attack": "[Magnet Bomb](<https://bulbapedia.bulbagarden.net/wiki/Magnet_Bomb_(move)>)",
@@ -2307,8 +2313,8 @@
     {
       "attack": "[Rock Throw](<https://bulbapedia.bulbagarden.net/wiki/Rock_Throw_(move)>)",
       "bulbapedia": "Arremesso de Pedras<br>Lança Rochas",
-      "portuguese": "Lança Rochas",
-      "clips": "[ouvir SM077](</snippets/SM077_00-05-01.02_Rock_Throw.m4a>)"
+      "portuguese": "AG016: Arremesso de Pedras<br>SM077: Lança Rochas",
+      "clips": "[ouvir AG016](</snippets/AG016_00-12-33.69_Rock_Throw.m4a>) · [ouvir SM077](</snippets/SM077_00-05-01.02_Rock_Throw.m4a>)"
     },
     {
       "attack": "[Sacred Fire](<https://bulbapedia.bulbagarden.net/wiki/Sacred_Fire_(move)>)",
@@ -2380,7 +2386,7 @@
       "attack": "[Sonic Boom](<https://bulbapedia.bulbagarden.net/wiki/Sonic_Boom_(move)>)",
       "bulbapedia": "Bomba Sónica",
       "portuguese": "Bomba Sónica",
-      "clips": "[ouvir BW112](</snippets/BW112_00-12-05.70_Sonic_Boom.m4a>)"
+      "clips": "[ouvir AG014](</snippets/AG014_00-10-31.62_Sonic_Boom.m4a>) · [ouvir BW112](</snippets/BW112_00-12-05.70_Sonic_Boom.m4a>)"
     },
     {
       "attack": "[Spark](<https://bulbapedia.bulbagarden.net/wiki/Spark_(move)>)",
@@ -2481,8 +2487,8 @@
     {
       "attack": "[Swords Dance](<https://bulbapedia.bulbagarden.net/wiki/Swords_Dance_(move)>)",
       "bulbapedia": "Dança das Espadas",
-      "portuguese": "BW126: Dança de Espadas<br>XY126, JN007: Dança das Espadas",
-      "clips": "[ouvir BW126](</snippets/BW126_00-12-11.88_Swords_Dance.m4a>) · [ouvir XY126](</snippets/XY126_00-06-21.03_Swords_Dance.m4a>) · [ouvir JN007](</snippets/JN007_00-09-43.26_Swords_Dance.m4a>)"
+      "portuguese": "AG048, BW126: Dança de Espadas<br>XY126, JN007: Dança das Espadas",
+      "clips": "[ouvir AG048](</snippets/AG048_00-05-35.59_Swords_Dance.m4a>) · [ouvir BW126](</snippets/BW126_00-12-11.88_Swords_Dance.m4a>) · [ouvir XY126](</snippets/XY126_00-06-21.03_Swords_Dance.m4a>) · [ouvir JN007](</snippets/JN007_00-09-43.26_Swords_Dance.m4a>)"
     },
     {
       "attack": "[Tail Slap](<https://bulbapedia.bulbagarden.net/wiki/Tail_Slap_(move)>)",
@@ -2511,8 +2517,8 @@
     {
       "attack": "[Teeter Dance](<https://bulbapedia.bulbagarden.net/wiki/Teeter_Dance_(move)>)",
       "bulbapedia": "Dança Caótica<br>Dança do Baloiço",
-      "portuguese": "Dança Caótica",
-      "clips": "[ouvir SM008](</snippets/SM008_00-18-30.48_Teeter_Dance.m4a>)"
+      "portuguese": "AG057: Dança do Baloiço<br>SM008: Dança Caótica",
+      "clips": "[ouvir AG057](</snippets/AG057_00-13-18.73_Teeter_Dance.m4a>) · [ouvir SM008](</snippets/SM008_00-18-30.48_Teeter_Dance.m4a>)"
     },
     {
       "attack": "[Thrash](<https://bulbapedia.bulbagarden.net/wiki/Thrash_(move)>)",
