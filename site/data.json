@@ -1762,7 +1762,7 @@
       "attack": "[Detect](<https://bulbapedia.bulbagarden.net/wiki/Detect_(move)>)",
       "bulbapedia": "Detetar",
       "portuguese": "Detetar",
-      "clips": "[ouvir JN085](</snippets/JN085_00-10-34.94_Detect.m4a>)"
+      "clips": "[ouvir AG128](</snippets/AG128_00-08-31.21_Detect.m4a>) · [ouvir DP068](</snippets/DP068_00-06-49.18_Detect.m4a>) · [ouvir JN085](</snippets/JN085_00-10-34.94_Detect.m4a>)"
     },
     {
       "attack": "[Devastating Drake](<https://bulbapedia.bulbagarden.net/wiki/Devastating_Drake_(move)>)",
@@ -1954,7 +1954,7 @@
       "attack": "[Hail](<https://bulbapedia.bulbagarden.net/wiki/Hail_(move)>)",
       "bulbapedia": "Granizo",
       "portuguese": "Granizo",
-      "clips": "[ouvir SM131](</snippets/SM131_00-16-10.80_Hail.m4a>)"
+      "clips": "[ouvir DP187](</snippets/DP187_00-13-21.29_Hail.m4a>) · [ouvir SM131](</snippets/SM131_00-16-10.80_Hail.m4a>)"
     },
     {
       "attack": "[Heart Stamp](<https://bulbapedia.bulbagarden.net/wiki/Heart_Stamp_(move)>)",
@@ -2211,8 +2211,8 @@
     {
       "attack": "[Overheat](<https://bulbapedia.bulbagarden.net/wiki/Overheat_(move)>)",
       "bulbapedia": "Sobreaquecer<br>Sobreaquecimento",
-      "portuguese": "AG182: Sobreaquecimento<br>DP180, XY097, JN014: Sobreaquecer",
-      "clips": "[ouvir AG182](</snippets/AG182_00-08-04.74_Overheat.m4a>) · [ouvir DP180](</snippets/DP180_00-04-38.41_Overheat.m4a>) · [ouvir XY097](</snippets/XY097_00-16-32.66_Overheat.m4a>) · [ouvir JN014](</snippets/JN014_00-18-03.89_Overheat.m4a>)"
+      "portuguese": "AG058: Ataque Sobreaquecimento<br>AG182: Sobreaquecimento<br>DP180, XY097, JN014: Sobreaquecer",
+      "clips": "[ouvir AG058](</snippets/AG058_00-18-42.12_Overheat.m4a>) · [ouvir AG182](</snippets/AG182_00-08-04.74_Overheat.m4a>) · [ouvir DP180](</snippets/DP180_00-04-38.41_Overheat.m4a>) · [ouvir XY097](</snippets/XY097_00-16-32.66_Overheat.m4a>) · [ouvir JN014](</snippets/JN014_00-18-03.89_Overheat.m4a>)"
     },
     {
       "attack": "[Parabolic Charge](<https://bulbapedia.bulbagarden.net/wiki/Parabolic_Charge_(move)>)",
@@ -2608,7 +2608,7 @@
       "attack": "[Yawn](<https://bulbapedia.bulbagarden.net/wiki/Yawn_(move)>)",
       "bulbapedia": "Bocejo",
       "portuguese": "Bocejo",
-      "clips": "[ouvir AG182](</snippets/AG182_00-16-18.24_Yawn.m4a>)"
+      "clips": "[ouvir AG182](</snippets/AG182_00-16-18.24_Yawn.m4a>) · [ouvir JN135](</snippets/JN135_00-11-10.99_Yawn.m4a>)"
     },
     {
       "attack": "[Zing Zap](<https://bulbapedia.bulbagarden.net/wiki/Zing_Zap_(move)>)",
