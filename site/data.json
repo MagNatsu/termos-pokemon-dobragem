@@ -1755,8 +1755,8 @@
     {
       "attack": "[Defense Curl](<https://bulbapedia.bulbagarden.net/wiki/Defense_Curl_(move)>)",
       "bulbapedia": "Roda Defesa",
-      "portuguese": "EP191: Rodopio de Defesa<br>EP259: Defesa<br>AG154: Anel de Defesa<br>AG177: Concha Defensiva",
-      "clips": "[ouvir EP191](</snippets/EP191_00-13-31.51_Defense_Curl.m4a>) · [ouvir EP259](</snippets/EP259_00-13-46.29_Defense_Curl.m4a>) · [ouvir AG154](</snippets/AG154_00-16-32.81_Defense_Curl.m4a>) · [ouvir AG177](</snippets/AG177_00-13-59.71_Defense_Curl.m4a>)"
+      "portuguese": "EP191: Rodopio de Defesa<br>EP259: Defesa<br>AG015: Cambalhota Defensiva<br>AG154: Anel de Defesa<br>AG177: Concha Defensiva",
+      "clips": "[ouvir EP191](</snippets/EP191_00-13-31.51_Defense_Curl.m4a>) · [ouvir EP259](</snippets/EP259_00-13-46.29_Defense_Curl.m4a>) · [ouvir AG015](</snippets/AG015_00-14-43.18_Defense_Curl.m4a>) · [ouvir AG154](</snippets/AG154_00-16-32.81_Defense_Curl.m4a>) · [ouvir AG177](</snippets/AG177_00-13-59.71_Defense_Curl.m4a>)"
     },
     {
       "attack": "[Detect](<https://bulbapedia.bulbagarden.net/wiki/Detect_(move)>)",
@@ -1815,8 +1815,8 @@
     {
       "attack": "[Earthquake](<https://bulbapedia.bulbagarden.net/wiki/Earthquake_(move)>)",
       "bulbapedia": "Tremor de Terra",
-      "portuguese": "Terramoto",
-      "clips": "[ouvir AG066](</snippets/AG066_00-06-32.20_Earthquake.m4a>)"
+      "portuguese": "AG015: Ataque Terramoto<br>AG066: Terramoto",
+      "clips": "[ouvir AG015](</snippets/AG015_00-07-04.83_Earthquake.m4a>) · [ouvir AG066](</snippets/AG066_00-06-32.20_Earthquake.m4a>)"
     },
     {
       "attack": "[Extreme Evoboost](<https://bulbapedia.bulbagarden.net/wiki/Extreme_Evoboost_(move)>)",
@@ -2080,7 +2080,7 @@
       "attack": "[Magnitude](<https://bulbapedia.bulbagarden.net/wiki/Magnitude_(move)>)",
       "bulbapedia": "Magnitude",
       "portuguese": "Magnitude",
-      "clips": "[ouvir EP270](</snippets/EP270_00-11-22.12_Magnitude.m4a>)"
+      "clips": "[ouvir EP270](</snippets/EP270_00-11-22.12_Magnitude.m4a>) · [ouvir AG015](</snippets/AG015_00-07-04.83_Earthquake.m4a>)"
     },
     {
       "attack": "[Malicious Moonsault](<https://bulbapedia.bulbagarden.net/wiki/Malicious_Moonsault_(move)>)",
@@ -2133,8 +2133,8 @@
     {
       "attack": "[Mega Kick](<https://bulbapedia.bulbagarden.net/wiki/Mega_Kick_(move)>)",
       "bulbapedia": "Megachute<br>Mega Pontapé",
-      "portuguese": "Mega Pontapé",
-      "clips": "[ouvir EP014](</snippets/EP014_00-08-15.68_Mega_Kick.m4a>) · [ouvir AG182](</snippets/AG182_00-06-45.82_Mega_Kick.m4a>) · [ouvir DP184](</snippets/DP184_00-10-56.85_Mega_Kick.m4a>)"
+      "portuguese": "EP014, AG182, DP184: Mega Pontapé<br>AG008: Pontapé Megaton",
+      "clips": "[ouvir EP014](</snippets/EP014_00-08-15.68_Mega_Kick.m4a>) · [ouvir AG008](</snippets/AG008_00-12-43.51_Mega_Kick.m4a>) · [ouvir AG182](</snippets/AG182_00-06-45.82_Mega_Kick.m4a>) · [ouvir DP184](</snippets/DP184_00-10-56.85_Mega_Kick.m4a>)"
     },
     {
       "attack": "[Menacing Moonraze Maelstrom](<https://bulbapedia.bulbagarden.net/wiki/Menacing_Moonraze_Maelstrom_(move)>)",
@@ -2397,8 +2397,8 @@
     {
       "attack": "[Spark](<https://bulbapedia.bulbagarden.net/wiki/Spark_(move)>)",
       "bulbapedia": "Faísca",
-      "portuguese": "Faísca",
-      "clips": "[ouvir DP088](</snippets/DP088_00-05-46.80_Spark.m4a>) · [ouvir JN011](</snippets/JN011_00-18-50.16_Spark.m4a>)"
+      "portuguese": "AG038: Ataque Faísca<br>DP088, JN011: Faísca",
+      "clips": "[ouvir AG038](</snippets/AG038_00-18-55.43_Spark.m4a>) · [ouvir DP088](</snippets/DP088_00-05-46.80_Spark.m4a>) · [ouvir JN011](</snippets/JN011_00-18-50.16_Spark.m4a>)"
     },
     {
       "attack": "[Sparkling Aria](<https://bulbapedia.bulbagarden.net/wiki/Sparkling_Aria_(move)>)",
@@ -2409,8 +2409,8 @@
     {
       "attack": "[Spikes](<https://bulbapedia.bulbagarden.net/wiki/Spikes_(move)>)",
       "bulbapedia": "Farpas<br>Picos<br>Espigão",
-      "portuguese": "EP176: Espigão<br>AG156: Picos<br>DP184: Farpas",
-      "clips": "[ouvir EP176](</snippets/EP176_00-08-02.83_Spikes.m4a>) · [ouvir AG156](</snippets/AG156_00-18-13.20_Spikes.m4a>) · [ouvir DP184](</snippets/DP184_00-09-03.18_Spikes.m4a>)"
+      "portuguese": "EP176: Espigão<br>AG008: Ataque Espigão<br>AG156: Picos<br>DP184: Farpas",
+      "clips": "[ouvir EP176](</snippets/EP176_00-08-02.83_Spikes.m4a>) · [ouvir AG008](</snippets/AG008_00-05-29.34_Spikes.m4a>) · [ouvir AG156](</snippets/AG156_00-18-13.20_Spikes.m4a>) · [ouvir DP184](</snippets/DP184_00-09-03.18_Spikes.m4a>)"
     },
     {
       "attack": "[Spiky Shield](<https://bulbapedia.bulbagarden.net/wiki/Spiky_Shield_(move)>)",
@@ -2535,8 +2535,8 @@
     {
       "attack": "[Thunder Wave](<https://bulbapedia.bulbagarden.net/wiki/Thunder_Wave_(move)>)",
       "bulbapedia": "Onda Trovão",
-      "portuguese": "EP224: Ataque Trovão<br>EP224: Trovão<br>EP268: Onda Magnética<br>AG059, XY130, JN077: Onda Trovão",
-      "clips": "[ouvir EP224](</snippets/EP224_00-07-49.43_Thunder_Wave.m4a>) · [ouvir EP224](</snippets/EP224_00-08-51.47_Thunder_Wave.m4a>) · [ouvir EP268](</snippets/EP268_00-10-26.07_Thunder_Wave.m4a>) · [ouvir AG059](</snippets/AG059_00-07-08.61_Thunder_Wave.m4a>) · [ouvir XY130](</snippets/XY130_00-10-50.23_Thunder_Wave.m4a>) · [ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
+      "portuguese": "EP224: Ataque Trovão<br>EP224: Trovão<br>EP268: Onda Magnética<br>AG040: Onda Trovejante<br>AG059, XY130, JN077: Onda Trovão",
+      "clips": "[ouvir EP224](</snippets/EP224_00-07-49.43_Thunder_Wave.m4a>) · [ouvir EP224](</snippets/EP224_00-08-51.47_Thunder_Wave.m4a>) · [ouvir EP268](</snippets/EP268_00-10-26.07_Thunder_Wave.m4a>) · [ouvir AG040](</snippets/AG040_00-18-16.36_Thunder_Wave.m4a>) · [ouvir AG059](</snippets/AG059_00-07-08.61_Thunder_Wave.m4a>) · [ouvir XY130](</snippets/XY130_00-10-50.23_Thunder_Wave.m4a>) · [ouvir JN077](</snippets/JN077_00-06-45.98_Thunder_Wave.m4a>)"
     },
     {
       "attack": "[Torment](<https://bulbapedia.bulbagarden.net/wiki/Torment_(move)>)",
